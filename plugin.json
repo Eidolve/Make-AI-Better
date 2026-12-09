@@ -1,0 +1,54 @@
+{
+  "name": "make-ai-better",
+  "display_name": "Make AI Better",
+  "description": "Skills and knowledge for research, engineering, reasoning, writing, and long-horizon agent work.",
+  "homepage": "https://github.com/Cherish0925/make-ai-better",
+  "license": "MIT",
+  "skills": [
+    "."
+  ],
+  "mcpServers": {
+    "make-ai-better": {
+      "transport": "stdio",
+      "command": "${RESEARCH_PYTHON}",
+      "args": [
+        "-B",
+        "${PACKAGE_ROOT}/connect/server.py"
+      ]
+    }
+  },
+  "environment": {
+    "presentation": {
+      "en": {
+        "label": "Make AI Better",
+        "summary": "Skills and knowledge for research, engineering, reasoning, writing, and long-horizon agent work."
+      },
+      "zh-CN": {
+        "label": "让 AI 把工作做好",
+        "summary": "面向研究、工程、推理、写作与长程任务的 Agent 工作方法、知识和提示词。"
+      }
+    },
+    "resources": [
+      {
+        "kind": "getting-started",
+        "package_path": "SKILL.md",
+        "title": "Make AI Better"
+      },
+      {
+        "kind": "knowledge",
+        "package_path": "references",
+        "title": "Guides"
+      },
+      {
+        "kind": "knowledge",
+        "package_path": "zh",
+        "title": "中文对照"
+      },
+      {
+        "kind": "guidance",
+        "package_path": "prompts",
+        "title": "System and action prompts"
+      }
+    ]
+  }
+}
