@@ -51,9 +51,16 @@ Signs: the same step repeated, the same failure again, gains shrinking, the same
 - Give a side branch a set allowance. When it is used up, return.
 - What has been spent on a route is no reason to continue it.
 
-## Waiting
+## Slow results, and a world that changes
 
-While a long job runs, do the work that does not depend on it. Give the wait a limit. Report waiting as waiting.
+When a result takes hours or days, or the work acts on a real system that others also use:
+
+- Lay out which results each step depends on. Start early the slow steps that other steps wait for, and fill the wait with work that does not depend on them. Give the wait a limit. Report waiting as waiting.
+- Before a slow run, run a small fast instance that would show a fault in the set-up, write down the outcome you expect, and decide what follows from each outcome, so that the next step starts when the result arrives.
+- Mark each run with what was changed for it. A result that arrives late is easily credited to the wrong action.
+- The system changes while you work: an instrument drifts, a file is updated, a job ends or dies, someone changes a setting. Record the time and the conditions with each result, and look at the present state before acting on an earlier one.
+- A shared resource (an instrument, a queue, an operator's time) is asked for when the step is ready, used for what the step needs, and released. Gather requests to a person into one.
+- Record what each result rests on. When something upstream turns out wrong, that record says what has to be redone.
 
 ## Resets and resuming
 

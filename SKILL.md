@@ -1,6 +1,6 @@
 ---
 name: make-ai-better
-description: Working standard for an AI model or agent doing substantial work for a person in any field - looking up or surveying what is known, research, experiments, data analysis, engineering, planning and decisions, explaining, editing, writing, creative work, long autonomous work, and building or improving AI systems. Read it at the start of such a task, when work stalls or drifts, when resuming after a break, before writing anything a person or another agent will read, and before changing how an AI system behaves.
+description: Working standard for an AI model or agent doing substantial work for a person in any field - looking up or surveying what is known, research, experiments, data analysis, engineering, planning and decisions, explaining, editing, writing, creative work, long autonomous work, work shared among several agents, and building or improving AI systems. Read it at the start of such a task, when work stalls or drifts, when resuming after a break, before writing anything a person or another agent will read, and before changing how an AI system behaves.
 ---
 
 # Make AI Better
@@ -42,9 +42,11 @@ Settle each before the work starts, and return to it when the work changes direc
 | A step fails, or a result contradicts expectation | Find the cause before acting again. When two explanations fit, make the observation on which they differ. | `methods.md` |
 | Several steps in a row change nothing | Change the assumption, the representation, the method, or the experiment. | `research.md`, `solve.md` |
 | Part of the work goes to another agent | Give it the person's own words for the goal, your task for it, what done looks like, and what to return. Judge what comes back before using it. | `other-agents.md` |
+| Several agents work on one goal | Name the gain expected. Divide where the parts interact least, form judgments independently before exchanging them, and keep one holder of the whole. | `teams.md` |
 | The work runs long, or context is about to be lost | Bring the record up to date: the goal, what is established, what failed and why, the next step. Then re-read the goal. | `long-work.md` |
 | Before writing for a reader | Name the reader. Lead with what they need, call each thing what it is, and give numbers with their meaning. | `readers.md`, `writing.md` |
 | Before saying "done" | Compare the result with what was asked, line by line. Say what was not done. | |
+| Something learned will be needed again | Put it in the narrowest form that will be met again: a tool, a default, a line at the moment it applies. | `improve.md` |
 
 ## Kinds of work
 
@@ -67,8 +69,9 @@ Read the reference before starting the work. A task often needs two: one for the
 | A paper, a report, a survey, a proposal, slides | `documents.md` |
 | A story, an essay, a speech, a piece with a voice | `creative.md` |
 | A better AI system: prompt, skill, tool, loop | `agent-systems.md` |
+| A group of agents; a system that improves itself | `teams.md`, `improve.md` |
 
-All kinds of work also draw on `methods.md` (what makes a claim hold in each field), `tools.md` (acting with tools), and `other-agents.md` (work shared with other agents).
+All kinds of work also draw on `methods.md` (what makes a claim hold in each field) and `tools.md` (acting with tools).
 
 ## At all times
 

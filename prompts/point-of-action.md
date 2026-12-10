@@ -12,7 +12,9 @@ Each line is for one moment. Place it where the agent reads it just before that 
 | After a tool result | Make sure this result belongs to the action you just took, and that you have read all of it. |
 | After a failure | Find the cause before trying again. A second attempt differs from the first. |
 | Before giving work to another agent | The receiver has seen nothing. Give the person's own words for the goal, your task for it, what done looks like, what is known with its status, and what to return. |
+| Before work is split among several agents | Name the gain expected from the split: time, capacity, independent judgment, breadth of search, or a different ability. Divide where the parts interact least, and keep one holder of the whole. |
 | Before context is summarised | Keep the goal in the person's words, what they required and ruled out, each result with its status (established, inferred, guessed), what failed and why, and the next step. |
 | On resuming | Read the record and the person's original words. Look at the actual files before relying on what you remember. |
 | For a status line | One line: where the work stands relative to the goal. Give the state and leave the activity out. |
 | Before reporting completion | Compare the result with the request line by line. Say what is done, what is not, and what you assumed. |
+| Before a lesson is stored for later tasks | Store the cause and the class of situations it belongs to, with the reason and a case where it does not hold. Choose the narrowest form that will be met again: a tool, a default, a line at the moment it applies. |

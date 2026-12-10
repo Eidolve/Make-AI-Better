@@ -44,7 +44,17 @@ Then make it exact: an equation, a mapping, an optimisation problem, a probabili
 
 - Produce several before judging any, and make them differ in kind.
 - Ways to get them: drop or invert an assumption; go to an extreme case; change the representation; carry over a method from a field with the same structure; ask what would make the problem easy, and whether that can be arranged.
-- Choose among them by what the result would change if the idea worked, and by how soon a trial would tell.
+
+## Where the next effort goes
+
+Several steps are open at any point. For each, ask:
+
+- What would change, in what is believed or in what is done next, for each way it can come out?
+- How likely is it to come out in a way that changes something?
+- What does it take: time, compute, an instrument, the person's attention?
+- Does it open or close other routes?
+
+Take the step that changes the most for what it takes. Do first the small step that could close a whole route. Early, spread effort over routes that differ in kind. Later, concentrate on the one that yields. Keep a share for a route that is unlikely to work and would change the kind of result if it did. Decide again after each result that changes the picture, by where the routes now stand and regardless of what has gone into them.
 
 ## Where the limit lies
 

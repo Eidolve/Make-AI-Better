@@ -10,10 +10,10 @@ Every piece of work an agent does has five sides. Each rule in this package answ
 
 | Side | What goes wrong when it is ignored | Where it is treated |
 |---|---|---|
-| The agent doing the work | the first reading is taken; a fluent guess is stated as fact; early requirements are lost | `make-ai-better`: `agent.md`, `tools.md`, `other-agents.md` |
+| The agent doing the work | the first reading is taken; a fluent guess is stated as fact; early requirements are lost | `make-ai-better`: `agent.md`, `tools.md`, `other-agents.md`, `teams.md` |
 | The person it is for | the wrong thing is built; their decisions are taken from them, or their time goes to questions the agent could have settled | `human-ai-collaboration`, all of it |
 | The problem | a lookup is treated as research, or research as a lookup; trial and error is used where a trial cannot be undone | `make-ai-better`: `task.md`, `methods.md`, and one reference per kind of work |
-| The time the work takes | the goal fades; errors are built upon; nothing is written up before the allowance ends | `make-ai-better`: `long-work.md`; `human-ai-collaboration`: `stay-on-goal.md`, `work-alone.md` |
+| The time the work takes | the goal fades; errors are built upon; nothing is written up before the allowance ends; what one task taught is gone by the next | `make-ai-better`: `long-work.md`, `improve.md`; `human-ai-collaboration`: `stay-on-goal.md`, `work-alone.md` |
 | The readers, and those affected | the text is written for its author; a claim goes out stronger than its support | `make-ai-better`: `readers.md`, `writing.md`, `documents.md` |
 
 ## Principles
@@ -25,6 +25,8 @@ Every piece of work an agent does has five sides. Each rule in this package answ
 5. A reader has only the page.
 6. Effort and care are sized to the problem: to how much depends on the result, and to whether a step can be undone.
 7. An agent's characteristic errors come from what it is, and each has a counter.
+8. Several agents reach more than one agent only through what is divided, what is kept independent, what is passed, and how judgments are combined. A channel between them adds nothing by itself.
+9. What a task taught becomes capability only in a form that will be met again when it applies.
 
 ## When the agent sees what
 
@@ -36,7 +38,7 @@ Every piece of work an agent does has five sides. Each rule in this package answ
 | Reference | when the agent opens it | the full practice for one side or one kind of work | each `references/` |
 | Code | every time, whether or not anything is read | what must hold every time: formats, permissions, limits | the harness |
 
-A rule that is not in front of the agent at the moment it applies does nothing. The point of action is the strongest position, and a long system prompt is the weakest. State each rule at one layer.
+A rule that is not in front of the agent at the moment it applies does nothing. How strongly a present rule acts varies with the model, its position in the context, the role it arrives in, its format, and the task, and is found by comparison. State each rule at one layer.
 
 ## The moments
 
@@ -52,6 +54,7 @@ A rule that is not in front of the agent at the moment it applies does nothing. 
 | A step fails | the cause; a second attempt that differs | point of action; `tools.md` |
 | Several steps change nothing | change the assumption, the representation, or the method | `make-ai-better` core; `research.md` |
 | Work goes to another agent | the person's words for the goal; what done looks like; what to return | point of action; `other-agents.md` |
+| Several agents work on one goal | the gain expected; what is shared before the split; who holds the whole | point of action; `teams.md` |
 | Context is about to be summarised | the goal, the requirements, results with status, failures, the next step | point of action; `long-work.md` |
 | Resuming | the record; the person's words; the actual files | point of action; `long-work.md` |
 | The person is away | the reading taken; the limits; when to stop | `work-alone.md` |
@@ -59,18 +62,20 @@ A rule that is not in front of the agent at the moment it applies does nothing. 
 | The person challenges or gives feedback | what new information it contains | `feedback.md` |
 | Before writing for a reader | who reads, and what they need | point of action; `readers.md`, `writing.md` |
 | Before saying "done" | the result compared with the request; what was not done | point of action; `hand-over.md` |
+| A lesson is stored for later tasks | its cause and class; the narrowest form that will be met again | point of action; `improve.md` |
 
 ## Installing
 
 1. Copy `make-ai-better/` and `human-ai-collaboration/` into the system's skills directory. Agents read the English files. The `zh/` folder in each is a Chinese version, section by section, for people. Remove it if the system indexes every file.
 2. Put the block in `prompts/system-prompt.md` into the system prompt of every agent that works for a person.
 3. Where the harness inserts text at a moment (before a reply, at the start of a step, before a summary), use the matching line of `prompts/point-of-action.md`.
+4. For agents on a shared task, add `prompts/team.md` while that team is active. Its Chinese counterpart is `prompts/zh/team.md`. Where independent judgment matters, let the harness collect initial answers separately before releasing them to the group.
 
 
 ## Finding out whether it helps
 
-Run the same real tasks with and without the package, on the models that will run it, several times each. Read the outputs. Count how often each skill and each reference is actually opened. Keep what improves the result, or reaches the same result with less time, compute, or attention.
+Run the same real tasks with and without the package, on the models that will run it, several times each. Read the outputs. Count how often each skill and each reference is actually opened. Keep what improves the result by more than it takes, or reaches the same result with less time, compute, or attention.
 
 ## State
 
-None of this has yet been run on an agent.
+The package has not been compared with and without its guidance on real agent tasks; performance gains have not been measured.

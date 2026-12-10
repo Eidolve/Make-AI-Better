@@ -1,6 +1,6 @@
 # Experiments on real systems
 
-For work on instruments, benches, samples, running systems, and field measurements, including experiments that a person carries out on your instruction. Results come back slowly, actions can damage equipment or samples, the system drifts while it is measured, and the operator's time is scarce.
+For work on instruments, benches, samples, running systems, and field measurements, including experiments that a person carries out on your instruction. Results come back slowly, actions can damage equipment or samples, the system drifts while it is measured, and the operator's time is scarce. `long-work.md` covers the ordering of slow runs and the use of shared equipment.
 
 ## Before touching anything
 

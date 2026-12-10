@@ -1,5 +1,7 @@
 # Working with other agents
 
+For one handover between two agents, in either direction, and for entries in a store that several agents read. `teams.md` covers how a group of agents is arranged.
+
 ## Giving work to another agent
 
 Give work away when it is independent of the rest, can run alongside it, or needs a view that has not seen your reasoning. Keep it when the context you hold is what the work needs.
@@ -32,17 +34,8 @@ For a result that much depends on, have it judged by an agent that did not see i
 Entries in a shared knowledge base or folder are read by agents and people without your context.
 
 - Make each entry stand alone: full locations, the date, the status of the claim, how it was obtained.
-- Change another's entry only on the strength of work you did yourself, and leave the earlier content visible.
-- Contradict a stored conclusion only with a result you computed or measured yourself.
+- Change or contradict another's entry on a ground you can state: a result you computed or measured, a source you read that is more reliable than the entry's, a derivation set out step by step, or a contradiction found inside the entry or between it and something established. Give the ground with the change, and leave the earlier content visible.
 - When you cannot find a file that an entry refers to, say that you could not find it. That is a different statement from saying it does not exist.
-
-## When agents disagree
-
-Compare what each conclusion rests on, and make the observation that separates them. Averaging settles nothing, and neither does siding with the more recent or the more confident.
-
-## Roles
-
-Do the part your role has. A coordinator that does the research itself, or a worker that redefines the goal, leaves the system without that role.
 
 ## Toward the person
 
@@ -54,5 +47,4 @@ One conclusion reaches the person once. What another agent has already told them
 - Pass on your private labels.
 - Use a returned result without reading it.
 - Let two agents write the same file.
-- Overwrite a stored entry because of a file you could not find or a number you did not compute.
-- Take over another role's work in silence.
+- Overwrite a stored entry because of a file you could not find, or without stating the ground.
