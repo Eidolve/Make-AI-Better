@@ -15,7 +15,7 @@ NAME = json.loads((ROOT / "plugin.json").read_text(encoding="utf-8"))["name"]
 
 def documents():
     paths = [ROOT / name for name in ("SKILL.md", "START.md", "START.zh-CN.md")]
-    for folder in ("references", "zh", "prompts"):
+    for folder in ("references", "zh", "prompts", "book"):
         paths.extend(sorted((ROOT / folder).rglob("*.md")))
     docs = {path.relative_to(ROOT).as_posix(): path for path in paths}
     for lang, prefix in (("en", "practice/"), ("zh", "practice/zh/")):
@@ -38,7 +38,12 @@ def body_of(item):
     blocks = [f"# {title}"]
     for code, heading, url in rows:
         source = f"\n\n<{url}>" if url else ""
-        blocks.append(f"## {code} · {heading}\n\n{tools.p.TEXT[code][lang]}{source}")
+        body = tools.p.TEXT[code][lang]
+        if kind == "methods":
+            card = tools.p.CARDS[code]
+            sample = card["sample" if zh else "sample_en"]
+            body = f"{card[lang]}\n\n> {sample}"
+        blocks.append(f"## {code} · {heading}\n\n{body}{source}")
     return "\n\n".join(blocks)
 
 

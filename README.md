@@ -1,53 +1,54 @@
 # Make AI Better
 
-[简体中文 · 善用 AI](README.zh-CN.md) · [Start with a task](START.md) · [Prompts to copy](prompts/fieldwork.md) · [Download the offline guide](https://github.com/Eidolve/Make-AI-Better/raw/refs/heads/main/web/index.html)
+[中文 · 善用 AI](README.zh-CN.md)　[Read the handbook](book/judgment.md)　[Download the offline edition](https://github.com/Eidolve/Make-AI-Better/raw/refs/heads/main/web/index.html)　[Agent integration](INTEGRATION.md)
 
-What part of the work should AI take on, and what would a good result change? This is a bilingual collection of working methods, prompts and local tools for people and AI agents.
+**If this step worked perfectly, what would still be hard?**
 
-Take a proof with a missing step. A collaborator should try to break the implication, then prove it or show where it fails. A tutor should leave that step to the learner. If the problem is a gap between a measurement and a prediction, the next move is different again. **Choose the purpose, the subject and who should take the next step.**
+Someone asks an assistant to speed up a solver by 100×. Of the 100 seconds per run, solving takes 80. Reading and preparing the input takes 20. Even an instantaneous solver buys at most 5× overall.
 
-## Use it now
+Do we need to read the input again? A designer editing one region of the same picture may benefit most from a way to recompute only what changed.
 
-- **You have a task.** [Start with what you want to accomplish](START.md). One sentence and a useful example can be enough.
-- **You have a difficult project.** Choose from [19 prompts](prompts/fieldwork.md) for research, building systems, experiments, production, writing, design, care, decisions and evaluation.
-- **The work is stuck.** Look up [48 moves](references/moves.md) by situation. For a fresh start inside a long conversation, send the passage below.
-- **You want to combine methods.** Download [web/index.html](web/index.html) with GitHub’s **Download raw file** button, then open it in your browser. It works offline. The page suggests a starting point from wording, shows its choices and lets you change them. Your task stays on the page.
+This handbook brings together methods from science, engineering, teaching, writing and design. Read a worked example, follow a question to a method or send a prompt with your own material.
 
-> Return to my goal and its latest revisions. Check the strongest result against the original material. Keep what works. Find the first step that depends on an unsupported assumption. If two routes compete, make them face the same hard case under comparable conditions. Do the work that would settle the difference and bring the result back to the original task. Do not lower the goal, keep switching on hunches or stop at a review.
+## Start with a problem
 
-The offline library includes 180 method cards with examples and selected sources, 24 quick prompts, 24 extended prompts, 24 course corrections and 12 paired situations. Examples are for reading. They stay out of generated prompts.
+| Situation | Method | Ready to use |
+|---|---|---|
+| I cannot quite say what I want | [How to ask](START.md) · [Use a draft](book/methods.md#m66) | [Try two treatments](book/methods.md#t11) |
+| Which question deserves years of work? | [Hamming’s questions](book/methods.md#m1) · [Opportunity cost](book/methods.md#m3) | [Choose a direction](book/prompts.md#p5) |
+| A paper seems to have done it already | [Check equivalence](book/methods.md#m50) | [Read the closest work](book/prompts.md#p6) |
+| The method works but the explanation fails | [Strong inference](book/methods.md#m13) · [Long tails](book/methods.md#m172) | [Derivation](book/prompts.md#p7) · [Experiment](book/prompts.md#v1) |
+| Every change touches half the system | [High cohesion, low coupling and deep modules](book/judgment.md#high-cohesion-low-coupling-and-deep-modules) | [System design](book/prompts.md#p11) |
+| One part is fast but the job is still slow | [Amdahl’s law](book/methods.md#m37) · [Work backward](book/methods.md#m170) | [Orders of magnitude](book/prompts.md#p12) |
+| Only one shift can make the prototype work | [What experts notice](book/judgment.md#teaching-a-system-what-an-expert-notices) | [Experiments](book/prompts.md#p9) · [Production](book/prompts.md#p14) |
+| Every sentence is correct and the piece falls flat | [Dialogue](book/judgment.md#what-a-line-of-dialogue-leaves-unsaid) · [Learn from great work](book/methods.md#t30) | [Write a scene](book/prompts.md#p17) · [Design a page](book/prompts.md#p18) |
+| I understood the explanation but cannot solve a new problem | [A useful mistake](book/judgment.md#a-useful-mistake) | [Explanation](book/prompts.md#p19) · [Practice](book/prompts.md#p20) |
+| Other people depend on the decision | [When choices reverse](book/methods.md#t13) · [Who is left out?](book/methods.md#t24) | [Decide](book/prompts.md#p15) · [Coordinate](book/prompts.md#p16) · [Support](book/prompts.md#p22) · [Experience](book/prompts.md#p24) |
 
-## For agents and developers
+## When work has gone off course
 
-| Entry | Use |
-|---|---|
-| [SKILL.md](SKILL.md) and [guides](references/) | Copy the repository into a skill directory as `make-ai-better/`. Read the core, then the relevant guide. |
-| [Runtime prompts](prompts/) | Put a short instruction where the agent makes the corresponding decision. |
-| [Local composer](practice/README.md) | Use the same selection rules from Python, a terminal or the offline page. |
-| [MCP server](connect/server.py) | Browse guides, frame a task, recover stalled work, derive a performance budget, learn from an exemplar or check what still needs proving. |
-| [Behavioral comparisons](evaluation/README.md) | Change a decisive fact, then a distracting detail. Compare decisions, outputs and tool use separately. |
+```text
+Return to my request, the changes we agreed on and the work itself. Where did a tentative method take the place of the goal? Which conclusions depend on a guess repeated as fact? Keep independent findings and remove restrictions that no longer apply.
 
-Python 3.10+ and the standard library are sufficient. From the repository root, try:
+If this approach succeeded completely, what would still be hard? If an unexpected result matters more than the original plan, compare it with the strongest prior work. What can we now explain? Who can do something for the first time? Never compare the known difficulties of a mature approach with the imagined benefits of a new one.
 
-```bash
-python connect/practice.py "My proof is missing a step" --object formal --focus gap
-python connect/practice.py "Same proof. Let me try first." --object formal --mode coach
-python evaluation/run.py demo
+Work forward from reliable results and backward from the goal. Locate the precise step where the two fail to meet. If several approaches stall there, examine their shared premise. Change the representation, construction or way of working. Supply the missing step and use the result to decide where to go next.
+
+Do not lower the goal, cherry-pick evidence or change your mind on the strength of my tone or one run. Do what you can now. Carry the work past the retrospective and the plan.
 ```
 
-For MCP, replace the absolute path in this client configuration. Hosts that read [plugin.json](plugin.json) supply `RESEARCH_PYTHON` and `PACKAGE_ROOT`. See [integration](INTEGRATION.md) for prompt placement and team work.
+## Read or assemble prompts
 
-```json
-{
-  "mcpServers": {
-    "make-ai-better": {
-      "command": "python",
-      "args": ["-B", "/absolute/path/make-ai-better/connect/server.py"]
-    }
-  }
-}
-```
+[12 worked examples](book/judgment.md) · [30 questions and 180 methods](book/methods.md) · [24 full prompts](book/prompts.md) · [Short prompts and fixes](book/quick.md) · [12 paired exercises](book/pairs.md)
 
-The tools generate guidance. They do not call a model, operate equipment or verify a claim on your behalf. Evaluate the result on your own tasks before inferring a performance gain.
+[General prompt](prompts/system-prompt.md) · [Field prompts](prompts/fieldwork.md) · [48 practical moves](references/moves.md) · [Guides by field](SKILL.md)
+
+Download [web/index.html](https://github.com/Eidolve/Make-AI-Better/raw/refs/heads/main/web/index.html) and open it in a browser. Use the suggestions or select passages across chapters, rearrange and copy them together. Input stays on the page.
+
+## Build and study agents
+
+- [Skill and MCP](INTEGRATION.md) covers where to place guidance and how to retrieve it.
+- [Python](practice/README.md) · [TypeScript, Rust, C and C++](sdk/README.md) support local bilingual lookup, free selection and task-specific composition.
+- [Paired experiments](evaluation/README.md) vary a decisive fact or incidental wording and examine the resulting actions and outcomes.
 
 [Human–AI Collaboration](https://github.com/Eidolve/Human-AI-Collaboration) · [Model Interpretability Lab](https://github.com/Eidolve/Model-Interpretability-Lab) · [MIT license](LICENSE)

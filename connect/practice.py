@@ -30,11 +30,31 @@ def phrases():
     for code, fix in FIXES.items():
         values[code] = {l: " ".join(fix[k][l] for k in ("stop", "do")) for l in ("zh", "en")}
     for code, item in CARDS.items():
-        values[code] = {l: item[l] for l in ("zh", "en")}
+        values[code] = {"zh": item["title"] + "　" + item["zh"], "en": item["name"] + " · " + item["en"]}
     return values
 
 
 TEXT = phrases()
+
+
+@lru_cache(None)
+def _published_passages():
+    source = (ROOT / "sdk/catalog.tsv").read_text(encoding="utf-8")
+    result = {}
+    for row in source.splitlines():
+        if not row.startswith("@"):
+            key, en, zh = row.split("\t")
+            result[key] = en, zh
+    return result
+
+
+def passages(ids, language="en"):
+    """Join published handbook passages in the chosen order, without automatic filtering."""
+    if language not in ("en", "zh-CN"):
+        raise ValueError("Choose en or zh-CN")
+    column = 1 if language == "zh-CN" else 0
+    items = _published_passages()
+    return "\n\n".join(items[str(key)][column].replace("\\n", "\n") for key in ids)
 
 
 def allowed(field, key, value):

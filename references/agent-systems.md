@@ -1,72 +1,33 @@
-# Agent systems: prompts, skills, tools, and loops
+# Helping agents do harder work
 
-## What changes a model's behaviour
+[中文](../zh/agent-systems.md) · [Concurrent projects](../book/prompts.md#p13) · [Integration](../INTEGRATION.md)
 
-A model's output is set by its weights and its context. A prompt, a skill, a tool description, and a message inserted by a hook are all context. Context helps only when it supplies what the model lacks and cannot work out:
+## What is missing?
 
-- the situation and the reader;
-- the goal, and how to tell that it has been reached;
-- local facts: how this repository builds, where the data lives, which conventions apply;
-- real access: private data, a running environment, an instrument.
+An image looks clear on disk, but the model misreads its most important feature. Open the image the model actually received. If a crop removed the legend, fix the input. If scaling made the legend illegible, provide a way to zoom. If the legend is legible but the calculation uses the previous figure's units, investigate why the new information failed to change the decision.
 
-Telling a model what it already knows adds nothing and competes for attention with what matters. Agents fail mostly in judgment: what matters, when the work is done, when to change route. A stated goal and end condition often repairs that. More tools and more steps do not.
+The same wrong answer can call for a change to data, tools, memory or reasoning. Read the actual context, actions and feedback. Locate the first divergence. Distinguish what a tool observed, what the model saw and what it acted on correctly.
 
-## Where a piece of guidance lives
+## Prompts, skills and tools
 
-Five places, which differ in when the guidance is present:
+Keep durable principles available. Bring in full methods, examples and counterexamples for demanding work. Put instructions where they can still affect the decision. Use code for reliable unit conversion, resource limits, permissions and state updates.
 
-- The system prompt, present for every task: what holds for every task. Keep it short.
-- A skill or a reference, present once the agent opens it: how to do one kind of work.
-- The point of action (the instruction just before writing, the description of a tool field), present at one decision: the reader and the question in hand.
-- A tool's output, present with the result: what the agent needs to interpret what it just did.
-- Code (a hook, a type, a default, a permission), which acts every time, read or not: anything that must hold every time.
+**Specify the necessary action and the shortcut to avoid.** When a finding contradicts a forecast, locate the affected premise and preserve independent findings. Never drop unfavorable observations to repair the mean. A tactic that happened to work once deserves a test of its scope before it becomes a default.
 
-Place each piece where it is used, and state it in one place. A skill that depends on the model remembering to read it is often not read. Count how often it is.
+Combine passages when their actions fit together. Independent practice and a full demonstration can take place in sequence. Issuing both instructions just before the solution is revealed can cost the learner their only chance to try unaided.
 
-The mechanism settles when guidance is present. How strongly it then acts varies with the model, the position in the context, the role the text arrives in, its format and length, and the kind of task. Treat these as variables, and find the placement for a given model and task by comparison.
+**Give tools a purpose.** What can an expert observe, change or combine that the agent still cannot? Expose outcomes that require different responses. A generic failure leaves the caller guessing between temporary resource scarcity, invalid input and a lost acknowledgment after an external action. See [failure and recovery](engineering.md#failure-and-recovery).
 
-## Writing a prompt or a skill
+## Continuity and collaboration
 
-- Describe the situation, and give the reason behind each instruction.
-- Say what to do, then say what is ruled out. Define a ruled-out class by what the sentence or action is doing, and give several different examples marked as illustrations.
-- Use strong wording for the few choices that matter. Pair a prohibition with the useful action that replaces it.
-- Protect reasoning from "be concise", and narrative from the standard of exposition.
-- Use one language in examples. Say each thing once.
-- A person's goal and the task given to a worker are separate fields. The goal holds the need. The task holds the method and the expected outputs. What an agent adds on its own initiative never enters the goal.
-- A rule drawn from one case is a guess about a class. Find what the case is an instance of before writing the rule.
+Keep the goal in the person's words along with agreed changes. Distinguish candidate strategies, established findings and disputed interpretations. When compressing context, retain the location of originals, decisive counterexamples, conditions of failure and the work a successor can resume. Check facts likely to have changed on return.
 
-## Tools and their results
+Where independence matters, let people or agents judge shared material separately before exchanging reasons. Where speed matters, divide work along dependencies and integrate early. Ten agents citing the same mistaken summary still have one source. [Delegation](other-agents.md) · [Teams](teams.md) · [Long tasks](long-work.md)
 
-- Few tools, each with one clear purpose. Where a shell exists, a short script often serves better than a wrapper.
-- A result states what was done and what was observed, with units and the action it belongs to.
-- A failure states what was attempted, what failed, and what is still valid, so that the caller can continue.
-- When output is cut short, the result says so and says how to read the rest.
-- A procedure written for a weaker model's fault burdens a stronger one. Remove it when the fault is gone.
+## Try the actual product
 
-## Context and memory
+Give a research system a worthwhile long-term problem. Start with the goal and materials a researcher would supply. Observe how it chooses a direction, revises assumptions, acts in the environment, uses surprises and delivers the result. Run concurrent sessions from different fields with different durations and resource demands. Watch for interference, duplicated work, exhaustion, context crossing between sessions and discoveries lost after resumption.
 
-- An agent should respond the same to differences of wording that change nothing, and differently to information that changes the goal, the support for a claim, or the available actions. Both can be measured.
-- Every item carried forward keeps its status: established, inferred, or guessed. Summaries drop this first.
-- What the tool measured, what entered the context, and what changed the action are three different things. When behaviour is wrong, find which of the three failed.
+Compare real products and actions along with time, resources and failure costs. Sample ordinary work, rare hard cases and fresh tasks held out from development. Vary incidental wording and look for stable judgment. Change a decisive fact and look for a changed action. To investigate a difference, vary the suspected cause alone and compare again. A behavioral difference can suggest a mechanism. It cannot by itself establish how a model implements one.
 
-## Loops and long-running agents
-
-- Every round begins from a record that a reader with nothing else can continue from: the goal, what is established, what failed, the next step.
-- State the end condition. The agent stops when it is met.
-- One conclusion reaches the person once, when something changed or a decision is needed.
-- Work given to a sub-agent follows `other-agents.md`. A system of several agents follows `teams.md`.
-- When independent judgment is needed, have the harness collect each initial answer before revealing the others. Share task facts throughout; release interpretations after this step. Keep the separate answers and the joined result so that the contribution of exchange can be compared.
-- Waiting and failure follow the five conditions in `engineering.md`.
-
-## Making the system better
-
-Observe real sessions: read what the agents wrote and did, and count what can be counted. Find the layer the fault comes from; many symptoms in one module often start in a shared layer beneath it. Make a change that addresses the cause, and compare with and without it on the same tasks. `improve.md` gives the full practice: how a change is judged, how experience becomes lasting capability, and how a system improves itself.
-
-## Do not
-
-- Add a component, a rule, or a step without comparing results with and without it.
-- Stack rules to treat symptoms.
-- Rely on a list of banned words in place of a description of what to do.
-- Count more structure, more steps, or more confirmations as improvement.
-- Let an agent's own plan or intermediate result be written into the person's goal.
-- Claim a prompt improves performance before comparing it on real sessions. The paired tasks in [evaluation](../evaluation/README.md) can reveal specific behavior to investigate.
+[Paired tasks and a feedback simulator](../evaluation/README.md) · [Continuous improvement](improve.md)

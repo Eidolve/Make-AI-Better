@@ -1,73 +1,43 @@
-# Engineering: code, systems, environments, infrastructure
+# Software and systems engineering
 
-The result is a thing that works under the conditions it will meet, and that people and agents can read, run, and change for years.
+[中文](../zh/engineering.md) · [Modules and interfaces](../book/methods.md#t5) · [Performance](../book/methods.md#t7) · [Full prompt](../book/prompts.md#p11)
 
-## Before changing anything
-
-- Read the code involved, its callers, and the cases the project already has. The cases state which behaviours are intended, including some that look like faults.
-- Learn how the project is built, run, and laid out, and follow its conventions for names, structure, and commits.
-- Run it and watch what it does before forming a theory.
-- See who else is working in the same area. Leave their files alone, put your suggestion where they will read it, and fetch before you commit.
-
-## Cause, then change
-
-- Make the problem occur again, and find where it begins.
-- When several faults share a cause, change the shared layer once.
-- Ask what kind of operation failed. A read that failed can be returned as failed. An operation that may already have written or sent something, and whose outcome is unknown, is reported as unknown. Reported as failed, it gets done twice. Reported as done, a loss is hidden.
+Use the system in its working environment. Watch the most common task, a difficult case that exposes a limit and a step experienced users quietly work around. Decide who should gain a capability and which existing behavior must survive.
 
 ## Design
 
-- Choose the simplest design that handles the real cases. One mechanism, in one place.
-- Each part has one responsibility and a clear boundary. Parts depend on each other as little as the work allows. State has one owner.
-- A change fits the existing structure or replaces it cleanly.
-- A general system stays general. Do not bend it to the task in hand, an example, or a benchmark.
-- Published interfaces stay as they are unless changing them is the task.
-- Remove and merge before adding. Something absent may have been taken out on purpose.
+### High cohesion, low coupling and deep modules
 
-## Code
+Keep logic that changes for the same reason together. **One rule change should require one edit.** Put decisions where the facts are available. Make ownership of mutable state, dependency direction and interface semantics clear. A small interface should do substantial work for its callers.
 
-- Names, types, interfaces, and control flow carry the intent.
-- Implementation code has no explanatory or narrative comments, no justification of a workaround, no stale instruction, and no commented-out code. Where a comment would explain why a poor design must stay, change the design.
-- Keep licence notices, directives that tools require, documentation of public interfaces, and constraints imposed from outside that the code cannot express.
-- Encode a real, recurring constraint in the narrowest place that enforces it: a type, an interface, a lint rule, a case. A fix for one place does not become a restriction on the whole system.
+Suppose three clients must determine whether a job completed, locate its last readable result and choose a resume offset. Even if each implementation takes a few lines, responsibility for recovery has scattered. Let the module that knows the state handle recovery. Give callers enough information to choose whether to wait, continue or start over.
 
-## Waiting, failure, long-running work
+For a new system, design the core operations and how they compose. For an existing one, read the implementation, callers and examples of intended behavior. Fix a local defect locally. When several callers keep patching the same defect, redesign the shared abstraction and update affected callers together. Give existing users a way to migrate when behavior they depend on changes.
 
-Every wait in a system satisfies five conditions.
+### Representation, algorithms and implementation
 
-1. It has an upper limit.
-2. Its outcome, success or failure, is delivered exactly once, and the waiter is scheduled again.
-3. A failure affects only the unit that was waiting on it.
-4. When a parent ends, everything it started ends.
-5. At any moment the system can say who is waiting on whom.
+Understand the structure, size and update pattern of the input. Mathematically equivalent representations can have very different numerical accuracy, memory requirements and parallelism. Write down the most expensive operation. How much of it does the problem itself require?
 
-A time limit without cancellation leaves orphans that something else waits on forever. A retry has a count and ends in a reported result. Failures are of three kinds: outcome certain (return it), outcome unknown (say so), the runtime itself (stop and say so). Waiting is implemented in one place. The rest of the code returns results or raises failures of a named kind.
+Choose data structures, languages, tools and hardware for the workload. Represent units, precision, missing values and uncertainty explicitly. Express intent in names and types. Use comments for mathematical reasons, external constraints and design tradeoffs the code cannot convey. Preserve licenses and public documentation. Remove stale explanations.
 
-## Results of runs
+## Performance
 
-- Make sure a result belongs to the run you think it does: this code, these settings, this data. A result left from the previous build is a common false observation.
-- Know when an output was cut short. A conclusion from part of an output is about that part.
-- Compare before and after in the same directory, on the same files, with the same data.
+**Amdahl’s law.** Hold the workload fixed. Set the time of the proposed optimization target to zero to bound the overall gain. Then set every other cost to zero. Can this step alone fit the budget? [Worked example](../book/judgment.md#work-backward-from-a-limit)
 
-## Environments, infrastructure, performance
+**Roofline model.** Estimate operations per byte moved. When bandwidth limits performance, try changing layout, blocking and reuse. When compute dominates, look for operations that sparsity, invariants, incremental updates or a different algorithm can eliminate.
 
-- One command brings it up from nothing, written where the next person looks first.
-- Record the facts that took effort to find: ports, paths, build times, what already fails on the main branch, what the machine cannot do.
-- Limits that matter (resources, permissions, isolation) are enforced by the system. A sentence in a prompt does not enforce them.
-- Measure before optimising. Find where the time, memory, or bytes go, change the largest term, and give the number before and after.
+**Tail latency and backpressure.** Mix short and long jobs. Watch which queues grow and which requests hold up the batch. Separate waiting, computation, synchronization and transfer. Compare elapsed time, throughput, resources, accuracy and failures under real workloads. Look beyond averages to rare losses and unexpected wins.
 
-## Finishing
+## Failure and recovery
 
-- Run it end to end, in the form its user will meet.
-- Run the cases for what you touched, and name the files.
-- The change is finished when the stated behaviour is present and nothing else moved. Say what you ran and what you did not.
-- One coherent change per commit, with a message that says what and why. Leave files, code, and data ordered so that the next person or agent can take over.
+Find the first divergence between expected and actual behavior. Reduce the case while preserving the original failure. Inspect the input, values passed between components and state actually written. Fix the cause where the system has enough information to do so.
 
-## Do not
+**A timeout means the reply did not arrive in time.** Check whether a write or external action took effect. Where retries make sense, identify repeat requests, pace retries and return permanent errors promptly. Propagate cancellation to the work and release its resources. For tasks designed to outlive a session, specify who takes over, when to resume and where to retrieve the result.
 
-- Patch where the symptom shows, add a special case, swallow an error in a fallback, or wrap a failing step in a retry.
-- Lay a second implementation beside the first.
-- Add what the task did not ask for: branches for cases that cannot occur, options nobody will set, an abstraction with one user, layers for backup and rollback, hashes and version stamps, repeated confirmation.
-- Reach "passing" by editing the cases, loosening a comparison, or fitting one input.
-- Stall at analysis, a plan, or a report when the change can be made.
-- Undo something that looks wrong before learning whether it is intended.
+During a live failure, protect work in progress and restore essential service. Follow through on the underlying cause. Never swallow a failure, manufacture success, hardcode an example or scatter workarounds among callers.
+
+## Collaboration and delivery
+
+Share goals, interfaces and constraints across parallel work. Preserve others' changes. Bring components together early on a real task to expose mismatched meanings, units, timing and resource assumptions.
+
+Start in the recipient's environment. Complete the task's critical path. Exercise the difficult cases affected by the change and check that the results came from the intended run. Use comparable conditions and report regressions and extra costs. Leave essential startup instructions, dependencies and design decisions where a successor can find them. Organize files, code and data for maintenance and migration.
