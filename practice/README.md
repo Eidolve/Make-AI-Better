@@ -1,5 +1,7 @@
 # Compose instructions for the current task
 
+[Handbook](../book/methods.md) · [Native clients](../sdk/README.md) · [Full prompts](../book/prompts.md)
+
 [中文](README.zh-CN.md) · [Offline page](../web/index.html) · [Field prompts](../prompts/fieldwork.md)
 
 ```bash
@@ -48,9 +50,10 @@ The budget applies to cost or duration at fixed quality and workload. It says no
 
 [guidance.json](guidance.json) holds bilingual choices, wording and scope. [corrections.json](corrections.json) pairs a behavior to stop with a replacement. [library.json](library.json) holds examples, prompts and methods. Empty lists of aims or objects are unrestricted on that dimension. A further mode filter applies. Source links are reading leads. Wording and examples are adaptations, and some cards are original suggestions.
 
-[practice.py](../connect/practice.py) builds the selection plans. Edit the HTML around the embedded library, never its generated JSON. After editing the source material, prompts or routing, rebuild the offline file and run the paired checks.
+[practice.py](../connect/practice.py) builds the selection plans. Edit the HTML around the embedded library, never its generated JSON. After editing the source material, prompts or routing, use Node 24 and Python 3.10+ to rebuild the books, page and shared catalog.
 
 ```bash
+node book/publish.mts
 python -B web/build.py
 python -B -m unittest discover -s tests
 ```

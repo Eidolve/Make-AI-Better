@@ -1,53 +1,54 @@
 # 善用 AI
 
-[English](README.md) · [怎样开口](START.zh-CN.md) · [直接复制提示词](prompts/zh/fieldwork.md) · [下载离线版](https://github.com/Eidolve/Make-AI-Better/raw/refs/heads/main/web/index.html)
+[English](README.md)　[在线阅读](book/judgment.zh-CN.md)　[下载离线版](https://github.com/Eidolve/Make-AI-Better/raw/refs/heads/main/web/index.html)　[接入 Agent](INTEGRATION.zh-CN.md)
 
-一份证明卡在最后一步。请 AI 协作，就让它尝试构造反例，补齐推导或指出命题错在哪里。想自己练习，就让它给一个提示，等你再试。如果卡住的是仪器读数与理论预测之间的差异，要做的又是另一件事。
+**如果把眼前这一步做到极致，原来的问题还剩多少？**
 
-**想做成什么，面对什么材料，关键一步由谁来做？** 这套中英双语的提示词、方法和工具，帮你把这些区别落实到下一步行动。
+有人请 AI 把一个求解器加速 100 倍。一次运行 100 秒，求解占 80 秒，读入和准备占 20 秒。哪怕求解只用一瞬间，全程也只能快到 5 倍。
 
-## 从手头的事开始
+再问一句，「每次都要重新读入吗？」如果设计师在同一幅图上反复改动一处，最值得发明的，可能是只重算受影响部分的办法。
 
-- **还不知道怎么问。** 看[怎样开口](START.zh-CN.md)。把你想办成的事和一份看得出困难的原件交给 AI。
-- **有具体工作要做。** 从 [19 段任务提示词](prompts/zh/fieldwork.md)里选一段。涵盖研究、工程、实验、生产、创作、设计、学习、照料、决策和评测。
-- **工作已经开始，却在原地打转。** 查[48 项做法](zh/moves.md)，或把下面这段话发到原会话。
-- **想组合多条提示词。** 在 [web/index.html](web/index.html) 页面点右上方下载原始文件，保存后用浏览器打开。写下目标，查看并调整页面建议的目的、对象和协作方式。输入留在本页，离线可用。
+这本手册收集科学家、工程师、教师、作者和设计者解决问题的方法。你可以读例子，沿着问题找方法，或把写好的提示词连同手头的材料发给 AI。
 
-> 回到我最初的目标和后来明确作出的修改。对照原件，找出目前最可靠的成果，保留仍然成立的部分。哪一步开始依赖未经核实的假设？如果两条路线难分高下，让它们在相当的条件下解决同一个难题。现在就做最能分出高下的那一步，把结果用回原任务。禁止为了收尾降低要求，禁止凭感觉反复换路，别停在复盘上。
+## 从你手上的事开始
 
-离线版还保留了 180 张方法卡及其示例和来源线索、24 条快速提示、24 组完整示例、24 组纠偏指令和 12 组对照练习。示例供阅读，不会混入生成的提示词。
+| 你遇到的情形 | 值得一读 | 直接发给 AI |
+|---|---|---|
+| 还不太说得清自己要什么 | [怎样开口](START.zh-CN.md) · [用初稿发现需求](book/methods.zh-CN.md#m66) | [先做出一小段](book/methods.zh-CN.md#t11) |
+| 选题很多，拿不准哪个值得几年投入 | [汉明之问](book/methods.zh-CN.md#m1) · [机会成本](book/methods.zh-CN.md#m3) | [选择研究主线](book/prompts.zh-CN.md#p5) |
+| 一篇论文看起来已经做过了 | [先查等价，再谈原创](book/methods.zh-CN.md#m50) | [辨清先例与真正空白](book/prompts.zh-CN.md#p6) |
+| 方法有效，解释却出了问题 | [强推断](book/methods.zh-CN.md#m13) · [用长尾寻找机会](book/methods.zh-CN.md#m172) | [补推导](book/prompts.zh-CN.md#p7) · [查实证](book/prompts.zh-CN.md#v1) |
+| 系统越改越难维护 | [高内聚、低耦合、深模块](book/judgment.zh-CN.md#高内聚低耦合深模块) | [系统设计与协作](book/prompts.zh-CN.md#p11) |
+| 局部性能很好，全程依旧太慢 | [阿姆达尔定律](book/methods.zh-CN.md#m37) · [从极限倒推](book/methods.zh-CN.md#m170) | [数量级的提速](book/prompts.zh-CN.md#p12) |
+| 样件能做成，换一班人就不行 | [把熟手的判断教给系统](book/judgment.zh-CN.md#把熟手的判断教给系统) | [实验平台](book/prompts.zh-CN.md#p9) · [制造](book/prompts.zh-CN.md#p14) |
+| 写的每句话都对，读起来却很平 | [一句对白留多少](book/judgment.zh-CN.md#一句对白留多少) · [借鉴好作品](book/methods.zh-CN.md#t30) | [创作](book/prompts.zh-CN.md#p17) · [设计](book/prompts.zh-CN.md#p18) |
+| 当时听懂了，换道题又不会 | [让学生有机会犯一个有用的错](book/judgment.zh-CN.md#让学生有机会犯一个有用的错) | [讲清原理](book/prompts.zh-CN.md#p19) · [独立练习](book/prompts.zh-CN.md#p20) |
+| 该怎样选择、协作或帮助别人 | [选择何时翻转](book/methods.zh-CN.md#t13) · [谁仍然做不成](book/methods.zh-CN.md#t24) | [决策](book/prompts.zh-CN.md#p15) · [协作](book/prompts.zh-CN.md#p16) · [照料](book/prompts.zh-CN.md#p22) · [体验](book/prompts.zh-CN.md#p24) |
 
-## 接入自己的 AI 系统
+## 把一件做偏了的事接着做下去
 
-| 入口 | 用法 |
-|---|---|
-| [SKILL.md](SKILL.md) 和[中文指南](zh/core.md) | 将仓库放进系统的技能目录，文件夹命名为 `make-ai-better/`。按工作需要读取对应指南。 |
-| [运行中的提示词](prompts/zh/) | 在智能体需要做特定决定时，提供与当下相关的提示。 |
-| [本地组合工具](practice/README.zh-CN.md) | 离线网页、命令行和 Python 使用同一套选取规则。 |
-| [MCP 服务](connect/server.py) | 检索指南、组织任务、纠正方向、倒推性能预算、借鉴范例、检查结果还有什么缺口。 |
-| [行为对照实验](evaluation/README.zh-CN.md) | 分别改变关键条件和无关信息，观察判断、产出和工具操作怎样变化。 |
+```text
+先回到我的原话、后来明确的修改和实际做出的成果。哪一步把暂定的做法当成了最终目标？哪条结论靠的是反复转述的猜测？保留独立成立的发现，拿掉已经失效的限制。
 
-使用 Python 3.10 及以上版本，无需额外安装依赖。在仓库根目录试运行以下命令。
+假如当前方案完全成功，最难的部分还剩多少？如果已有成果比原先设想的更有价值，拿最好的现有工作来比，指出它多解释了什么、让谁第一次能做什么。禁止拿旧路线已经暴露的困难和新路线想象中的优势比较。
 
-```bash
-python connect/practice.py "证明卡在最后一步" --lang zh-CN --object formal --focus gap
-python connect/practice.py "同一份证明，先让我试" --lang zh-CN --object formal --mode coach
-python evaluation/run.py demo
+从可靠结果往前推，从目标往回找。找出两头接不上的具体一步。若几个方案都卡在这里，检查它们共用了哪个未经证实的前提。换一种表示、构造或工作方式，亲手把缺的那一步做出来，用结果决定接下来往哪里走。
+
+不降低目标，不挑有利样例，不因一次成败或我的语气改口。能做的现在就做，别停在复盘和计划上。
 ```
 
-使用 MCP 时，把下方路径改成本地仓库的绝对路径。支持 [plugin.json](plugin.json) 的宿主需提供 `RESEARCH_PYTHON` 和 `PACKAGE_ROOT`。提示词的放置与团队协作见[接入说明](INTEGRATION.zh-CN.md)。
+## 整本手册
 
-```json
-{
-  "mcpServers": {
-    "make-ai-better": {
-      "command": "python",
-      "args": ["-B", "/absolute/path/make-ai-better/connect/server.py"]
-    }
-  }
-}
-```
+[12 篇实例](book/judgment.zh-CN.md)　[30 个问题与 180 种方法](book/methods.zh-CN.md)　[24 组完整提示词](book/prompts.zh-CN.md)　[短提示与中途纠偏](book/quick.zh-CN.md)　[12 组对照练习](book/pairs.zh-CN.md)
 
-工具生成工作建议。它不会代你调用模型、操作设备或核实成果。是否有助于你的任务，需要用实际产出比较。
+[通用提示词](prompts/zh/system-prompt.md)　[按任务深入](prompts/zh/fieldwork.md)　[48 种具体做法](zh/moves.md)　[分领域指南](zh/core.md)
+
+下载 [web/index.html](https://github.com/Eidolve/Make-AI-Better/raw/refs/heads/main/web/index.html)，用浏览器打开。可以让工具推荐，也可以在「手册与方法」里跨章选段、调换顺序、一次复制。输入留在本页。
+
+## 用在产品和研究里
+
+- [技能与 MCP](INTEGRATION.zh-CN.md)　把原则、领域经验和当前任务分别放在助手能用到它们的地方。
+- [Python](practice/README.zh-CN.md) · [TypeScript、Rust、C、C++](sdk/README.zh-CN.md)　直接取用中英文内容，自由组合或按任务筛选。
+- [行为对照实验](evaluation/README.zh-CN.md)　改变一个该影响决定的事实，再单独改变无关措辞。观察系统的动作和最后的结果。
 
 [人机协作](https://github.com/Eidolve/Human-AI-Collaboration) · [模型可解释性实验室](https://github.com/Eidolve/Model-Interpretability-Lab) · [MIT 许可](LICENSE)

@@ -1,6 +1,6 @@
 # Make AI Better · Prompts for work in progress
 
-[中文](zh/fieldwork.md)
+[中文](zh/fieldwork.md) · [Full prompts](../book/prompts.md) · [Short prompts and fixes](../book/quick.md) · [Methods](../book/methods.md)
 
 Copy one block. For a new task, tell the agent what you want to accomplish and give it the material you have. To redirect work, paste the block into the current conversation. Choose by the help you want right now. For the same math problem, use section 2 to get the proof or section 7 to work it out yourself.
 
@@ -50,7 +50,7 @@ Judge separately whether the effect repeats, the explanation holds, the method h
 
 ## 3. Build systems and push performance
 
-### Build a system people can use
+### High cohesion, low coupling and deep modules
 
 ```text
 Work backward from real use to the capabilities the system needs. Identify everyday workloads, rare cases that matter, and work existing methods cannot do. Take one real task that retains the main difficulty from the ordinary entry point to the final outcome early. Find where components disagree about the meaning of inputs, state, and results.
@@ -62,10 +62,10 @@ An interface must distinguish situations that demand different responses. A queu
 Exercise the change under real workloads. Look for regressions on previously successful tasks and establish which workloads gained and which paid a cost. Deliver an integrated implementation someone else can take over.
 ```
 
-### Pursue an order-of-magnitude gain
+### Work backward from a limit
 
 ```text
-Translate a target that would change how people use the system into an end-to-end budget. A 100× speedup leaves 1% of the original time from start to usable result. Which stage would exceed the budget by itself even if everything else took zero time? Measure it.
+Use Amdahl’s law to bound what the local improvement can save across the entire job. Translate a target that would change how people use the system into an end-to-end budget. A 100× speedup leaves 1% of the original time from start to usable result. Which stage would exceed the budget by itself even if everything else took zero time? Measure it.
 
 Look first for a whole category of work you can eliminate. Could an invariant rule out part of the search, incremental updates avoid recomputation, a different layout eliminate transfers, or a new execution order reduce waiting? Measure compute, bandwidth, synchronization, and queues on actual workloads. Measure again after a breakthrough. The bottleneck may have moved.
 

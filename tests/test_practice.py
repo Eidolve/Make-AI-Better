@@ -67,6 +67,18 @@ class Selection(unittest.TestCase):
             for k in head + [v for _, v in add] + [end]:
                 self.assertTrue(p.TEXT[k]["en"] and p.TEXT[k]["zh"], k)
 
+    def test_handbook_and_native_catalog(self):
+        db = build.data()
+        self.assertEqual([i for t in db["topics"] for i in t["cards"]],
+                         [m["id"] for m in db["methods"]])
+        self.assertEqual(build.catalog(), (p.ROOT / "sdk/catalog.tsv").read_text(encoding="utf-8"))
+        self.assertIn("阿姆达尔定律", p.passages([37], "zh-CN"))
+        self.assertEqual(p.passages(["topic.9", "F04"]),
+                         db["topics"][8]["en"] + "\n\n" + p.TEXT["F04"]["en"])
+        self.assertNotEqual(p.passages(["pair.scene.A"]), p.passages(["pair.scene.B"]))
+        self.assertIn("Amdahl", p.passages(["field.6"]))
+        self.assertEqual(len(db["stories"]), 12)
+
     def test_server_as_a_client_sees_it(self):
         calls = {
             "list_guides": {"language": "zh-CN", "query": "F04"},

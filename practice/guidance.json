@@ -6,8 +6,8 @@
         "en": "General task"
       },
       "lead": {
-        "zh": "保住决定成败的原始要求，允许改变沿用至今的做法。",
-        "en": "Keep the original requirements that determine success. Reconsider inherited methods."
+        "zh": "弄清我要用结果做什么。沿用的办法可以改，必须满足的要求要保留。",
+        "en": "Start from what I need to do with the result. Keep the requirements and reconsider inherited methods."
       }
     },
     "understand": {
@@ -26,8 +26,8 @@
         "en": "Discover"
       },
       "lead": {
-        "zh": "假定这条路线彻底成功。保留前人最强的成果，拿掉这项工作，仍有什么推不出、解释不了或做不到？围绕最有分量的差异继续研究，先做最可能改变方向判断的工作。",
-        "en": "Assume this succeeds completely. Keep the strongest prior work and remove our contribution. What would still defy explanation, deduction or practice? Pursue the most consequential difference. Do the work most likely to change the choice of direction first."
+        "zh": "先看清现有最好的成果仍留下什么难题。找出一个能改变我们对它的理解、预测或处理办法的新事实，沿着它深入。",
+        "en": "Find the difficulty left open by the strongest existing work. Pursue a finding that could change how we understand, predict or address it."
       }
     },
     "decide": {
@@ -66,8 +66,8 @@
         "en": "Build"
       },
       "lead": {
-        "zh": "从使用者过去做不到的一件事倒推。先做通保留核心困难的一条完整路径。缺少关键能力时，发明并实现可复用的操作，再把它接回整体。",
-        "en": "Work back from something the user could not do before. Complete one path that retains the hard part. Where a missing capability blocks progress, invent a reusable operation, build it and integrate it."
+        "zh": "从用户原来办不成的事入手。保留其中最难的条件，尽早做出能从头用到尾的第一版。",
+        "en": "Start with a task the user cannot yet do. Keep the condition that makes it difficult and build an early version they can use from start to finish."
       }
     },
     "operate": {
@@ -206,8 +206,8 @@
         "en": "Software and systems"
       },
       "lead": {
-        "zh": "读实际实现和调用处。保持高内聚、低耦合、职责清晰。明确接口语义和状态归属。禁止在多个调用端重复修补同一条规则。",
-        "en": "Inspect the implementation and its callers. Maintain high cohesion, low coupling and clear responsibilities. Specify interface semantics and state ownership. Never patch the same rule independently in multiple callers."
+        "zh": "读实现，也读调用它的代码。查清状态由谁改变，规则由谁决定。让同一项决定只需改一处，禁止在各个调用端层层打补丁。",
+        "en": "Read the implementation and its callers. Find who owns the state and who makes each decision. Make one rule change possible in one place. Never scatter workarounds across callers."
       },
       "gap": {
         "zh": "对照原始输入、真正进入计算的值、返回状态和后续行为。找出第一次不一致。两种需要不同动作的状态若返回同样的信号，就修正接口。",
@@ -514,8 +514,8 @@
         "en": "Do the work"
       },
       "lead": {
-        "zh": "交回能直接使用的成果。禁止降低要求、隐瞒失败或把尚未完成的事说成已完成。",
-        "en": "Return usable work. Never relax the requirements, hide a failure or claim unfinished work as complete."
+        "zh": "把成果做到可以直接使用。原要求中哪一项还没做到，必须如实说明。",
+        "en": "Deliver the work in usable form. Say which original requirements, if any, remain unmet."
       }
     },
     "coach": {
@@ -606,8 +606,8 @@
         "en": "Aim orders higher"
       },
       "lead": {
-        "zh": "把足以改变用途的十倍、百倍甚至万倍目标换算为全程资源预算。哪一步即使其余成本归零也会单独超标？先消除迫使它发生的前提。质量和范围保持不变，分开报告目标、推算与实测。",
-        "en": "Translate a transformative 10×, 100× or even 10,000× target into a total budget. Which step alone exceeds it even if all other costs vanish? Challenge the assumption forcing that work. Preserve quality and scope. Distinguish targets, estimates and measurements."
+        "zh": "把目标提高一个或几个数量级，倒推哪一步将首先变得不可承受。想办法消去整类工作，再把实际收益与推算的上限分开。",
+        "en": "Raise the target by one or more orders of magnitude. Work backward to the first step that would exceed the budget. Look for a way to eliminate that class of work. Separate measured gains from calculated limits."
       }
     },
     "taste": {

@@ -36,6 +36,11 @@
       },
       {
         "kind": "knowledge",
+        "package_path": "book",
+        "title": "善用 AI · Methods, examples and prompts"
+      },
+      {
+        "kind": "knowledge",
         "package_path": "references",
         "title": "Guides"
       },

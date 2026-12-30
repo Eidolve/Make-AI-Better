@@ -2,9 +2,9 @@
 
 For work whose aim is new knowledge in any field: a theory, a proof, a measurement, a method, a design principle, an interpretation. `methods.md` gives what makes a claim hold in each field. `data.md` covers numbers.
 
-## The shape of a piece of research
+## What makes the question worth pursuing?
 
-Question, insight, formulation, method, result, consequence.
+[Choosing a problem](../book/methods.md#t1) · [Derivations](../book/methods.md#t15) · [Research in progress](../book/methods.md#t9)
 
 - Question: an important problem, and the reason existing approaches do not solve it.
 - Insight: what you see that makes a new solution possible.
@@ -69,6 +69,10 @@ Work on the limitation that dominates. Ask whether a change of representation or
 - When two explanations fit what is seen, find the observation on which they differ and make it before building on either. An early wrong assumption decides which data are gathered for many steps after.
 - When a result contradicts expectation, keep it in view. It may mean a wrong assumption, a missing variable, a failed approximation, a change of regime, or something new. Pursue it if it would change the picture. Leave it if it carries no information.
 - After a result, ask which parts are accidental and which are stable, what can vary while the relation still holds, whether it is a special case of something more general, and what it predicts that nobody has looked at.
+
+### Look for opportunities in the long tail
+
+Study rare successes and costly failures separately. Choose a pair of close cases that the usual account struggles to explain. Do they straddle a threshold? Did the order of operations change? Predict the outcome of a third case and try it on fresh material. Preserve the unexplained results to guard against fitting a story to the same few cases.
 
 ## When progress stops
 

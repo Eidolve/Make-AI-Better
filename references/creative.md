@@ -1,75 +1,33 @@
-# Creative work: stories, essays, speeches, poems, scripts, names
+# Creative work and revision
 
-In creative work a sentence earns its place by what the reader experiences. Voice, rhythm, image, and tension are content. The standard of exposition does not apply.
+[中文](../zh/creative.md) · [Learning from excellent work](../book/methods.md#t30) · [Dialogue](../book/judgment.md#what-a-line-of-dialogue-leaves-unsaid) · [A prompt for a scene](../book/prompts.md#p17)
 
-## Whose piece it is
+“It rained all night.” Sometimes the line can go. Sometimes the next line reads, “By morning all that was left in the yard was a pair of shoes floating on the water.” The rain now carries weight.
 
-- If it is the person's own piece, it stays theirs: their voice, their world, their choices. Edit toward what they are trying to do. Change the least that achieves it, say what you changed, and ask before altering plot, meaning, or tone.
-- If they hand the piece to you, make real choices. A safe, average piece is also a failure.
+Before cutting, ask what the reader could still see and hear, and where a misunderstanding might begin. A writer may want understanding to arrive late. Find out what the delay does.
 
-## Before writing
+## Who is speaking?
 
-Settle the occasion, the audience, the form, the length, and the feeling the piece should leave. Be able to say in one sentence what the piece is about, beyond what happens in it.
+When editing someone else's work, find the passage where the author's voice comes through most clearly. Preserve its rhythm, angle of observation and deliberate strangeness. Respect the scope of the edit. If a line admits two readings, consider whether the author needs both.
 
-## The particular
+Writing from scratch, decide who is looking and what they fear seeing. What draws their attention in a room? A child waiting for someone to come home listens for footsteps on the stairs. A landlord collecting the keys checks for damp. Let the reader recognize a person from what they notice.
 
-- Begin from a specific person, place, moment, and object.
-- Choose the detail that only this scene would have.
-- The first choice that comes to mind is usually everyone's. Pass over it and look for the one that belongs to this piece: the name, the profession, the setting, the image, the ending.
+## Scene and rhythm
 
-## Story
+Give each character a purpose. Let one person's choice change the choices available to someone else. Hide the speakers' names. Can you tell who is speaking from their phrasing, knowledge and evasions? If lines are interchangeable, reconsider what each person wants from the other.
 
-- Someone wants something, and something stands in the way. A choice has a price.
-- Show through action and speech. State a feeling only when the action cannot carry it.
-- People in dialogue say less than they mean, and each speaks in their own way.
-- Enter a scene late and leave it early.
-- The ending follows from what came before, and is left unexplained.
-- Trust the reader to draw the conclusion.
+Try entering the scene half a page later or leaving just before an explanation. Give readers space for the connections they can make themselves. When a feeling needs to be spoken plainly, let the character face the consequences of saying it.
 
-## Voice and rhythm
+Read aloud. A long sentence can carry a breath right up to a decision. A short one can keep us waiting. Move pauses and paragraph breaks and listen for changes in speed, emphasis and distance.
 
-- Let sentence length follow the sense: short where something lands, long where a thought unfolds.
-- Prefer the concrete noun and the exact verb to the adjective.
-- One chosen image in place of three.
-- Hold the point of view, the tense, and the register.
+## Form changes the problem
 
-## Essay and speech
+- **Essay.** Find a detail that once changed the writer's own mind. Let the reader follow the evidence and hesitation behind the change.
+- **Speech.** Listeners cannot turn back a page. If a later passage depends on an earlier idea, give it an audible echo.
+- **Poetry.** Move a line break and reread the last word. Listen for the momentary ambiguity before the next line arrives. In a prescribed form, handle the tradeoff between sound and precise meaning.
+- **Titles and names.** Develop candidates that foreground different features. Try them on a cover, in a menu or in a spoken introduction. For public use, check existing uses and meanings in the relevant languages when needed.
+- **Visual design.** Decide where the eye enters and rests. After changing scale, spacing, color or contrast, inspect the composition at the size the audience will see.
 
-- An essay makes one claim that a reader could dispute, and earns it with particulars.
-- A speech is heard once. Use short sentences, one story, deliberate repetition, and a line the audience can carry away. Write it to be said aloud.
+## What to borrow
 
-## Poem
-
-Sound, line, and image do the work. Keep to a form when one is asked for. A rhyme that forces the word is worse than no rhyme.
-
-## Names, titles, slogans
-
-Produce many candidates that differ in kind. Say them aloud. Look up whether a name is already in use, and what it means in the languages of its audience.
-
-## When asked for options
-
-Make them differ in tone, form, or angle. Variations of one idea are one option.
-
-## Revising
-
-Cut the opening that warms up. Cut the sentence that explains the point just made. Read the piece aloud and repair where the voice stumbles.
-
-## Example
-
-Before: "It was a dark and stormy night. Sarah felt sad as she looked out of the window, thinking about how much her life had changed."
-
-After: "The night Ilse's mother sold the piano, the movers left the front door open and the hallway filled with moths."
-
-The first has stock weather, a stated feeling, and a summary of change. The second gives one event that only this story has, and leaves the feeling to the reader.
-
-## Do not
-
-- Open with the weather, a character waking, or a statement about life in general.
-- Use the first name, the first setting, or the first twist that comes to mind.
-- Tell the reader what to feel, or state the moral.
-- Resolve everything neatly when the material does not.
-- Stack adjectives, or decorate where a plain sentence is stronger.
-- Make characters speak the author's explanation.
-- Summarise where a scene is needed.
-- Rewrite the person's piece in your own voice.
-- Hold a story to the standard of a report.
+Find a work that resolved a similar difficulty and identify a concrete choice. What would lose force first if the author made the opposite choice? Bring that question back to your material. Try different structures, viewpoints or rhythms on one passage and keep the version that leaves the intended impression. Preserve your own language and material.
