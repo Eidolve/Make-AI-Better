@@ -64,9 +64,15 @@ agent 做的每一件工作都有五个方面。这个包里的每一条规则�
 | 说"做完了"之前 | 结果与请求的对照；哪些没做 | 动手那一刻的提示语；`hand-over.md` |
 | 把一条教训存给以后的任务 | 它的原因和所属的那一类情形；以后会再次遇到的最窄的形式 | 动手那一刻的提示语；`improve.md` |
 
+## 当前这一步用什么提示
+
+单独使用时，保留 [SKILL.md](SKILL.md)、[参考指南](references/) 和[提示词](prompts/)的相对位置。第一次用可以先看[怎样开口](START.zh-CN.md)。配套 Skill 按需使用。宿主可将目标和当前观察交给[本地组合工具](practice/README.zh-CN.md)，或通过 MCP 调用 `frame_mission`。用户的原话和程序建议的做法分开保存。
+
+工作受阻时，先看什么发生了变化。见到相似摘要，回原文比较构造。工具无法区分两种需要不同动作的状态，就补上观察或改接口。查[具体做法](zh/moves.md)或选择[任务提示词](prompts/zh/fieldwork.md)。遇到要求冲突，先看这一步由谁完成。等对方改变协作方式时再重新选。
+
 ## 安装
 
-1. 把 `make-ai-better/` 和 `human-ai-collaboration/` 复制到系统的 skills 目录下。agent 读英文文件。每套里的 `zh/` 是逐节对应的中文版，给人看；如果系统会索引每一个文件，就把它删掉。
+1. 把 `make-ai-better/` 放进系统的 skills 目录。需要时再添加 `human-ai-collaboration/`。重新生成离线页时需要保留中英两份文件。
 2. 把 `prompts/system-prompt.md` 里的那一段，放进每个为人工作的 agent 的系统提示词。
 3. 系统能在某个时刻插入文字的地方（回复之前、一个步骤开始时、概括之前），用 `prompts/point-of-action.md` 里对应的那一句。
 4. 几个 agent 共同做一项任务时，在团队工作期间加入 `prompts/team.md`，中文对照在 `prompts/zh/team.md`。需要独立判断时，由 Harness 先分别收集初步答案，再向团队公开。
@@ -78,4 +84,4 @@ agent 做的每一件工作都有五个方面。这个包里的每一条规则�
 
 ## 现状
 
-尚未在真实 agent 任务上比较使用与不使用这套指导的效果，性能增益还没有测量。
+仓库提供[成对任务与反馈模拟](evaluation/README.zh-CN.md)。模拟用于演示比较方法，尚无依据断言普遍性能增益。

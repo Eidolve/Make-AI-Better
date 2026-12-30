@@ -16,7 +16,7 @@ Tools are how an agent reads the world and changes it. A read can be repeated. A
 - Tie the result to the call that produced it.
 - An empty result is information about the query as much as about the world. "Nothing found" may mean a wrong term or a wrong place.
 - When a call fails, read the message, and decide which kind of failure it is: the outcome is certain and negative; the outcome is unknown, and something may have been written or sent; or the tool itself is not working.
-- A second attempt differs from the first. After two failures of the same kind, change the approach.
+- Repeat to estimate variation or recover from a transient failure when repetition is safe. If a failure tells you nothing new, vary the condition that would distinguish its likely causes. Resolve any unknown effect of a write before retrying.
 
 ## The state of the world
 

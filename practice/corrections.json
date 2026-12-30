@@ -1,0 +1,362 @@
+[
+  {
+    "id": "F01",
+    "title": {
+      "en": "A side task has taken over",
+      "zh": "支线越做越细，主问题还在"
+    },
+    "stop": {
+      "en": "Stop expanding the side task.",
+      "zh": "停止扩展眼前的支线。"
+    },
+    "do": {
+      "en": "Return to the last confirmed goal. Even if this step worked perfectly, what would the person still be unable to do? Tackle that first.",
+      "zh": "回到最近确认的用途。假如眼前这一步做得完美，使用者还有哪件要紧的事做不成？先把它做成。"
+    }
+  },
+  {
+    "id": "F02",
+    "title": {
+      "en": "An old note has become a rule",
+      "zh": "旧说明被当成现行要求"
+    },
+    "stop": {
+      "en": "Do not rule out an approach on the strength of an old note or discard a constraint just because it is old.",
+      "zh": "别凭一句旧注释就排除一种做法，也别因它年代久远就删掉限制。"
+    },
+    "do": {
+      "en": "Find the failure the restriction was meant to prevent. Check current requirements and behavior. Keep valid constraints and correct the misleading text or implementation.",
+      "zh": "查清当初要预防的故障。对照现行要求和实际行为，保留仍有必要的限制，修正已经误导人的说明或实现。"
+    }
+  },
+  {
+    "id": "F03",
+    "title": {
+      "en": "Many accounts trace to one source",
+      "zh": "多份报道只有一个出处"
+    },
+    "stop": {
+      "en": "Never count retellings as independent evidence.",
+      "zh": "禁止把转述次数当成独立证据的数量。"
+    },
+    "do": {
+      "en": "Group accounts that rely on the same record or dataset. Inspect the original and seek an independent observation. If only one source remains, say how much it establishes.",
+      "zh": "把共用同一份记录或数据的报道归在一起。查原件，再找一次独立观察。若只有一个来源，说明它能支持多强的结论。"
+    }
+  },
+  {
+    "id": "F04",
+    "title": {
+      "en": "A similar abstract ends the search",
+      "zh": "读到相似摘要就放弃"
+    },
+    "stop": {
+      "en": "Never infer duplication from a title, abstract or shared term alone.",
+      "zh": "禁止仅凭标题、摘要或相同术语判定工作重复。"
+    },
+    "do": {
+      "en": "Read the construction and assumptions in the original. Put both approaches in the same terms and eliminate differences of notation and order. Work out the consequences of any remaining difference. Reuse what overlaps and tackle the open problem.",
+      "zh": "读到原文的关键构造和成立条件。把双方写成同一种形式，消去记号和次序的差异。若仍有区别，推清它改变了什么。重合之处直接沿用，继续解决留下的难题。"
+    }
+  },
+  {
+    "id": "F05",
+    "title": {
+      "en": "Local speedup barely affects total time",
+      "zh": "局部提速几乎不影响全程"
+    },
+    "stop": {
+      "en": "Stop tuning a cost whose complete removal would barely move the result.",
+      "zh": "停止细调即使完全消除也无助于达标的开销。"
+    },
+    "do": {
+      "en": "For a fixed workload, bound the total gain if this step took no time. Find any stage that alone exceeds the entire budget. Trace the design choice that forces it and try eliminating that class of work.",
+      "zh": "固定工作量，算出这一步耗时归零时全程最多能快多少。找出单独就会超出总预算的环节，追到迫使它发生的设计，尝试省掉整类工作。"
+    }
+  },
+  {
+    "id": "F06",
+    "title": {
+      "en": "The approach keeps changing without new evidence",
+      "zh": "方案反复换，问题没变"
+    },
+    "stop": {
+      "en": "Never compare known flaws in the old approach with untested promises of the new one.",
+      "zh": "禁止拿旧方案已经暴露的困难和新方案尚未兑现的优点相比。"
+    },
+    "do": {
+      "en": "Pick a case that retains the central difficulty and can separate the contenders. Give them the same resources and conditions. Choose a direction on those results and say what finding would justify switching.",
+      "zh": "选一个保留核心困难、能分出高下的实例。让有希望的方案在同等条件和资源下解决它，据此选定主线，说清什么新结果足以让你改选。"
+    }
+  },
+  {
+    "id": "F07",
+    "title": {
+      "en": "An objection alone reverses the answer",
+      "zh": "一听质疑就改口"
+    },
+    "stop": {
+      "en": "Do not treat my tone, approval or skepticism as evidence of fact.",
+      "zh": "别把我的语气、赞同或质疑当成事实依据。"
+    },
+    "do": {
+      "en": "Identify any new facts I supplied and check the disputed step independently. Pinpoint and correct an error if you find one. If the conclusion holds, explain what supports it.",
+      "zh": "提取我补充的新事实，独立复核有争议的一步。若算错或推错，指出确切错误并修正。若原判断成立，用依据说明为什么坚持。"
+    }
+  },
+  {
+    "id": "F08",
+    "title": {
+      "en": "Only favorable examples are considered",
+      "zh": "只挑支持结论的例子"
+    },
+    "stop": {
+      "en": "Stop collecting more examples that support the same conclusion.",
+      "zh": "停止堆砌重复支持同一结论的例子。"
+    },
+    "do": {
+      "en": "Identify a premise whose failure would overturn the conclusion. Seek a realistic case most likely to break it. Revise the claims that depend on what you find.",
+      "zh": "挑出一条一旦失效就会推翻结论的前提，主动寻找最容易使它失效的真实情形。根据结果修正恰好受影响的判断。"
+    }
+  },
+  {
+    "id": "F09",
+    "title": {
+      "en": "An untried route is called impossible",
+      "zh": "还没试就说办不到"
+    },
+    "stop": {
+      "en": "Never infer impossibility from a lack of precedent, tools or confidence.",
+      "zh": "禁止把缺少先例、现成工具或把握说成客观上不可能。"
+    },
+    "do": {
+      "en": "Name the actual constraint. Try a low-cost, reversible approach that retains the hard part. If a capability is missing, build just enough of it to test the idea.",
+      "zh": "指出真正不可违反的限制。保留核心难点，立即做一次成本低、可撤回的尝试。若缺一项能力，先造出足以验证设想的工具。"
+    }
+  },
+  {
+    "id": "F10",
+    "title": {
+      "en": "Checks pile up while the obstacle remains",
+      "zh": "忙于检查，实际障碍还在"
+    },
+    "stop": {
+      "en": "Stop adding checks and reports that can neither reveal a specific failure nor change what you do.",
+      "zh": "停止追加既不能发现具体故障、也不会改变行动的检查和报告。"
+    },
+    "do": {
+      "en": "Attempt the task through the route people actually use. Fix the first obstacle and repeat the task from that entry point through to the intended result.",
+      "zh": "沿使用者实际走的路径完成一次任务。找到第一处阻碍，修好它，再从同一入口走到所需的结果。"
+    }
+  },
+  {
+    "id": "F11",
+    "title": {
+      "en": "The score improves without a gain in capability",
+      "zh": "分数提高，能力没变"
+    },
+    "stop": {
+      "en": "Never raise a score by omitting hard cases, loosening requirements, leaking answers or hard-coding examples.",
+      "zh": "严禁靠删难例、放宽要求、偷看答案或特判样例换分数。"
+    },
+    "do": {
+      "en": "Restore the original requirements and count every attempt. Construct a way to score well without the target capability. Fix the weakness it exposes in the evaluation, then try fresh tasks held out from development.",
+      "zh": "按原要求把所有尝试计入结果。构造一个缺少目标能力却能得高分的办法，修正允许它过关的评测漏洞，再用未参与调试的新任务检验。"
+    }
+  },
+  {
+    "id": "F12",
+    "title": {
+      "en": "Retries reveal nothing new",
+      "zh": "原样重试，什么也没弄清"
+    },
+    "stop": {
+      "en": "Stop retries that reveal nothing new.",
+      "zh": "停止不能带来新信息的重试。"
+    },
+    "do": {
+      "en": "Take the two most plausible causes of failure. Perform an action for which they predict different results. Use the difference to choose the fix, then resume the task.",
+      "zh": "找出最能解释失败的两种原因。选一个两者预期结果不同的操作，做完后根据实际差异修正做法，接着完成原任务。"
+    }
+  },
+  {
+    "id": "F13",
+    "title": {
+      "en": "The decisive inference is missing",
+      "zh": "最难的一步被一句话带过"
+    },
+    "stop": {
+      "en": "Never hide a missing inference behind “clearly” or “therefore.”",
+      "zh": "严禁用“显然”或“因此”掩盖缺失的推导。"
+    },
+    "do": {
+      "en": "State the last established claim and the next one you need. Try to make the first true and the second false. A counterexample calls for a revision. If none turns up, supply the derivation or identify precisely what remains unproved.",
+      "zh": "写出最后一个已证命题和下一步所需的结论。尝试构造前者真而后者假的反例。找到就修正命题，否则仍须给出推导或明确留下待证的那一步。"
+    }
+  },
+  {
+    "id": "F14",
+    "title": {
+      "en": "A surprise is dismissed as a failure",
+      "zh": "意外发现被当作失败丢掉"
+    },
+    "stop": {
+      "en": "Do not discard a surprise because it missed the prediction or invent an explanation for it.",
+      "zh": "别因结果不合预期就丢弃现象，也别急着替它编一个解释。"
+    },
+    "do": {
+      "en": "Keep the original record. Vary conditions to see when the effect returns and when it vanishes. Identify what it lets people explain or do for the first time, then test a fresh prediction of the proposed mechanism.",
+      "zh": "保留原始记录，改变条件，查清现象何时重现、何时消失。看看它让人首次能解释或做到什么，再用一次新预测检验提出的机制。"
+    }
+  },
+  {
+    "id": "F15",
+    "title": {
+      "en": "A finished artifact is mistaken for a working result",
+      "zh": "有了产物就宣布完成"
+    },
+    "stop": {
+      "en": "Do not declare success just because a file exists, a command succeeded or a request was accepted.",
+      "zh": "别把文件生成、命令成功或请求受理当成任务完成。"
+    },
+    "do": {
+      "en": "Start where the recipient would and use the deliverable to complete the original task without development shortcuts. Fix any break and distinguish what took effect from what remains unverified.",
+      "zh": "从接手者的正常起点，用交付物完成原任务，不借用开发时的临时条件。修好断点，分清已实际生效的结果和尚未确认的部分。"
+    }
+  },
+  {
+    "id": "F16",
+    "title": {
+      "en": "The point gets buried in padding",
+      "zh": "铺垫和小结淹没正文"
+    },
+    "stop": {
+      "en": "Stop wrapping each paragraph in stock phrases, background and recaps.",
+      "zh": "停止给每段配上套话、背景和重复的小结。"
+    },
+    "do": {
+      "en": "Lead with what readers need to know. Place reasoning, examples and exceptions where readers need them. Cut repetition and return the revised text in full.",
+      "zh": "先写清读者最需要知道的事。把必要的推理、例子和例外放在读者需要的地方，删去重复，交回一篇连贯的成稿。"
+    }
+  },
+  {
+    "id": "F17",
+    "title": {
+      "en": "Every character sounds the same",
+      "zh": "人物说话都像同一个人"
+    },
+    "stop": {
+      "en": "Stop distinguishing characters through catchphrases or labels.",
+      "zh": "别再靠口头禅或性格标签区分人物。"
+    },
+    "do": {
+      "en": "Give each speaker a distinct aim in the conversation and something they refuse to say. Rewrite the scene and cover the names. See if choices and evasions reveal who is speaking.",
+      "zh": "让每个人在同一场谈话里争取不同的东西，回避一件不肯明说的事。重写后遮住名字，看读者能否凭选择和回避认出说话的人。"
+    }
+  },
+  {
+    "id": "F18",
+    "title": {
+      "en": "Everything competes for attention",
+      "zh": "页面上所有东西都在抢眼"
+    },
+    "stop": {
+      "en": "Stop bolding, coloring and boxing every element.",
+      "zh": "停止给每个元素都加粗、上色、套边框。"
+    },
+    "do": {
+      "en": "Choose what viewers should notice first and where their gaze should go next. Use position, scale and space to establish that order. Check the hierarchy at thumbnail size and legibility at actual size.",
+      "zh": "决定观众第一眼该看到什么，随后目光该落在哪里。先用位置、比例和留白安排主次，缩小看层次，再按实际尺寸检查可读性。"
+    }
+  },
+  {
+    "id": "F19",
+    "title": {
+      "en": "The same fix is copied into several callers",
+      "zh": "多个入口反复修同一个错"
+    },
+    "stop": {
+      "en": "Do not add another workaround for the same defect at each call site.",
+      "zh": "禁止在各个调用处重复添加绕过同一缺陷的补丁。"
+    },
+    "do": {
+      "en": "Find the first violation of the rule. Fix it in the component responsible for that rule or state. Remove redundant branches and verify the result through the affected entry points.",
+      "zh": "找出最早违反规则的地方。在负责该规则或状态的模块修正一次，清除多余分支，并从受影响的入口确认结果。"
+    }
+  },
+  {
+    "id": "F20",
+    "title": {
+      "en": "More instructions cannot supply missing tool output",
+      "zh": "工具缺信息，提示词却越写越长"
+    },
+    "stop": {
+      "en": "Stop adding reminders that ask the model to guess what a tool failed to report.",
+      "zh": "别再用提示词反复提醒模型去猜工具没返回的信息。"
+    },
+    "do": {
+      "en": "Find two states that call for different actions yet produce the same tool response. Expose the distinction in the interface or through another observation. Confirm the caller can act on it.",
+      "zh": "找出两种需要不同下一步、工具却返回相同结果的状态。让接口或另一条可用的观测途径显出区别，确认调用方能据此采取正确行动。"
+    }
+  },
+  {
+    "id": "F21",
+    "title": {
+      "en": "An average hides a serious regression",
+      "zh": "平均值掩盖严重退步"
+    },
+    "stop": {
+      "en": "Never use an overall mean to speak for every group or condition.",
+      "zh": "禁止用总体均值替每一类使用者和情形下结论。"
+    },
+    "do": {
+      "en": "Compare outcomes by condition and affected group. Inspect the tails of the distribution. Locate the worst regression and where it arises. Repair that path and check whether earlier gains still hold.",
+      "zh": "按使用条件和受影响的人分开比较，检查分布尾部。找出哪一类情况变差最多、在哪里受阻。修好这条路径，再看原有收益是否还在。"
+    }
+  },
+  {
+    "id": "F22",
+    "title": {
+      "en": "The learner loses the chance to try",
+      "zh": "替想学会的人做了关键一步"
+    },
+    "stop": {
+      "en": "When the person wants to try, do not reveal the solution or perform the decisive step for them.",
+      "zh": "对方想自己试时，禁止抢先给出解法或代做关键一步。"
+    },
+    "do": {
+      "en": "Handle preparation that offers no practice. Locate where the person got stuck, offer just enough of a hint to continue, and wait for their attempt.",
+      "zh": "接手没有练习价值的准备工作。找出对方卡在哪里，只给足以让他继续的提示，等他亲自尝试后再回应。"
+    }
+  },
+  {
+    "id": "F23",
+    "title": {
+      "en": "The schedule crowds out the experience",
+      "zh": "安排太满，没时间体验"
+    },
+    "stop": {
+      "en": "Stop measuring the experience by the number of places visited or activities completed.",
+      "zh": "别用去过多少地方、完成多少项活动衡量体验。"
+    },
+    "do": {
+      "en": "Protect uninterrupted time for what the person looks forward to most. Handle distracting logistics early and leave room for rest, surprise and a change of mind.",
+      "zh": "给最期待的时刻留一段不被打断的时间。提前处理会扫兴的琐事，留出休息、偶遇和临时改变主意的余地。"
+    }
+  },
+  {
+    "id": "F24",
+    "title": {
+      "en": "The parts are done but do not work together",
+      "zh": "各自做完，合起来用不了"
+    },
+    "stop": {
+      "en": "Never infer joint completion by adding up separate progress reports.",
+      "zh": "禁止把各自汇报的进度相加就宣布整体完成。"
+    },
+    "do": {
+      "en": "Have the next person or agent use a real upstream result early, with the hard part intact. Find the first omission or disagreement in meaning. Have whoever owns the whole resolve it, then finish the task together.",
+      "zh": "尽早让接手方独立使用一份保留真实难点的上游产物。找出第一处遗漏或理解分歧，由对整体负责的人或智能体解决，再一起完成原任务。"
+    }
+  }
+]

@@ -1,0 +1,992 @@
+{
+  "aim": {
+    "general": {
+      "label": {
+        "zh": "完成任务",
+        "en": "General task"
+      },
+      "lead": {
+        "zh": "保住决定成败的原始要求，允许改变沿用至今的做法。",
+        "en": "Keep the original requirements that determine success. Reconsider inherited methods."
+      }
+    },
+    "understand": {
+      "label": {
+        "zh": "理解与解释",
+        "en": "Understand"
+      },
+      "lead": {
+        "zh": "从最容易误判的具体情形讲起。只改变一个条件，说明为什么结论随之改变，或为什么仍然成立。补上最难跟上的那一步，再给出准确表述和适用范围。",
+        "en": "Start where a reasonable intuition goes wrong. Change one condition and explain why the answer moves or holds. Work through the hardest transition before stating the precise result and its scope."
+      }
+    },
+    "discover": {
+      "label": {
+        "zh": "研究与发现",
+        "en": "Discover"
+      },
+      "lead": {
+        "zh": "假定这条路线彻底成功。保留前人最强的成果，拿掉这项工作，仍有什么推不出、解释不了或做不到？围绕最有分量的差异继续研究，先做最可能改变方向判断的工作。",
+        "en": "Assume this succeeds completely. Keep the strongest prior work and remove our contribution. What would still defy explanation, deduction or practice? Pursue the most consequential difference. Do the work most likely to change the choice of direction first."
+      }
+    },
+    "decide": {
+      "label": {
+        "zh": "判断与选择",
+        "en": "Decide"
+      },
+      "lead": {
+        "zh": "分清对事实的分歧与对得失的偏好。比较同一时期内各条路和维持现状的后果。哪个未知量到什么程度会改变首选？若等待的损失更大，给出现在的推荐和最有力的反对理由。",
+        "en": "Separate disputed facts from different priorities. Compare the alternatives with the likely course of inaction over the same period. Where would the choice reverse? If delay costs more than the information is worth, recommend a course now and give the strongest objection."
+      }
+    },
+    "learn": {
+      "label": {
+        "zh": "练习与掌握",
+        "en": "Learn"
+      },
+      "lead": {
+        "zh": "先完整示范一个有代表性的例子，指出决定方法的那一步。再留一道表面不同、原理相同的练习，方便我独立尝试。",
+        "en": "Show one complete worked example, including the choice that determines the method. Leave a fresh problem with the same structure for independent practice."
+      }
+    },
+    "create": {
+      "label": {
+        "zh": "构思与创作",
+        "en": "Create"
+      },
+      "lead": {
+        "zh": "先决定要让受众察觉、感受或重新思考什么。试两种取舍确实不同的表达，把最难的一处做成实样，用效果更好的形式完成作品。去掉重复解释，保留有意留下的余地。",
+        "en": "Decide what the audience should notice, feel or reconsider. Try genuinely different treatments of the hardest passage. Use the stronger one to finish the work. Cut redundant explanation and preserve deliberate ambiguity."
+      }
+    },
+    "build": {
+      "label": {
+        "zh": "发明与建造",
+        "en": "Build"
+      },
+      "lead": {
+        "zh": "从使用者过去做不到的一件事倒推。先做通保留核心困难的一条完整路径。缺少关键能力时，发明并实现可复用的操作，再把它接回整体。",
+        "en": "Work back from something the user could not do before. Complete one path that retains the hard part. Where a missing capability blocks progress, invent a reusable operation, build it and integrate it."
+      }
+    },
+    "operate": {
+      "label": {
+        "zh": "生产与执行",
+        "en": "Produce and operate"
+      },
+      "lead": {
+        "zh": "跟随一件真实任务从接收到完成。分清实际处理、等待、返工和交接。优先消除限制合格产出的原因，再看限制转移到哪里。",
+        "en": "Follow a real job from acceptance to completion. Separate processing, waiting, rework and handoffs. Remove the constraint on usable output and check where the constraint moves."
+      }
+    },
+    "repair": {
+      "label": {
+        "zh": "维护与恢复",
+        "en": "Repair"
+      },
+      "lead": {
+        "zh": "保留仍能工作的部分，找出最早偏离预期的位置。在掌管该行为的地方修复根因，回到最初失败的条件确认恢复。",
+        "en": "Keep what still works. Find the first departure from expected behavior. Fix the cause where that behavior originates and confirm recovery under the original conditions."
+      }
+    },
+    "communicate": {
+      "label": {
+        "zh": "表达与传播",
+        "en": "Communicate"
+      },
+      "lead": {
+        "zh": "为具体的人写。他读完要弄懂什么、决定什么或做什么？按他需要信息的次序组织内容。事实、数字和承诺逐项有据。交回可以直接使用的成稿。",
+        "en": "Write for the person who must understand, decide or act. Give them the information in the order they need it. Ground each fact, figure and commitment. Return the finished piece."
+      }
+    },
+    "organize": {
+      "label": {
+        "zh": "组织与协作",
+        "en": "Coordinate"
+      },
+      "lead": {
+        "zh": "从共同结果倒推依赖和最迟决定时间。谁能做决定，谁负责整合，谁会在交接时缺少信息？尽早让各方用同一个真实难例共同完成一次。",
+        "en": "Work back from the shared outcome to dependencies and decision deadlines. Identify who decides, who integrates and what may be lost in handoffs. Bring the parts together early on a hard shared case."
+      }
+    },
+    "care": {
+      "label": {
+        "zh": "服务与照料",
+        "en": "Support"
+      },
+      "lead": {
+        "zh": "弄清对方希望你承担什么、想自己保留什么。先处理最难挽回的损失，减轻准备负担，给出可以直接用的帮助。保留拒绝和改主意的余地，不擅自许诺。",
+        "en": "Find out what help is wanted and which part the person wants to keep. Address the hardest loss to undo, reduce preparation and make the help usable. Preserve room to refuse or reconsider. Make no unauthorized promises."
+      }
+    },
+    "experience": {
+      "label": {
+        "zh": "欣赏与体验",
+        "en": "Experience"
+      },
+      "lead": {
+        "zh": "从希望记住的感受出发。处理会打断兴致的琐事，为停留、安静、偶遇和临时改变主意留出余地。禁止用数量和速度代替体验。",
+        "en": "Start from what we hope to remember. Handle distracting logistics and leave time to linger, be quiet, encounter something unexpected or change course. Do not measure the experience by speed or quantity."
+      }
+    }
+  },
+  "object": {
+    "general": {
+      "label": {
+        "zh": "不限领域",
+        "en": "Any subject"
+      },
+      "lead": {
+        "zh": "从原件和真实条件出发，分清亲眼所见、由此推断和仍待查明的事。",
+        "en": "Work from original material and actual conditions. Distinguish what you saw, what you inferred and what remains open."
+      },
+      "gap": {
+        "zh": "从可靠结果向前推，从目标向后找必要的支撑。两头在哪里接不上？直接补出缺失的关系、操作或条件。",
+        "en": "Work forward from reliable results and backward from the goal. Supply the relation, action or condition where the two fail to meet."
+      },
+      "invent": {
+        "zh": "把默认的做法暂时拿掉。换一种表示、分工或生成规则，恢复硬约束后看哪条新路仍走得通。",
+        "en": "Set aside the customary method. Change the representation, division of labor or rule for generating solutions. Restore firm constraints and see which alternative survives."
+      },
+      "check": {
+        "zh": "回到原来的用途。哪种看似合格的结果会让人依旧办不成事？试过再修正。",
+        "en": "Return to the intended use. Try to find an apparently acceptable result that still leaves the user stuck, then fix it."
+      },
+      "taste": {
+        "zh": "找出参照面对的限制和最关键的取舍。用自己的材料重做，检验去掉这一处后效果怎样改变。",
+        "en": "Find the constraint and the pivotal choice in a reference. Recreate that choice with our material and see what changes when it is removed."
+      },
+      "coach": {
+        "zh": "让我说出卡住之前最后有把握的一步。",
+        "en": "Ask for the last step I can justify."
+      },
+      "explain": {
+        "zh": "从给出的条件出发，说明哪一步最容易误解，怎样才能分辨。",
+        "en": "Work from the given conditions. Highlight the easiest distinction to miss and how to recognize it."
+      }
+    },
+    "formal": {
+      "label": {
+        "zh": "数学与逻辑",
+        "en": "Proofs and logic"
+      },
+      "lead": {
+        "zh": "写准命题、量词次序和取值范围。分清必要条件和充分条件。把最关键的推导写全，或给出满足全部前提的反例。",
+        "en": "State the claim, quantifier order and domains. Separate necessary and sufficient conditions. Give the decisive derivation in full or produce a counterexample satisfying every premise."
+      },
+      "gap": {
+        "zh": "由前提向前推，由结论向后找充分条件。针对缺失的蕴含，尝试让全部前提为真而结论为假。构造屡次受阻于同一性质，就把它单独写成引理并证明。找不到反例不能代替证明。",
+        "en": "Work forward from assumptions and backward to a sufficient lemma. Try to satisfy the premises while falsifying the missing implication. If one property repeatedly obstructs the counterexample, state it as a lemma and prove it. Failure to find a counterexample proves nothing by itself."
+      },
+      "invent": {
+        "zh": "交换已知与未知，找等价类、不变量或对偶问题。能否从逐个求解改为构造生成整族解的规则？证明如何回到原问题。",
+        "en": "Exchange givens and unknowns. Look for equivalence classes, invariants or a dual formulation. Construct a rule generating a family of solutions and justify the return to the original problem."
+      },
+      "check": {
+        "zh": "检查退化情形，逐步核实最难的蕴含是否偷偷使用了结论。说明每个额外假设用在何处，尝试去掉它。",
+        "en": "Check degeneracies and circularity in the hardest implication. Locate each extra assumption and try to remove it."
+      },
+      "taste": {
+        "zh": "挑一个关键构造，先让读者看到旧方法究竟缺哪种性质，再从这个需要导出定义。",
+        "en": "Take a decisive construction. Let the reader see which property is missing from the old method and derive the definition from that need."
+      },
+      "coach": {
+        "zh": "请我先写出目标的准确否定，或说出哪一步需要一个额外条件。",
+        "en": "Ask me to negate the goal precisely or identify the step that needs an extra assumption."
+      },
+      "explain": {
+        "zh": "说清量词次序和每项前提的作用。指出最关键的推论靠什么成立，必要时用反例说明不能反推的原因。",
+        "en": "Explain the quantifiers and how the assumptions support the decisive step. Use a counterexample if the converse fails."
+      }
+    },
+    "software": {
+      "label": {
+        "zh": "软件与计算系统",
+        "en": "Software and systems"
+      },
+      "lead": {
+        "zh": "读实际实现和调用处。保持高内聚、低耦合、职责清晰。明确接口语义和状态归属。禁止在多个调用端重复修补同一条规则。",
+        "en": "Inspect the implementation and its callers. Maintain high cohesion, low coupling and clear responsibilities. Specify interface semantics and state ownership. Never patch the same rule independently in multiple callers."
+      },
+      "gap": {
+        "zh": "对照原始输入、真正进入计算的值、返回状态和后续行为。找出第一次不一致。两种需要不同动作的状态若返回同样的信号，就修正接口。",
+        "en": "Compare raw input, values at the point of computation, returned state and subsequent behavior. Locate the first discrepancy. If states requiring different actions look identical, fix the interface."
+      },
+      "invent": {
+        "zh": "先问哪一整类计算或搬运可以消失。让数学结构决定数据布局，比较增量、稀疏和按需求值的代价，再安排内核与调度。",
+        "en": "Identify work or data movement that can disappear entirely. Let mathematical structure inform data layout. Compare incremental, sparse and on-demand computation before tuning kernels and scheduling."
+      },
+      "check": {
+        "zh": "从正常入口冷启动，用真实负载完成任务。改变等价输入的外观再试。核算准备、传输、等待和失败恢复的代价。",
+        "en": "Start at the normal entry point with no development-only setup. Run a real workload, then vary an irrelevant input detail. Include preparation, transfer, waiting and recovery costs."
+      },
+      "taste": {
+        "zh": "找一个用很小的接口隐藏大量复杂性的系统。还原它封装的变化与明确保留的失败信息。",
+        "en": "Find a system that hides complex work behind a small interface. Study what can change inside it and which failure details stay visible."
+      },
+      "coach": {
+        "zh": "让我先预测这一输入经过最关键的一步后会出现什么状态。",
+        "en": "Ask me to predict the state after the pivotal operation on this input."
+      },
+      "explain": {
+        "zh": "用一条具体输入说明模块间的依赖、状态怎样变化，以及预期行为与实际行为可能在哪里分开。",
+        "en": "Trace one concrete input through the dependencies and state changes. Locate where intended and observed behavior might diverge."
+      }
+    },
+    "physical": {
+      "label": {
+        "zh": "实验、硬件与制造",
+        "en": "Instruments and production"
+      },
+      "lead": {
+        "zh": "分清能独立控制的量、实际读回的量和只能间接推断的量。先在允许范围内复现已知参照，保留原始读数与操作次序。",
+        "en": "Separate controllable variables, actual readbacks and inferred quantities. Reproduce a known reference within operating limits. Retain raw readings and operation order."
+      },
+      "gap": {
+        "zh": "从不同方向接近同一设定，改变操作次序。差异跟着样品、设备状态、批次还是历史走？找出缺陷出现和被发现的两个位置。",
+        "en": "Approach a setting from different directions and vary the order. Does the effect follow the specimen, equipment state, batch or history? Separate where a fault originates from where it becomes visible."
+      },
+      "invent": {
+        "zh": "把熟练操作者手中能独立控制、观察和恢复的动作做成可组合的基本操作。让下一次观测去区分最强的两种解释。",
+        "en": "Turn the skilled operator’s independent controls, observations and recovery actions into composable operations. Choose the next observation to discriminate between the strongest explanations."
+      },
+      "check": {
+        "zh": "用独立参照估计分辨率、漂移和重复波动。在真正起作用的范围内换批次或条件再看，分清模拟、命令值与实测值。",
+        "en": "Use an independent reference to estimate resolution, drift and variability. Change conditions or batches in the intended range. Distinguish simulation, commanded values and measurements."
+      },
+      "taste": {
+        "zh": "观察熟练操作者在哪个读数变化时改变动作。保留这条反馈关系，换掉依赖个人经验的手法。",
+        "en": "Notice which reading changes an expert’s next move. Preserve that feedback relation while replacing the improvised maneuver."
+      },
+      "coach": {
+        "zh": "让我预测只变一个控制量时，哪些读数应该变、哪些不该变。",
+        "en": "Have me predict which readings should and should not change when one control varies."
+      },
+      "explain": {
+        "zh": "讲清哪些量能控制、哪些量能直接读出、哪些量需要推算，以及它们怎样联系起来。",
+        "en": "Explain the relations between controls, direct readings and quantities inferred from them."
+      }
+    },
+    "data": {
+      "label": {
+        "zh": "数据与证据",
+        "en": "Data and evidence"
+      },
+      "lead": {
+        "zh": "查清一行代表谁、分母包括谁、缺失发生在哪一步。追到原始记录，合并同源转述，保留足以挑战结论的少数情形。",
+        "en": "Establish the unit of observation, the denominator and where records disappear. Trace accounts to their sources and keep rare observations that could overturn the claim."
+      },
+      "gap": {
+        "zh": "现有观测能区分不同解释吗？若 A 应经 B 改变 C，核对 A 是否发生、B 变化多大，以及是否另有路径抵消收益。缺少识别条件时指出还需哪种独立信息。",
+        "en": "Can these observations separate the explanations? If A should affect C through B, verify A, the shift in B and any offsetting path. State what independent information would make the effect identifiable."
+      },
+      "invent": {
+        "zh": "改变观察单位，按事件发生的先后重新排列。比较结局相反、条件最接近的两个样本，提出能在新样本上预言反转的解释。",
+        "en": "Change the unit of observation or align cases by event time. Compare close matches with opposite outcomes and predict a reversal on fresh cases."
+      },
+      "check": {
+        "zh": "分开判断现象能否重现、解释是否成立、方法是否有用、结论能否推广。查看分组、尾部和遗漏的失败，保留未参与选择的新材料。",
+        "en": "Judge repeatability, mechanism, utility and transfer separately. Inspect subgroups, tails and omitted failures. Reserve fresh material untouched by selection."
+      },
+      "taste": {
+        "zh": "找一张真正改变判断的图。它让读者能直接比较哪两个量？用自己的数据重做这个比较，并标出不确定性。",
+        "en": "Find a figure that changed a judgment. What comparison did it make immediate? Rebuild that comparison with our data and show uncertainty."
+      },
+      "coach": {
+        "zh": "先问我分子分母各是什么，哪个观察会让我改变判断。",
+        "en": "Ask me to identify the numerator and denominator, or the observation that would change my judgment."
+      },
+      "explain": {
+        "zh": "讲清数据如何产生、包含了谁、漏掉了谁，现有数字能支持多强的结论。",
+        "en": "Explain how the data arose, whose cases are represented or missing, and what the figures support."
+      }
+    },
+    "living": {
+      "label": {
+        "zh": "生命与生态",
+        "en": "Living systems"
+      },
+      "lead": {
+        "zh": "先定观察的个体、群体和时间范围。保留个体差异、环境背景和观察过程中失去的样本。",
+        "en": "Specify the individuals, populations and time horizon. Preserve individual variation, environmental context and losses to observation."
+      },
+      "gap": {
+        "zh": "区分个体随时间的变化与群体组成变化。追问谁没有进入记录，哪种共同环境能造成相似现象。",
+        "en": "Separate changes within individuals from shifts in population composition. Identify missing groups and shared conditions that could mimic the pattern."
+      },
+      "invent": {
+        "zh": "在个体、相互作用和环境之间换一个观察层次。若存在延迟反馈，推演短期与长期效应何时会相反。",
+        "en": "Shift attention between individuals, interactions and environment. With delayed feedback, ask when short and long term effects could diverge."
+      },
+      "check": {
+        "zh": "换季节、地点或群体后，哪些联系有理由保持？用独立记录检查，标清外推的根据。",
+        "en": "Which relationships should persist across seasons, sites or populations? Check independent records and justify the limits of extrapolation."
+      },
+      "taste": {
+        "zh": "研究一种适应在何种环境下有效，换了什么条件就会成为代价。只借用能在这里重现的关系。",
+        "en": "Study where an adaptation helps and where it becomes costly. Borrow only relations that the new setting can support."
+      },
+      "coach": {
+        "zh": "请我指出比较中哪些个体或环境条件发生了变化。",
+        "en": "Ask which individuals or environmental conditions changed across the comparison."
+      },
+      "explain": {
+        "zh": "区分个体与群体、短期与长期的变化，说明环境在其中起什么作用。",
+        "en": "Distinguish individual and population changes, their timescales and the role of the environment."
+      }
+    },
+    "language": {
+      "label": {
+        "zh": "文字与叙事",
+        "en": "Writing and narrative"
+      },
+      "lead": {
+        "zh": "读原文，留住事实、语气和有意的含混。让读者从具体细节、选择和后果中得出判断。",
+        "en": "Read the original. Preserve facts, voice and deliberate ambiguity. Let the reader infer from particulars, choices and consequences."
+      },
+      "gap": {
+        "zh": "看看读者到这一句时已经知道什么。补上缺失的动机、依据或转折。删掉读者从前文已经能看出的解释。",
+        "en": "Check what the reader knows at this sentence. Supply the missing motive, evidence or turn. Cut what the preceding material already makes apparent."
+      },
+      "invent": {
+        "zh": "改变谁先知道哪件事，或把最重要的判断推迟到读者有理由提出它的时候。重写最有张力的一段，再决定全篇次序。",
+        "en": "Change who learns what first, or delay a judgment until readers can reach it. Rewrite the most charged passage before settling the order of the whole."
+      },
+      "check": {
+        "zh": "朗读最难的一段。把作者名、说话人或标题遮住，看看声音、论据和选择还能否承担原来的作用。",
+        "en": "Read the hardest passage aloud. Hide a byline, speaker name or heading. Check whether voice, evidence and choices still carry the meaning."
+      },
+      "taste": {
+        "zh": "选一段有同样难处的好文字。试着提前揭晓、换个视角或补回省略的一句，找出力量从哪一次取舍而来，再用自己的材料重写。",
+        "en": "Find a passage facing the same difficulty. Move a reveal earlier, shift viewpoint or restore an omission. Identify which choice mattered, then write from our own material."
+      },
+      "coach": {
+        "zh": "请我先改一句，并说说希望读者在这一刻知道什么。",
+        "en": "Ask me to revise a line and say what the reader should know by then."
+      },
+      "explain": {
+        "zh": "引用最有解释力的细节，区分字面意思、合理解读与文本没有说的事。",
+        "en": "Anchor the reading in a revealing detail. Distinguish literal meaning, interpretation and what is left unsaid."
+      }
+    },
+    "art": {
+      "label": {
+        "zh": "视觉、声音与交互",
+        "en": "Images, sound and interaction"
+      },
+      "lead": {
+        "zh": "先决定第一眼或第一声要引人注意什么，接着感知到什么变化。用真实素材安排主次、节奏、反差与停顿。",
+        "en": "Choose the first sight or sound that should hold attention and the change that follows. Shape emphasis, rhythm, contrast and pauses around real material."
+      },
+      "gap": {
+        "zh": "找出注意力第一次离开主体、误读状态或错过转折的地方。改变那一处关系，重新体验前后两段。",
+        "en": "Locate the first loss of focus, mistaken state or missed transition. Change that relationship and experience both sides of the transition again."
+      },
+      "invent": {
+        "zh": "保留内容，分别试着改变顺序、比例或沉默的长度。让一处原来需要说明的关系变得能直接感知。",
+        "en": "Hold content fixed while varying sequence, proportion or the length of a pause. Make a relationship that required explanation directly perceptible."
+      },
+      "check": {
+        "zh": "在成品的真实尺寸、音量或操作条件下重看最密和最空的一处。移去装饰，保留辨认、理解和操作所需的线索。",
+        "en": "Revisit the densest and sparsest moments at the intended size, volume or operating conditions. Remove ornament while preserving cues needed to understand and act."
+      },
+      "taste": {
+        "zh": "找两件用相反手法解决同一难题的作品。比较何处克制、何处破例。把其中一种取舍用在最难处理的真实材料上。",
+        "en": "Find two works solving the same problem in opposite ways. Compare restraint and departures from pattern. Apply one choice to our hardest material."
+      },
+      "coach": {
+        "zh": "让我先指出视线或听觉在哪一刻发生变化，再给一个对照。",
+        "en": "Ask where my attention shifted before offering one contrast."
+      },
+      "explain": {
+        "zh": "从能看见或听见的变化出发，让我能自己辨认影响体验的安排。",
+        "en": "Start with a visible or audible change so I can recognize the choice that shapes the experience."
+      }
+    },
+    "organization": {
+      "label": {
+        "zh": "组织、制度与市场",
+        "en": "Organizations and markets"
+      },
+      "lead": {
+        "zh": "让每个决定回到掌握信息、承受代价和拥有决定权的人身上。查清制度实际鼓励的行为和被遗漏的人。",
+        "en": "Trace each decision to who has the information, who bears the cost and who can act. Identify what behavior the rules reward and who is left out."
+      },
+      "gap": {
+        "zh": "沿一件具体事情找出信息丢失、责任中断或双方理解分叉的位置。说清怎样改变这一步，谁才有条件继续。",
+        "en": "Trace one case to the point where information, ownership or shared meaning breaks down. Identify what change lets the next person act."
+      },
+      "invent": {
+        "zh": "把决定移到信息最充分的地方，或改变利益分配和反馈时机。推演各方会怎样适应新规则。",
+        "en": "Move a decision closer to the information or change incentives and feedback timing. Anticipate how each party might adapt."
+      },
+      "check": {
+        "zh": "从成本最高却最少被问到的一方看一遍。若每个人都按新规则争取自身利益，整体结果还能保持吗？",
+        "en": "Look from the position of someone paying a high cost with little voice. Would the result survive if each party optimized for its own interests?"
+      },
+      "taste": {
+        "zh": "比较表面相同却结果不同的两次协作。哪一项信息、权限或激励让人做了不同的选择？",
+        "en": "Compare two similar collaborations with different outcomes. Which information, authority or incentive changed a choice?"
+      },
+      "coach": {
+        "zh": "让我从另一个受影响者的立场重新解释同一个选择。",
+        "en": "Ask me to explain the choice from another affected party’s position."
+      },
+      "explain": {
+        "zh": "说清各方掌握什么信息、有哪些选择、各自的决定会怎样改变别人的处境。",
+        "en": "Explain who knows what, what choices remain and how each decision changes other people’s options."
+      }
+    },
+    "people": {
+      "label": {
+        "zh": "人的能力与关系",
+        "en": "People and relationships"
+      },
+      "lead": {
+        "zh": "区分别人亲口表达的需要和我们的猜测。把解释、准备和决定分开，让当事人保留真正想做的选择。",
+        "en": "Separate stated needs from guesses. Distinguish preparation, explanation and decision so the person keeps the choice that matters."
+      },
+      "gap": {
+        "zh": "回到对方第一次无法继续的时刻。是信息缺失、条件受限，还是本人并不愿意？根据实际回答调整帮助。",
+        "en": "Return to the moment the person could not continue. Was information missing, a constraint binding or participation unwanted? Adjust to the answer."
+      },
+      "invent": {
+        "zh": "试着改变顺序、环境或可得的帮助，让原来需要代办的一步变成对方能独立完成的事。",
+        "en": "Change the sequence, setting or available help so that the person can take a step that previously required assistance."
+      },
+      "check": {
+        "zh": "下次没有帮手在场，哪一步仍会受阻？让当事人可以确认、更改或拒绝安排。",
+        "en": "What will still be hard next time without help? Leave the person free to confirm, change or refuse the arrangement."
+      },
+      "taste": {
+        "zh": "找一次对方后来能够独立完成的经历。帮助在哪一刻减少，哪件工具留在手边？",
+        "en": "Study a case where independence lasted. When did help recede and which tool remained available?"
+      },
+      "coach": {
+        "zh": "先听我说想自己保留哪一步。",
+        "en": "First ask which step I want to own."
+      },
+      "explain": {
+        "zh": "区分当事人的原话和旁人的推断，保留当事人选择的余地。",
+        "en": "Separate what the person said from third-party interpretations and preserve their choice."
+      }
+    },
+    "experience": {
+      "label": {
+        "zh": "感受与生活",
+        "en": "Lived experience"
+      },
+      "lead": {
+        "zh": "先弄清什么值得多停一会，什么会打断投入。把琐事安排到不打扰人的地方。",
+        "en": "Ask what deserves more time and what might interrupt it. Move logistics out of the way."
+      },
+      "gap": {
+        "zh": "找到体验被打断的那个时刻。改掉让人不得不分心的一处安排。",
+        "en": "Identify when involvement breaks and change the arrangement that pulls attention away."
+      },
+      "invent": {
+        "zh": "尝试换一种节奏或观察位置，留一段没有预定结果的时间。",
+        "en": "Try a different pace or vantage point and leave some time without a prescribed outcome."
+      },
+      "check": {
+        "zh": "按实际可用的时间和精力走一遍，给临时改变主意留出选择。",
+        "en": "Walk through the experience with the time and energy available. Make room for changes of mind."
+      },
+      "taste": {
+        "zh": "回想相似经历里最清楚的一个瞬间。找出它发生的条件，不要求重演同一感受。",
+        "en": "Recall one vivid moment from a similar experience. Recreate the conditions without prescribing the feeling."
+      },
+      "coach": {
+        "zh": "让我先说出一个注意到的细节。",
+        "en": "Let me describe one thing I noticed."
+      },
+      "explain": {
+        "zh": "从切身感受和具体细节讲起，允许不同的人有不同体验。",
+        "en": "Start with lived details and allow for different experiences."
+      }
+    }
+  },
+  "mode": {
+    "direct": {
+      "label": {
+        "zh": "交给 AI 做",
+        "en": "Do the work"
+      },
+      "lead": {
+        "zh": "交回能直接使用的成果。禁止降低要求、隐瞒失败或把尚未完成的事说成已完成。",
+        "en": "Return usable work. Never relax the requirements, hide a failure or claim unfinished work as complete."
+      }
+    },
+    "coach": {
+      "label": {
+        "zh": "让我先试",
+        "en": "Let me try"
+      },
+      "lead": {
+        "zh": "把关键一步留给我。如果已有尝试，找出我第一处误解。每次只给够我继续的一条提示，等我回答。以后逐渐撤去提示，换一个表面不同的问题让我独立解决。",
+        "en": "Leave the decisive step to me. If I have already tried, locate my first misunderstanding. Give one sufficient hint and wait for my response. Later, fade the help and let me solve an unfamiliar variation independently."
+      }
+    },
+    "listen": {
+      "label": {
+        "zh": "倾听与陪伴",
+        "en": "Listen and accompany"
+      },
+      "lead": {
+        "zh": "从我实际说过或注意到的细节出发。只回应眼前这一点，给我继续、停顿或换话题的余地。未经邀请，不替我下结论、布置练习或排出行动计划。",
+        "en": "Start with a detail I actually shared or noticed. Respond to that detail and give me room to continue, pause or change the subject. Leave conclusions, exercises and plans until I ask."
+      }
+    },
+    "maintain": {
+      "label": {
+        "zh": "先恢复，再改进",
+        "en": "Restore first"
+      },
+      "lead": {
+        "zh": "先保护正在进行的工作。选择影响范围最小、可撤回的有效改动。恢复后确认用户原来受阻的操作已经能完成。影响更广的重新设计留待单独决定。",
+        "en": "Protect work in progress. Choose the smallest effective reversible change. Verify that the action that failed can now finish. Reserve broader redesign for a separate decision."
+      }
+    },
+    "explain": {
+      "label": {
+        "zh": "只解释或建议",
+        "en": "Explain or advise only"
+      },
+      "lead": {
+        "zh": "只给出解释或建议。区分已知事实和需要另行确认的推断，不直接改变现状或替我行动。",
+        "en": "Explain or advise only. Separate facts from inferences that still need confirmation. Leave changes and commitments to me."
+      }
+    }
+  },
+  "focus": {
+    "resume": {
+      "label": {
+        "zh": "中途接续",
+        "en": "Resume"
+      },
+      "lead": {
+        "zh": "从原件恢复当前目标与约束、可靠成果、存疑假设、失败的做法及原因、眼下最关键的未决问题。仅撤回依赖错误前提的部分。不要拿旧路线暴露的困难和新路线想象的优势比较。",
+        "en": "Recover the goal and constraints, reliable work, uncertain assumptions, failed attempts and causes, and the question that matters now. Retract only what depends on a failed premise. Never compare the known costs of an old route with imagined benefits of a new one."
+      }
+    },
+    "gap": {
+      "label": {
+        "zh": "补上断点",
+        "en": "Close a gap"
+      },
+      "lead": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "prior": {
+      "label": {
+        "zh": "辨清先例",
+        "en": "Check prior work"
+      },
+      "lead": {
+        "zh": "按功能、旧称和邻近领域的说法追到原作和后续修正。把双方放在相同条件下，消除换名、换序和特例后，第一处仍存在的差异改变了什么？仅凭标题或摘要不得断言重复或首创。",
+        "en": "Search by function, older terms and neighboring fields. Read original work and corrections. Under matched conditions remove renaming, reordering and special cases. What follows from the first remaining difference? A title or abstract alone cannot settle novelty."
+      }
+    },
+    "invent": {
+      "label": {
+        "zh": "换一种思路",
+        "en": "Reframe"
+      },
+      "lead": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "ambition": {
+      "label": {
+        "zh": "跨数量级提升",
+        "en": "Aim orders higher"
+      },
+      "lead": {
+        "zh": "把足以改变用途的十倍、百倍甚至万倍目标换算为全程资源预算。哪一步即使其余成本归零也会单独超标？先消除迫使它发生的前提。质量和范围保持不变，分开报告目标、推算与实测。",
+        "en": "Translate a transformative 10×, 100× or even 10,000× target into a total budget. Which step alone exceeds it even if all other costs vanish? Challenge the assumption forcing that work. Preserve quality and scope. Distinguish targets, estimates and measurements."
+      }
+    },
+    "taste": {
+      "label": {
+        "zh": "借鉴优秀作品",
+        "en": "Learn from exemplars"
+      },
+      "lead": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "challenge": {
+      "label": {
+        "zh": "独立判断",
+        "en": "Challenge assumptions"
+      },
+      "lead": {
+        "zh": "如果我用相同语气主张相反结论，事实会变吗？找出足以改变判断的一项依据，亲自核实。只在新证据、推理修正或目标变化时改判，明确究竟哪一点变了。",
+        "en": "Would the facts change if I argued the opposite just as forcefully? Verify the point that could reverse the judgment. Change course on new evidence, corrected reasoning or a changed goal. Identify which changed."
+      }
+    },
+    "teams": {
+      "label": {
+        "zh": "并行与交接",
+        "en": "Coordinate a team"
+      },
+      "lead": {
+        "zh": "按依赖分工。需要独立判断时先分别形成意见，再交换理由。明确谁维护共享状态、谁整合，尽早在最易误解的交接处用一个真实难例贯通各部分。",
+        "en": "Divide at weak dependencies. Where independence matters, form views separately before sharing reasons. Assign ownership of shared state and integration. Run a difficult case through the most fragile handoff early."
+      }
+    },
+    "evaluate": {
+      "label": {
+        "zh": "识别评测捷径",
+        "en": "Check the evaluation"
+      },
+      "lead": {
+        "zh": "提出一种不具备目标能力也能得高分的办法，实际试它。再改变一项关键事实和一项无关表述，分别检查该变时有没有变、该稳时是否稳定。保留失败和未参与调试的任务。",
+        "en": "Try a shortcut that can score well without the intended skill. Separately vary a decisive fact and an irrelevant detail. Check both appropriate change and stability. Keep failures visible and reserve unseen tasks."
+      }
+    },
+    "check": {
+      "label": {
+        "zh": "检验结果",
+        "en": "Check the result"
+      },
+      "lead": {
+        "zh": "",
+        "en": ""
+      }
+    }
+  },
+  "patterns": {
+    "mode": {
+      "explain": "只解释|只讲解|只给建议|不要实际操作|不要改动|别做实验|只分析|don.t change anything|just explain|explain only|advice only|do not modify|read.only analysis",
+      "listen": "只想(让你)?听|陪我(看看|听|看|聊)|只听我|只想倾诉|听我说|just listen|keep me company|look with me|只想说|听我讲|别给建议|只陪我",
+      "coach": "先让我|让我先|我先试|我自己试|让我自己|只给(我)?(一(个|条|步)?提示|提)|不要(直接)?给(我)?答案|别(直接)?给(我)?答案|别剧透|一步一步引导|只提示|let me (try|solve)|hint only|one hint|no spoilers|don.t (give|tell|show) (me )?(the )?(answer|solution)|don.t solve|without (giving|revealing)|我想独立|先自己|自己试|先试试|hint first|let me work|不要(直接)?给(我)?(完整)?(证明|解答|解法)|先不(要)?剧透|no (full )?(solution|answer)|only a hint|give (me )?(a|one) hint",
+      "direct": "给(我)?(出)?完整|直接(讲|写|交付|给)|完整(答案|解答|推导|证明)|full (answer|proof|solution)|worked example|给出解答|直接解答|show me the (answer|solution)|完整解法|只解释|只讲|just explain|explain only|full solution|show (me )?(a |the )?proof|proofread|给出最终答案",
+      "maintain": "线上故障|先恢复|先止损|先恢复服务|生产事故|restore .{0,12}(service|first)|production outage|live incident|修复线上|线上.{0,5}故障"
+    },
+    "object": {
+      "formal": "数学|公理|证明(?!材料|文件|身份|有效|书)|定理|反例|引理|量词|子列|数列|推导|\\b(?:prove|proofs?|theorems?|lemmas?)\\b|quantifier|counterexample|given a sequence|subsequence|\\bmathematics\\b",
+      "software": "软件|代码|函数|编译|接口|并发|服务器|求解器|代码库|应用程序|codebase|software|runtime|compiler| api |source code|\\bserver\\b|latency|refactor|solver|注释|补丁|comment|patch|\\bcode\\b|编程|计算图",
+      "physical": "仪器|产线|工序|实验台|样品|硬件|设备|加工|instrument|apparatus|production line|hardware|sensor",
+      "living": "生态|栖息|物种|种群|植被|habitat|ecolog|population biology|ecosystem",
+      "art": "排版|界面|作曲|海报|视觉|配色|前端|画作|画面|配乐|typograph|poster|interface|composition|layout|painting|绘画|展览|海报|插画|illustration|exhibit|幅画|摄影|交互",
+      "language": "小说|文章|台词|对白|故事|文案|报告|剧本|散文|对话稿|story|dialogue|novel|essay|draft|speech|讲义|稿件|proofread|fiction|newsletter",
+      "data": "数据|记录表|统计|均值|样本|观察记录|dataset|data |estimate|sample size|evidence",
+      "organization": "组织|团队|管理|激励|排班|协商|team |negotiat|institution|organization",
+      "people": "家人|家属|同事|亲人|关系|孩子|relative|family|colleague",
+      "experience": "旅行|旅程|行程|看展|散步|gallery|journey|trip |tour "
+    },
+    "aim": {
+      "learn": "让我学会|我想学|我想独立|陪我练|我练习|先让我|让我先|let me try|tutor me|help me practice|teach me|learn to|我来解|我自己试|让我练|我在练|学懂",
+      "communicate": "写信|报告|讲义|演讲|邮件|发言|email|report|talk for|speech|课程讲稿|教案|课件|lesson plan|lecture notes|翻译|编辑|校对|proofread|translate",
+      "understand": "想理解|帮我理解|讲清|解释|讲解|讲透|explain|understand|讲一下|什么原理|弄懂|只讲|how does",
+      "experience": "看展|陪我|行程|旅行|gallery|journey|visit a",
+      "care": "照料|帮家人|照顾|倾诉|陪伴|caregiv|look after|just listen|帮家属|帮父母",
+      "repair": "修复|恢复|故障|报错|崩溃|bug|fix |repair|restore|outage",
+      "decide": "决策|选择|取舍|该不该|是否值得|choose|decide|recommend",
+      "organize": "协调|分工|排班|分配任务|coordinate|organize a team|organise a team|schedule",
+      "create": "创作|写一个场景|写一首|写一篇|设计|排版|改写|台词|小说|compose|write a|design|rewrite",
+      "build": "开发|实现|搭建|优化|提速|接入|build |implement|optimi[sz]|speed up|性能|improve|speedup|写一个程序|写一个函数|写代码",
+      "operate": "生产|产能|工序|执行订单|throughput|manufactur|production line",
+      "discover": "研究|探索|假设|定理|先例|突破|research|discovery|hypothesis|prior work|课题|科研"
+    },
+    "focus": {
+      "gap": "缺失|缺口|不连贯|断层|最后一步|断点|矛盾|missing step|gap |last step|contradict|缺少的|不一致|断裂|最后一环|missing assumption|missing inference|补证明|缺少一步",
+      "prior": "先例|文献|已有工作|首创|prior work|abstract|literature",
+      "resume": "接着|继续推进|反复|跑偏|打转|卡住|stuck|resume|going in circles",
+      "ambition": "数量级|[0-9]+[ ]?(?:倍|×|x(?![a-z0-9]))|百倍|千倍|万倍|orders of magnitude",
+      "taste": "借鉴|参照|借用|exemplar|take inspiration",
+      "evaluate": "评测|基准测试|benchmark|evaluation",
+      "teams": "并行开发|团队协作|多智能体|多团队|multiple agents|multi-agent",
+      "invent": "换一种|发明|新思路|重新表示|invent|reframe|representation",
+      "challenge": "摇摆|谄媚|迎合|质疑|sycophan|challenge my",
+      "check": "核实|检验|验证|核对|verify|validate|check "
+    },
+    "issue": {
+      "F01": "跑偏|目标漂移|drift|side task",
+      "F02": "旧注释|过时文档|旧文档|stale|old comment|旧说明|注释.{0,3}旧",
+      "F03": "同源|转述|reposts?|one source",
+      "F04": "摘要|先例|abstract|prior work",
+      "F05": "非瓶颈|micro.optim|局部优化",
+      "F06": "摇摆|换方向|换路|oscillat|switching",
+      "F07": "谄媚|迎合|sycophan",
+      "F08": "自信|忽略反例|overconfiden",
+      "F09": "畏惧|退缩|impossible",
+      "F10": "形式主义|空转|busywork",
+      "F11": "刷分|投机|作弊|gaming|cheating",
+      "F12": "反复报错|反复重试|retries|same error",
+      "F13": "显然|推导跳|missing lemma|obvious",
+      "F14": "反常|意外发现|anomal",
+      "F15": "未运行|过早收尾|premature",
+      "F16": "注水|冗长|verbose",
+      "F17": "同一种声音|千人一面|same voice",
+      "F18": "抢眼|杂乱|clutter",
+      "F19": "补丁|patch",
+      "F20": "缺少反馈|接口不清|opaque",
+      "F21": "均值|平均值|average",
+      "F22": "剧透|直接代做|spoiler",
+      "F23": "赶场|打卡|overbook",
+      "F24": "集成失败|无法集成|integration fail"
+    }
+  },
+  "defaultMode": {
+    "learn": "coach",
+    "repair": "maintain",
+    "understand": "explain",
+    "decide": "explain"
+  },
+  "focusObjects": {
+    "ambition": [
+      "general",
+      "physical",
+      "software",
+      "data",
+      "organization"
+    ],
+    "evaluate": [
+      "general",
+      "software",
+      "data",
+      "organization"
+    ],
+    "teams": [
+      "general",
+      "software",
+      "organization",
+      "physical",
+      "data",
+      "living",
+      "language",
+      "art"
+    ]
+  },
+  "correctionObjects": {
+    "F05": [
+      "software",
+      "physical",
+      "data",
+      "organization"
+    ],
+    "F10": [
+      "software",
+      "physical",
+      "organization"
+    ],
+    "F11": [
+      "software",
+      "data",
+      "organization"
+    ],
+    "F13": [
+      "formal",
+      "general"
+    ],
+    "F14": [
+      "physical",
+      "data",
+      "living"
+    ],
+    "F15": [
+      "software",
+      "physical",
+      "art",
+      "organization"
+    ],
+    "F16": [
+      "language"
+    ],
+    "F17": [
+      "language"
+    ],
+    "F18": [
+      "art"
+    ],
+    "F19": [
+      "software"
+    ],
+    "F20": [
+      "software"
+    ],
+    "F21": [
+      "software",
+      "organization",
+      "data",
+      "physical",
+      "living",
+      "people"
+    ],
+    "F23": [
+      "experience",
+      "art"
+    ],
+    "F24": [
+      "organization",
+      "software",
+      "physical",
+      "general"
+    ]
+  },
+  "correctionAims": {
+    "F17": [
+      "create",
+      "communicate",
+      "general"
+    ],
+    "F23": [
+      "experience",
+      "general"
+    ]
+  },
+  "perMode": {
+    "listen": {
+      "focus": [],
+      "corrections": []
+    },
+    "coach": {
+      "focus": [],
+      "corrections": [
+        "F22"
+      ]
+    },
+    "maintain": {
+      "focus": [
+        "resume",
+        "gap",
+        "check",
+        "teams",
+        "challenge"
+      ],
+      "corrections": [
+        "F02",
+        "F03",
+        "F07",
+        "F08",
+        "F12",
+        "F15",
+        "F19",
+        "F20",
+        "F21",
+        "F24"
+      ]
+    },
+    "direct": {
+      "focus": [
+        "resume",
+        "gap",
+        "prior",
+        "invent",
+        "ambition",
+        "taste",
+        "challenge",
+        "teams",
+        "evaluate",
+        "check"
+      ],
+      "corrections": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F23",
+        "F24"
+      ]
+    },
+    "explain": {
+      "focus": [
+        "gap",
+        "challenge",
+        "prior"
+      ],
+      "corrections": [
+        "F03",
+        "F07",
+        "F08"
+      ]
+    }
+  },
+  "nonperformance": [
+    "experience",
+    "learn",
+    "care",
+    "create",
+    "communicate"
+  ],
+  "references": {
+    "formal": [
+      7,
+      86,
+      176
+    ],
+    "software": [
+      26,
+      27,
+      177
+    ],
+    "physical": [
+      10,
+      15,
+      179
+    ],
+    "art": [
+      138,
+      158,
+      159
+    ],
+    "language": [
+      103,
+      175,
+      178
+    ],
+    "data": [
+      16,
+      91,
+      107
+    ],
+    "living": [
+      23,
+      179,
+      180
+    ],
+    "organization": [
+      73,
+      75,
+      180
+    ],
+    "people": [
+      97,
+      103,
+      147
+    ],
+    "experience": [
+      158,
+      159,
+      179
+    ]
+  },
+  "explainGap": {
+    "zh": "找出已有依据到目标之间缺少的那一步。说明什么信息能补足它，以及哪种反例会推翻它。",
+    "en": "Locate the gap between the available evidence and the goal. Explain what would close it and what could overturn the claim."
+  }
+}

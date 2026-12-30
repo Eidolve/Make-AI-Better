@@ -4,24 +4,51 @@ import json
 from pathlib import Path
 import sys
 
+if __package__:
+    from . import tools
+else:
+    import tools
+
 ROOT = Path(__file__).resolve().parents[1]
 NAME = json.loads((ROOT / "plugin.json").read_text(encoding="utf-8"))["name"]
 
 
 def documents():
-    paths = [ROOT / "SKILL.md"]
+    paths = [ROOT / name for name in ("SKILL.md", "START.md", "START.zh-CN.md")]
     for folder in ("references", "zh", "prompts"):
         paths.extend(sorted((ROOT / folder).rglob("*.md")))
-    return {path.relative_to(ROOT).as_posix(): path for path in paths}
+    docs = {path.relative_to(ROOT).as_posix(): path for path in paths}
+    for lang, prefix in (("en", "practice/"), ("zh", "practice/zh/")):
+        for kind in ("corrections", "methods"):
+            docs[prefix + kind + ".md"] = (kind, lang)
+    return docs
+
+
+def body_of(item):
+    if isinstance(item, Path):
+        return item.read_text(encoding="utf-8")
+    kind, lang = item
+    zh = lang == "zh"
+    if kind == "corrections":
+        title = "中途纠偏" if zh else "Course corrections"
+        rows = [(code, f["title"][lang], "") for code, f in tools.p.FIXES.items()]
+    else:
+        title = "方法卡" if zh else "Method cards"
+        rows = [(code, card["title" if zh else "name"], card["url"]) for code, card in tools.p.CARDS.items()]
+    blocks = [f"# {title}"]
+    for code, heading, url in rows:
+        source = f"\n\n<{url}>" if url else ""
+        blocks.append(f"## {code} · {heading}\n\n{tools.p.TEXT[code][lang]}{source}")
+    return "\n\n".join(blocks)
 
 
 def listing(query="", language=None):
     rows = []
     for key, path in documents().items():
-        chinese = key.startswith("zh/") or "/zh/" in key
+        chinese = key.startswith("zh/") or "/zh/" in key or key.endswith(".zh-CN.md")
         if language and (language == "zh-CN") != chinese:
             continue
-        body = path.read_text(encoding="utf-8")
+        body = body_of(path)
         if not all(word in (key + " " + body).casefold() for word in query.casefold().split()):
             continue
         title = next((line.lstrip("# ") for line in body.splitlines() if line.startswith("# ")), key)
@@ -34,7 +61,7 @@ def read(path):
     available = documents()
     if path not in available:
         raise ValueError("Choose a path returned by list_guides")
-    return available[path].read_text(encoding="utf-8")
+    return body_of(available[path])
 
 
 def dispatch(method, params):
@@ -57,7 +84,7 @@ def dispatch(method, params):
              "inputSchema": {"type": "object", "properties": {"path": {"type": "string"}},
                  "required": ["path"], "additionalProperties": False},
              "annotations": {"readOnlyHint": True}}
-        ]}
+        ] + tools.listing()}
     if method == "tools/call":
         args = params.get("arguments") or {}
         try:
@@ -65,11 +92,13 @@ def dispatch(method, params):
                 value = {"guides": listing(args.get("query", ""), args.get("language"))}
             elif params["name"] == "read_guide":
                 value = {"path": args["path"], "text": read(args["path"])}
+            elif params["name"] in tools.ENTRIES:
+                value = tools.call(params["name"], args)
             else:
                 raise ValueError("Unknown tool")
             return {"content": [{"type": "text", "text": json.dumps(value, ensure_ascii=False)}],
                     "structuredContent": value, "isError": False}
-        except (KeyError, ValueError) as error:
+        except (KeyError, TypeError, ValueError, OverflowError) as error:
             return {"content": [{"type": "text", "text": str(error)}], "isError": True}
     if method == "resources/list":
         return {"resources": [{"uri": row["uri"], "name": row["title"], "mimeType": "text/markdown"}
