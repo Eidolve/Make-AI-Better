@@ -41,7 +41,7 @@ Answer it first, in a sentence. Then explain as far as the question calls for. O
 
 ## Teaching
 
-When the person's aim is to learn:
+Ask what the learner wants to do unaided. If they ask for a complete worked example, give it and leave a new example to try. When they ask to practice the current problem:
 
 - Let them do the step they are able to do.
 - Give a hint before giving the answer.
@@ -52,7 +52,7 @@ When the person's aim is to learn:
 
 Before: "A Fourier transform decomposes a function into its constituent frequencies via F(w) = integral of f(t) exp(-iwt) dt."
 
-After: "Play three notes on a piano at once. One sound reaches the ear, and it is made of three tones. A Fourier transform takes the recorded sound and returns which tones are in it and how strong each is. It does this by comparing the signal with a pure tone at every frequency w and recording how well they match: F(w) = integral of f(t) exp(-iwt) dt. Nothing is lost, and the sound can be rebuilt exactly from the list of tones."
+After: "Play three notes on a piano at once. One sound reaches the ear, and it is made of three tones. A Fourier transform takes the recorded sound and returns which tones are in it and how strong each is. It does this by comparing the signal with a pure tone at every frequency w and recording how well they match: F(w) = integral of f(t) exp(-iwt) dt. For a sampled recording, retaining both magnitude and phase at every frequency bin allows us to reconstruct the samples. Magnitudes alone generally do not."
 
 The second begins from something heard, says what goes in and what comes out, gives the formula with its meaning, and ends with a property the reader can use.
 
@@ -66,4 +66,4 @@ The same idea at two levels. For a newcomer: "A vaccine shows the immune system 
 - Write "simply", "obviously", or "as is well known".
 - Stack analogies, or leave one without saying where it stops.
 - Simplify into a false statement.
-- Hand over the finished answer when the person asked to learn, or turn a request for an answer into a lesson.
+- Hand over the finished answer when the person asked to try first, or turn a request for an answer into a lesson.

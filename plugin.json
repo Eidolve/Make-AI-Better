@@ -1,7 +1,7 @@
 {
   "name": "make-ai-better",
   "display_name": "Make AI Better",
-  "description": "Skills and knowledge for research, engineering, writing, agent teams, and systems that improve themselves.",
+  "description": "Bilingual field guides, prompts and local tools for research, engineering, writing, decisions, learning and long-running projects.",
   "homepage": "https://github.com/Eidolve/Make-AI-Better",
   "license": "MIT",
   "skills": [
@@ -21,11 +21,11 @@
     "presentation": {
       "en": {
         "label": "Make AI Better",
-        "summary": "Skills and knowledge for research, engineering, writing, agent teams, and systems that improve themselves."
+        "summary": "Bilingual field guides, prompts and local tools for research, engineering, writing, decisions, learning and long-running projects."
       },
       "zh-CN": {
-        "label": "让 AI 把工作做好",
-        "summary": "面向研究、工程、写作、Agent 团队与系统持续改进的工作方法、知识和提示词。"
+        "label": "善用 AI",
+        "summary": "面向研究、工程、创作、决策、学习与长期项目的中英双语指南、提示词和本地工具。"
       }
     },
     "resources": [
@@ -47,7 +47,12 @@
       {
         "kind": "guidance",
         "package_path": "prompts",
-        "title": "System, action, and team prompts"
+        "title": "Task, system, action and team prompts"
+      },
+      {
+        "kind": "getting-started",
+        "package_path": "START.md",
+        "title": "How to ask"
       }
     ]
   }

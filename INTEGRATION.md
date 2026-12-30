@@ -64,9 +64,15 @@ A rule that is not in front of the agent at the moment it applies does nothing. 
 | Before saying "done" | the result compared with the request; what was not done | point of action; `hand-over.md` |
 | A lesson is stored for later tasks | its cause and class; the narrowest form that will be met again | point of action; `improve.md` |
 
+## Choosing instructions for one turn
+
+For a stand-alone skill, keep [SKILL.md](SKILL.md), [references](references/) and [prompts](prompts/) together. For a person starting with a task, use [Start](START.md). The companion skill is optional. A host that supplies a goal and a current observation can use the [local composer](practice/README.md) or call `frame_mission` over MCP. Keep the original request separate from suggested instructions.
+
+When work stalls, identify what changed. For example, an abstract that sounds similar calls for reading the underlying construction. A repeated tool result that hides two states calls for a better observation or interface. Use [working moves](references/moves.md) or the relevant [field prompt](prompts/fieldwork.md). Resolve contradictions by choosing who acts on the current step. Reconsider that choice when the person asks for a different kind of help.
+
 ## Installing
 
-1. Copy `make-ai-better/` and `human-ai-collaboration/` into the system's skills directory. Agents read the English files. The `zh/` folder in each is a Chinese version, section by section, for people. Remove it if the system indexes every file.
+1. Copy `make-ai-better/` into the system’s skills directory. Add `human-ai-collaboration/` if wanted. Keep the paired English and Chinese files for rebuilding the offline guide.
 2. Put the block in `prompts/system-prompt.md` into the system prompt of every agent that works for a person.
 3. Where the harness inserts text at a moment (before a reply, at the start of a step, before a summary), use the matching line of `prompts/point-of-action.md`.
 4. For agents on a shared task, add `prompts/team.md` while that team is active. Its Chinese counterpart is `prompts/zh/team.md`. Where independent judgment matters, let the harness collect initial answers separately before releasing them to the group.
@@ -78,4 +84,4 @@ Run the same real tasks with and without the package, on the models that will ru
 
 ## State
 
-The package has not been compared with and without its guidance on real agent tasks; performance gains have not been measured.
+[Paired tasks and a feedback simulator](evaluation/README.md) are included. The simulator demonstrates the evaluation method. No general performance gain has been established.

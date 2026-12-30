@@ -72,7 +72,11 @@ Work on the limitation that dominates. Ask whether a change of representation or
 
 ## When progress stops
 
-Signs: gains shrinking, each fix exposing another fault, explanations multiplying. Change an assumption, the representation, the mathematical tool, the algorithm, the experiment, or the question. Record the abandoned route and the reason in one line.
+Compare the strongest result with the original problem. Work forward from what holds and backward from what would suffice. A missing lemma, an unobserved variable or a mismatch between a proxy and the intended quantity calls for different work. Supply that step. If the routes all pay the same cost, question the assumption that creates it.
+
+Read the closest predecessor through the decisive construction. Put both in the same terms, try relabeling and specialization, and locate the first difference that changes a consequence. Never infer priority or duplication from an abstract.
+
+Separate the repeatability of a finding, the adequacy of its explanation, practical usefulness and transfer. A failure in one leaves the others open. A reliable surprise may justify a better question. Derive a prediction that distinguishes it from the strongest alternative and make the observation. When choosing between routes, compare both on the same hard case with comparable resources.
 
 ## What counts as a contribution
 

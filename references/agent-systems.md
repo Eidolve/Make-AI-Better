@@ -29,7 +29,7 @@ The mechanism settles when guidance is present. How strongly it then acts varies
 
 - Describe the situation, and give the reason behind each instruction.
 - Say what to do, then say what is ruled out. Define a ruled-out class by what the sentence or action is doing, and give several different examples marked as illustrations.
-- Write calmly. Emphasis on everything is applied to everything.
+- Use strong wording for the few choices that matter. Pair a prohibition with the useful action that replaces it.
 - Protect reasoning from "be concise", and narrative from the standard of exposition.
 - Use one language in examples. Say each thing once.
 - A person's goal and the task given to a worker are separate fields. The goal holds the need. The task holds the method and the expected outputs. What an agent adds on its own initiative never enters the goal.
@@ -69,4 +69,4 @@ Observe real sessions: read what the agents wrote and did, and count what can be
 - Rely on a list of banned words in place of a description of what to do.
 - Count more structure, more steps, or more confirmations as improvement.
 - Let an agent's own plan or intermediate result be written into the person's goal.
-- Change the prompts or runtime text of a working system without a comparison on real sessions.
+- Claim a prompt improves performance before comparing it on real sessions. The paired tasks in [evaluation](../evaluation/README.md) can reveal specific behavior to investigate.

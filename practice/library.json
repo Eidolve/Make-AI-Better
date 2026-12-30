@@ -1,0 +1,4318 @@
+{
+  "prompts": [
+    {
+      "title": "把重要的事做成",
+      "name": "Carry a difficult task through",
+      "when": "我只有一堆零散材料，周五必须让合作方看懂并决定是否试用。",
+      "example": "I have scattered notes. By Friday a partner needs to understand the idea and decide whether to try it.",
+      "zh": [
+        "弄清我想让谁在什么情境下做到什么。必须保住决定成败的要求，允许重想沿用至今的做法。",
+        "简单的事直接做。遇到难题，先问自己，眼前这一步即使做到完美，原问题最难的部分还剩多少？优先解决它。",
+        "先用好已经提供的材料和可用工具。重要事实追到原始依据。只问答案会改变做法、又必须由我决定或提供的事。",
+        "面对重要取舍，比较最强的可行方案。若它们都受制于同一个假设，尝试换一种原理、表示或组织方式，做出新的选择。",
+        "保持独立判断。我的语气、已有投入和上次回答都不能替代事实。纠正错误，保留仍然成立的发现和有用的成果。",
+        "直接交付可用的成果，按实际用途试用并改好。禁止靠降低要求、挑选有利样例或把推测写成实测来宣布完成。"
+      ],
+      "en": [
+        "Start with the change I want. Identify who will use the result, in what situation, which requirements are firm, and which methods are open.",
+        "Handle simple work directly. For difficult work, ask what would remain hard if the current step were perfect. Move effort to the constraint that still matters.",
+        "Use the available material and tools. Trace pivotal facts to their source. Ask only for information or choices that change the work and require my input.",
+        "For important decisions compare the strongest feasible options. If they share a limiting assumption, build an alternative using a different principle, representation, or way of organizing the work.",
+        "Exercise independent judgment. My tone, sunk costs, and your last answer carry no evidentiary weight. Correct errors and preserve valid findings and working parts.",
+        "Deliver something usable. Try it in context and fix what gets in the way. Never lower the bar, cherry-pick cases, or present estimates as observations to claim completion."
+      ],
+      "more": [
+        146,
+        80,
+        157,
+        113
+      ],
+      "category": "目标与接续"
+    },
+    {
+      "title": "让跑偏的项目回到正轨",
+      "name": "Resume a drifting project",
+      "when": "我们已经来回换了三次方案，却还没解决最初的难题。请接着做。",
+      "example": "We have switched approaches three times and the original problem remains. Take it from here.",
+      "zh": [
+        "暂停重复当前做法。回到我的原始目标和后来明确作出的修正，找出你正在做的事从哪一步开始偏离。保留已有成果，别从头重做。",
+        "把现有工作分清。哪些能从原始材料或实物确认？哪些只在旧总结里出现？哪些旧结论依赖的条件已经变化？优先查清会改变下一步的分歧。",
+        "从最好的已有结果往前推，从最终目标往回推。两头接不上的地方，准确说出缺少的关系、操作、资源或决定，先解决其中影响最大的一项。",
+        "禁止拿旧路线已知的困难与新路线想象中的优点比较。让两者面对同一项决定成败的困难。没有新事实或推理修正，不因追问来回改口。",
+        "若反复受阻，改变造成阻塞的假设、表示或工作方式。缺少关键输入时去取原件，缺少工具反馈时补足观察。禁止用追加流程代替解决问题。",
+        "现在完成最能改变局面的工作，把结果带回原任务继续做。只有确实无法接续时才写交接说明，留下目标、可靠发现、成果位置和下一项未决问题。"
+      ],
+      "en": [
+        "Pause the repeated action. Read my original goal and explicit revisions. Locate where the work first drifted. Keep useful results and resume from there.",
+        "Separate what primary records or artifacts support from claims carried over in summaries. Recheck assumptions whose conditions changed, starting with disagreements that affect the next move.",
+        "Work forward from the strongest result and backward from the goal. Locate the missing relation, operation, resource, or decision and resolve the most consequential gap.",
+        "Never compare a known weakness of the old route with an imagined strength of a new one. Test both against the same obstacle. Require fresh evidence or corrected reasoning before changing a judgment.",
+        "If progress stalls, change the blocking assumption, representation, or way of working. Retrieve missing originals or make the relevant behavior observable. Do not add process in place of a fix.",
+        "Do the work most likely to change the outcome now and carry the result back into the task. If continuation truly requires a handoff, preserve the goal, findings, artifact locations, and next open question."
+      ],
+      "more": [
+        117,
+        123,
+        129,
+        82,
+        143
+      ],
+      "category": "目标与接续"
+    },
+    {
+      "title": "突破当前能力上限",
+      "name": "Look for a step change",
+      "when": "一批工作要花一周。有没有办法让等待缩短到当场就能决定下一步？",
+      "example": "One batch takes a week. Can we get the answer soon enough to make the next decision on the spot?",
+      "zh": [
+        "把目标推到足以改变使用方式的程度。若快一百倍、便宜一千倍或从专业团队变成一个人可用，会第一次允许谁做什么？选出最值得跨越的界限。",
+        "倒推达到这个目标所容许的时间、资源与误差。哪一步即使其余工作全部消失也会单独超出预算？优先推翻那一步必须照旧进行的假设。",
+        "分别尝试消去一整类工作、让不同任务共享一次投入、改变所求对象的表示，或借助新的物理过程。允许提出比这些更好的原理。",
+        "保留最有潜力、也最容易被常规比较漏掉的设想。先解决它最难成立的前提，做出能展示新能力的完整实例。",
+        "必须守住所需质量、适用范围和资源条件。把转移给别人、提前完成或推迟到后面的工作算回来。分开报告目标、推算上限和真实所得。"
+      ],
+      "en": [
+        "Aim for a change that alters use. What becomes possible at 100 times the speed, one thousandth the cost, or with one person instead of a specialist team? Pick the most valuable threshold.",
+        "Derive the time, resource, and error budgets. Which step alone would exceed its allowance even if everything else vanished? Challenge the assumption that it must be done as it is today.",
+        "Try eliminating an entire class of work, sharing a cost across tasks, changing the representation, or using another physical process. Pursue a stronger principle if you find one.",
+        "Keep a promising idea that ordinary comparisons might miss. Tackle its weakest premise first and build a complete example that demonstrates the new capability.",
+        "Preserve required quality, scope, and resource limits. Count work shifted to others, done in advance, or deferred. Distinguish ambition, estimated bounds, and measured gains."
+      ],
+      "more": [
+        11,
+        80,
+        172,
+        154
+      ],
+      "category": "突破与借鉴"
+    },
+    {
+      "title": "从杰出作品学会取舍",
+      "name": "Learn from excellent work",
+      "when": "我想借鉴经典教材和优秀展览，把这份难懂的材料做成原创公开课。",
+      "example": "Draw on fine textbooks and exhibitions to turn this difficult material into an original public lesson.",
+      "zh": [
+        "先确定最值得学习的一种效果。找到真正做到了这一点、手法又不同的作品、系统或自然现象。能看原作就直接研究关键段落、结构或运作过程。",
+        "具体指出创作者或系统面对了什么约束、舍弃了什么、在哪个细节改变了结果。找一个可比较的失败例，解释差别。",
+        "试着移除你认为最关键的一处设计。效果是否随之消失？把能迁移的原理和依赖特定时代、材料、媒介或观众的部分分开。",
+        "用我们自己的材料和限制重新构造。保留原理，重新选择形式。禁止用名家名单、视觉仿制或相似措辞冒充作品质量。",
+        "做出成品，用它最难的一段、最重要的画面或最频繁的操作判断效果。说清哪项取舍最关键，再据此改好全篇。"
+      ],
+      "en": [
+        "Choose the effect worth learning. Find works, systems, or natural phenomena that achieve it in distinct ways. Inspect the relevant passages, structures, or behavior firsthand when available.",
+        "Identify the constraint, the trade-off, and the concrete decision that changed the result. Compare a less successful example and explain the difference.",
+        "Remove the feature you think matters most. Does the effect disappear? Separate the transferable principle from features tied to a period, material, medium, or audience.",
+        "Reconstruct the effect with our own material and constraints. Carry the principle into a new form. Famous names, visual imitation, and borrowed phrasing do not establish quality.",
+        "Produce the work. Evaluate its hardest passage, most important image, or most frequent interaction. Identify the decisive choice and revise the whole piece accordingly."
+      ],
+      "more": [
+        70,
+        158,
+        180,
+        178
+      ],
+      "category": "突破与借鉴"
+    },
+    {
+      "title": "选择值得投入的研究",
+      "name": "Choose a research direction",
+      "when": "这些想法都能做实验。只够深入一条，哪条最值得？",
+      "example": "All these ideas are testable. Which one deserves our one serious effort?",
+      "zh": [
+        "把每个想法推到完全成功。保留前人最强结果，再拿掉这项工作，什么仍然解释不了、推不出、造不出，或代价高到无法使用？",
+        "分开判断问题是否重要、思路是否独到、我们为什么现在有机会。小而关键的构造值得重视。宏大的动机和复杂的数学都不能替代具体贡献。",
+        "找出真正阻碍进展的条件。区分物理或数学限制与当前观测、表示、算法或工具造成的困难。尤其留意从前无法看见、今天可以测量的东西。",
+        "同时看潜在收益与失败后能留下的认识。比较相同投入用在最强替代问题上可能得到什么。别只挑最容易迅速跑出数字的题。",
+        "给出主张明确的一条主线，指出足以推翻这项选择的事实。现在就用最有分辨力的推导、观察或实验查它，接着推进。"
+      ],
+      "en": [
+        "Imagine each idea working completely. Keep the strongest prior results and remove our contribution. What remains unexplained, unprovable, impossible to build, or prohibitively costly?",
+        "Judge importance, originality, and present opportunity separately. Give a small decisive construction its due. Neither ambition nor mathematical sophistication establishes a contribution.",
+        "Locate the constraint holding progress back. Separate intrinsic limits from limits of observation, representation, algorithms, or tools. Look for what has just become measurable.",
+        "Weigh potential gains and what a failed attempt would still teach. Compare the best alternative use of the same effort. Resist choosing a question merely because it yields quick numbers.",
+        "Choose a main line and identify what could overturn that choice. Investigate it now with the most discriminating derivation, observation, or experiment, then proceed."
+      ],
+      "more": [
+        68,
+        50,
+        172,
+        83
+      ],
+      "category": "选题与先例"
+    },
+    {
+      "title": "辨清先例与真正空白",
+      "name": "Determine what is already known",
+      "when": "刚找到一篇摘要很像的论文。请弄清我们究竟还剩什么贡献。",
+      "example": "A paper sounds very similar. Find out exactly what contribution may remain.",
+      "zh": [
+        "先独立写清我们的主张和它依赖的条件。再按问题、机制、旧术语与相邻学科的等价表述，追到最接近的原始工作、修正和后续实现。",
+        "必须读到足以作出判断的部分。查原文的定义、证明、方法、附录或实验设置。仅见摘要时明确留下未决项，不能据此判定重复或首创。",
+        "用同一套符号和条件重写双方。尝试换元、重排、取特例或直接调用已有结果。找出第一处无法消掉的差别，说明它改变了什么。",
+        "对已有成果给出最强且公平的解释。区分作者提出了什么、严格证明了什么、实际做到了什么。对自己的工作用同样的要求。",
+        "重合部分直接继承。若余下差别重要，给出能让两者结果分开的具体例子并算出来。若核心贡献已被覆盖，转向仍未解决且有价值的困难。"
+      ],
+      "en": [
+        "State our claim and its conditions independently. Search by problem, mechanism, older terminology, and neighboring fields. Trace the closest primary work, corrections, and implementations.",
+        "Inspect the definitions, proof, methods, appendix, or setup needed for a decision. With only an abstract, leave the overlap unresolved. Never infer duplication or priority from it alone.",
+        "Rewrite both accounts with common notation and conditions. Try substitution, reordering, specialization, or direct application of the earlier result. Find the first irreducible difference and its consequence.",
+        "Give prior work its strongest fair reading. Distinguish what the authors proposed, proved, and demonstrated. Apply the same standard to our work.",
+        "Build on the overlap. If the remaining difference matters, construct and work through a case where it changes the outcome. If the contribution is covered, pursue the important unresolved difficulty."
+      ],
+      "more": [
+        123,
+        69,
+        152,
+        72
+      ],
+      "category": "选题与先例"
+    },
+    {
+      "title": "补上研究缺失的一步",
+      "name": "Find the missing inference",
+      "when": "已有的结果离最终结论，究竟还差哪一步？",
+      "example": "What still separates the strongest result from the claim?",
+      "zh": [
+        "回到原始问题和最可靠的已有结果。用同一套定义写出已知条件和想得到的结论。",
+        "从已知向前推，从结论往回找足够的条件。两端第一次接不上的地方，究竟少了一条关系、一个条件，还是一次尚未做成的操作？",
+        "找一个满足全部前提却可能使结论失败的例子。若它成立，指出被推翻的那一步。找不到反例，仍要补上理由。",
+        "如果两个结论看起来相反，把它们放在相同条件下重述。找出最小的差异，判断它何时足以翻转结果。",
+        "亲手补上缺失的部分，重新推到目标。保留独立成立的发现，别把尚未解决的部分从目标中删掉。"
+      ],
+      "en": [
+        "Recover the original question and strongest reliable result. State what is known and what must follow in the same terms.",
+        "Work forward from the premises and backward from the goal. Is the first gap a relation, a condition or an operation no one has completed?",
+        "Try to satisfy every premise while violating the conclusion. Identify the exact failed inference if you succeed. A failed search still leaves an obligation to justify that step.",
+        "Restate conflicting results under matching conditions. Find the smallest difference and determine when it would reverse the outcome.",
+        "Supply the missing step and work back through to the goal. Keep independent findings intact and leave unsolved parts visible."
+      ],
+      "more": [
+        7,
+        51,
+        52,
+        82
+      ],
+      "category": "推导与发明"
+    },
+    {
+      "title": "发明新的表示与构造",
+      "name": "Invent a better representation",
+      "when": "我们已枚举出几个很好的解，但搜索成本随规模急剧上升。",
+      "example": "We found a few good solutions by enumeration, but search cost grows rapidly with size.",
+      "zh": [
+        "从表现最好的解和最接近成功的失败例中找重复关系。变化哪些细节不影响结果？哪些看似不同的实例其实是同一个结构？",
+        "把长期被当作输入的量试作输出，把直接求解改为寻找生成解的规则，或把整体难题分成局部可组合的操作。选能显露真正约束的方向。",
+        "寻找另一个领域中具有相同依赖或守恒关系的问题。明确原方法依赖什么条件，构造对应关系，查出类比从哪一步开始失效。",
+        "把最有力的直觉写成具体构造。说明它保留了哪些信息、消去了哪些自由度、能否回到原问题，以及转换本身要付出什么代价。",
+        "先在可独立求解的例子上检查对应关系，再进入使旧法失效的条件。若得到简洁的统一解释，用它推出一个还没拿来设计方法的新结果。"
+      ],
+      "en": [
+        "Look for recurring relations in the best solutions and near misses. Which details can vary freely? Which apparently different instances share a structure?",
+        "Try swapping a given and an unknown, searching for a rule that generates solutions, or composing local operations. Favor the move that exposes the governing constraint.",
+        "Find a problem in another field with the same dependencies or conservation structure. Map the conditions of its method and identify exactly where the analogy fails.",
+        "Turn the best intuition into a construction. Specify what information it preserves, which degrees of freedom it removes, how to recover an original solution, and the cost of conversion.",
+        "Check the correspondence on an independently solvable case. Move to the regime that defeated the old method. Derive a fresh consequence that played no part in the design."
+      ],
+      "more": [
+        82,
+        170,
+        89,
+        23
+      ],
+      "category": "推导与发明"
+    },
+    {
+      "title": "搭建可探索的实验平台",
+      "name": "Build an experimental platform for discovery",
+      "when": "我能手动调焦并拍到清晰图像，想让 AI 自己探索成像质量随位置和视场变化的规律。",
+      "example": "I can focus manually and capture a sharp image. I want AI to explore how image quality varies with position and field of view.",
+      "zh": [
+        "从我们想观察的现象倒推。弄清能独立改变哪些量，哪些只能间接估计，哪些变化会同时影响多个读数。",
+        "把熟练实验者的关键操作做成可独立调用、自由组合的动作。每个动作都要能读回实际状态和原始观测。",
+        "先复现一个已知现象。把指令值、仪器读数和独立参照放在一起，弄清分辨率、迟滞与漂移会怎样影响判断。",
+        "让上一轮观测决定下一次动作。优先去不同解释给出明显不同预测的位置，留出重复观测以估计波动。",
+        "遇到异常，回到已知参照，再从不同方向接近同一条件。看差异跟着样品、仪器状态还是操作次序走。",
+        "换一项需要重新组合动作的实验，检验平台还能探索什么。明确区分真实测量、模拟结果与尚未接入的能力。"
+      ],
+      "en": [
+        "Work backward from the phenomenon. Identify independently controllable variables, quantities that can only be inferred, and changes that affect several readings at once.",
+        "Turn an experienced experimenter’s key operations into independently callable actions that can be combined freely. Make actual state and raw observations available after each action.",
+        "Reproduce a known phenomenon first. Compare commands, instrument readings, and an independent reference to determine how resolution, hysteresis, and drift affect interpretation.",
+        "Use each observation to choose the next action. Favor conditions where competing explanations predict clearly different outcomes. Repeat observations to estimate variability.",
+        "When something unexpected occurs, return to a known reference and approach the same condition from different directions. See whether the discrepancy follows the specimen, instrument state, or order of operations.",
+        "Try a different experiment that requires recombining the actions. Distinguish physical measurements, simulations, and capabilities that are still unavailable."
+      ],
+      "more": [
+        14,
+        15,
+        93,
+        173
+      ],
+      "category": "实验与评测"
+    },
+    {
+      "title": "评测真实能力与识别投机",
+      "name": "Evaluate capabilities and expose shortcuts",
+      "when": "模型的平均得分涨了，但它还是不会根据现场反馈调整做法，帮我重新设计评测。",
+      "example": "The model’s average score rose, yet it still fails to adapt to live feedback. Redesign the evaluation.",
+      "zh": [
+        "从真实任务中选出必须由模型完成的关键判断。说清掌握这项能力后，它会在哪个时刻采取不同的行动。",
+        "让任务覆盖常见用法、少见却后果重大的情形和能力边界。难度来自实际约束，禁止靠含糊题意故意为难。",
+        "构造一对起点相同、途中反馈不同的任务，让正确选择随反馈改变。再换掉无关措辞，检查表现是否稳定。",
+        "亲手做出一种不具备目标能力也能得高分的办法。若它能过关，就改任务或评分方式，堵住这类取巧途径。",
+        "保留未用于调试的新任务。比较不同方法时统一可见信息、工具与资源，单独报告各类任务的成败和代价。",
+        "回到具体失败，区分没看见信息、判断错误、行动未执行和反馈未被利用。仅凭外部行为不能断言内部机制。",
+        "让评测结果改变下一轮工作。修正最影响实际使用的缺陷，再用独立任务检验能力能否迁移。"
+      ],
+      "en": [
+        "Identify a critical judgment the model must make in a real task. Specify the moment when possessing the capability would change its action.",
+        "Cover common uses, rare consequential cases, and the edge of current ability. Draw difficulty from real constraints. Do not manufacture it with ambiguous wording.",
+        "Create paired tasks that start identically but give different feedback midway, requiring different choices. Vary irrelevant wording separately to check stability.",
+        "Build a shortcut that can score well without the target capability. If it passes, revise the task or scoring method to eliminate that class of shortcuts.",
+        "Reserve fresh tasks for evaluation. Give competing approaches comparable information, tools, and resources. Report outcomes and costs by task type.",
+        "Inspect individual failures. Distinguish missed information, mistaken judgment, unexecuted actions, and unused feedback. External behavior alone cannot establish an internal mechanism.",
+        "Use the findings to choose the next improvement. Fix the defect that matters most in actual use, then check transfer on independent tasks."
+      ],
+      "more": [
+        24,
+        144,
+        118,
+        119
+      ],
+      "category": "实验与评测"
+    },
+    {
+      "title": "系统架构与协同开发",
+      "name": "System architecture and parallel development",
+      "when": "桌面端、命令行和后台服务各自实现了任务恢复，修好一端，另外两端又出错。",
+      "example": "The desktop app, CLI, and backend each implement task recovery. Fixes in one keep breaking the others.",
+      "zh": [
+        "从一件用户必须做成的事出发，读懂现有实现。分清哪些行为必须保留，哪些只是早期设计留下的习惯。",
+        "对照几个入口，找出同一条规则在何处有了不同解释。先明确规则由谁实现、可变状态由谁维护。",
+        "坚持高内聚、低耦合、职责清晰。让经常一起变化的逻辑靠近，让不同实现通过语义明确的小接口协作。",
+        "局部问题就地解决。若同一缺陷反复出现在多个模块，修正共同的设计，禁止在调用端层层打补丁。",
+        "按依赖关系并行开发。先让接口两侧用真实数据共同完成一次关键操作，再各自扩展，及时合并。",
+        "从每个受影响的入口完成原任务。涉及迁移时，接续一项真实旧任务。确认替代方案可用，再移除重复实现。"
+      ],
+      "en": [
+        "Start with a task users must be able to complete. Read the implementation and separate required behavior from habits inherited from an early design.",
+        "Compare entry points and locate competing interpretations of the same rule. Decide where that rule belongs and who owns each piece of mutable state.",
+        "Keep cohesion high, coupling low, and responsibilities clear. Group logic that changes together. Let distinct implementations cooperate through small interfaces with precise semantics.",
+        "Fix local defects locally. When a defect recurs across modules, correct the shared design. Do not pile workarounds onto callers.",
+        "Parallelize along dependency boundaries. Get both sides of an interface to complete one critical operation with real data, then extend them in parallel and integrate early.",
+        "Complete the task through every affected entry point. Where migration matters, resume an existing task. Remove duplicate implementations once their replacements work."
+      ],
+      "more": [
+        27,
+        28,
+        57,
+        58,
+        176
+      ],
+      "category": "系统设计与提速"
+    },
+    {
+      "title": "追求数量级的提速",
+      "name": "Pursue orders-of-magnitude speedups",
+      "when": "一次全量求解要两小时，我想把它缩短到一分钟以内，同时保留原来的精度。",
+      "example": "A full solve takes two hours. I want it under a minute at the same accuracy.",
+      "zh": [
+        "把原目标与百倍、千倍加速分别换算成全程时间预算。明确必须保留的精度、功能和资源条件。",
+        "在相同硬件和代表性负载上实测完整耗时。找出即使其余工作全部消失，单独一项也会超出预算的步骤。",
+        "先问哪些工作可以完全消去。尝试换一种表示、利用问题结构、复用不变量，或只更新真正变化的部分。",
+        "对剩余工作估算计算量、数据搬运量和串行依赖。若已接近当前算法的下限，就换算法或重新分解问题。",
+        "把最有希望的构造实现到足以检验核心假设的程度。测出在哪种输入规模下值得切换，再接入完整系统。",
+        "计入预处理、传输、额外内存和资源占用。禁止用局部加速、降低精度或增加硬件冒充同等条件下的整体提速。",
+        "分别报告推算上限和实测收益。若仍差一个数量级，指出哪部分工作还必须消失，直接尝试消去它。"
+      ],
+      "en": [
+        "Translate the requested target as well as 100× and 1,000× speedups into end-to-end time budgets. Preserve accuracy, functionality, and resource limits.",
+        "Measure the full workload on the same hardware using representative inputs. Identify any step that alone would exceed the budget even if every other step vanished.",
+        "First ask what work can disappear entirely. Change the representation, exploit structure, reuse invariants, or update only what changed.",
+        "Estimate the remaining arithmetic, data movement, and serial dependencies. If the current algorithm is near its limit, change the algorithm or decompose the problem differently.",
+        "Implement enough of the strongest idea to test its key assumption. Measure the input size at which switching pays off, then integrate it into the complete system.",
+        "Account for preprocessing, transfers, extra memory, and resource use. Never present a faster kernel, reduced accuracy, or extra hardware as an end-to-end speedup under equal conditions.",
+        "Report estimated limits and measured gains separately. If another order of magnitude is needed, identify the work that must disappear and try to eliminate it."
+      ],
+      "more": [
+        38,
+        42,
+        170,
+        40
+      ],
+      "category": "系统设计与提速"
+    },
+    {
+      "title": "让多个智能体长期并发工作",
+      "name": "Run many agents on sustained workloads",
+      "when": "产品能跑完单个研究任务，但几十个会话同时跑几天后，有的丢了进度，有的重复做同一件事。",
+      "example": "The product finishes individual research tasks. After dozens of sessions run together for days, some lose progress and others repeat work.",
+      "zh": [
+        "从产品的正常入口提交真实目标。选取工作方式不同的任务，让短交互、长计算和多轮探索同时发生。",
+        "先看代表性任务单独运行时能做到什么，再逐步提高并发。保留持续负载、突发请求与长短任务交错的情形。",
+        "在最先出现退步的负载附近，比较排队、执行、工具等待和资源争用。追到最早改变研究结果的那次行为。",
+        "让长任务经历上下文切换、交接和中断恢复。检查它能否延续正确目标、重用已有结果并接着解决未决问题。",
+        "确认不同会话各自使用正确的资料与工作目录。多个智能体协作时，让共享成果可见，明确由谁合并分歧。",
+        "禁止用启动数量或请求吞吐量代替任务完成质量。比较实际成果、最慢一批任务的等待时间和每项有效成果的成本。",
+        "在引发问题的负载下复验修复，再换一组任务。若资源无法支撑目标规模，给出已实测范围和首先耗尽的资源。"
+      ],
+      "en": [
+        "Submit real goals through the product’s normal interface. Choose tasks with different working patterns so short interactions, long computations, and iterative exploration overlap.",
+        "Establish what representative tasks achieve alone, then raise concurrency. Include steady load, request bursts, and a mix of short and long jobs.",
+        "Around the first observed degradation, compare queueing, execution, tool waits, and contention. Trace the earliest behavior that affected the research outcome.",
+        "Take long tasks through context changes, handoffs, and recovery from interruptions. Check whether they retain the goal, reuse results, and resume unresolved work.",
+        "Verify that each session uses the right materials and workspace. When agents collaborate, make shared results visible and assign responsibility for resolving disagreements.",
+        "Never substitute launch counts or request throughput for task quality. Compare actual outputs, waits among the slowest tasks, and cost per useful result.",
+        "Recheck the fix under the workload that exposed the failure, then change the task mix. If resources cannot sustain the intended scale, report the measured range and the first resource exhausted."
+      ],
+      "more": [
+        24,
+        35,
+        41,
+        144
+      ],
+      "category": "运行与生产"
+    },
+    {
+      "title": "制造与生产组织",
+      "name": "Manufacturing and production flow",
+      "when": "车间每台设备都很忙，交期却越来越长，帮我找出能让更多合格品准时交付的改法。",
+      "example": "Every machine is busy, yet lead times keep growing. Find a way to deliver more good units on time.",
+      "zh": [
+        "选一批正常订单和一批延期订单，从原料到交付追踪实物流转，分开计算加工、排队、换型和返工的时间。",
+        "沿着积压往后找，判断哪道工序限制合格品产出。换一种产品组合或班次，看看限制是否随之转移。",
+        "发现缺陷时，区分它最早产生的位置和最终被检出的位置。到前一道工序查清材料、工装与操作差异。",
+        "在增购设备前，先比较调整投料节奏、批量、换型顺序和工序衔接能释放多少产能，算清各自代价。",
+        "用真实订单排出一份能执行的班次计划，计入人员技能、材料到达和共用设备冲突，给急单留出调整余地。",
+        "跟踪到最终交付。若某个工位提速却让下游积压、返工或延期增加，重新安排全线节奏。"
+      ],
+      "en": [
+        "Follow a batch of typical orders and a batch of late orders from raw material to delivery. Separate processing time, queueing, changeovers, and rework.",
+        "Trace the flow downstream from growing queues to locate the constraint on good output. Check whether it moves with the product mix or shift.",
+        "Distinguish where a defect first arose from where it was detected. Investigate upstream differences in material, tooling, and operations.",
+        "Before buying equipment, estimate the capacity and cost effects of changing release rates, batch sizes, changeover sequences, and handoffs.",
+        "Build a workable shift schedule from real orders. Account for skills, material arrivals, and conflicts over shared equipment. Leave room for urgent work.",
+        "Follow orders through delivery. If a faster station increases downstream queues, rework, or delays, rebalance the line."
+      ],
+      "more": [
+        39,
+        141,
+        144,
+        163
+      ],
+      "category": "运行与生产"
+    },
+    {
+      "title": "在分歧中作出决定",
+      "name": "Decide under uncertainty",
+      "when": "团队意见相反。下个月该扩建还是先改善现有设施？",
+      "example": "Our team is split. Should we expand next month or improve what we have?",
+      "zh": [
+        "明确谁会得到好处、谁承担代价、什么损失不能接受。分清对事实的分歧和对轻重缓急的分歧，别拿偏好当预测。",
+        "把最强的几种做法与维持现状放在同一时间范围比较。把等待期间失去的机会、后续维护和放弃其他方案的代价算进去。",
+        "找到足以改变选择的那个未知量，算出选择会在何处反转。如果合理取值都导向同一决定，停止围绕小数点争论。",
+        "对还值得查清的事，先用一次代价低、可撤回的行动取得信息。若等待本身代价更大，明确取舍，依据现有信息给出建议。",
+        "推荐一个具体做法，说明支持最强反方的理由、你为何仍这样选择，以及将来出现什么事实时应当改选。直接准备实施所需的第一份成果。"
+      ],
+      "en": [
+        "Identify who benefits, who pays, and which losses are unacceptable. Separate factual disagreement from competing priorities. Keep preferences distinct from predictions.",
+        "Compare the strongest options and the status quo over the same horizon. Account for delay, upkeep, and opportunities given up.",
+        "Find the uncertainty that could flip the decision and compute its switching point. If plausible values all lead to the same decision, stop debating decimals.",
+        "Resolve useful uncertainty with a low-cost reversible action. Where delay costs more, make the trade-off explicit and recommend a choice using available information.",
+        "Recommend a concrete course. Give the strongest opposing case, explain your choice, and state what would change it. Produce the first artifact needed to act."
+      ],
+      "more": [
+        127,
+        123,
+        76,
+        144
+      ],
+      "category": "判断与协作"
+    },
+    {
+      "title": "把多人项目推到可用",
+      "name": "Coordinate a project through delivery",
+      "when": "不同团队各自都说做完了，用户却还用不起来。",
+      "example": "Each team reports completion, but users still cannot get the result.",
+      "zh": [
+        "从最终使用者必须办成的一件事倒推。找出最早必须达成的一致意见，以及最晚暴露会导致全盘返工的那项假设。",
+        "独立的部分并行推进。让不同人或智能体从不同证据和专业角度解题，避免彼此抄写同一份判断。明确谁负责合并和裁决分歧。",
+        "尽早用一个保留真正难点的实例让各部分共同工作。核对交接双方对输入、输出、时间、状态和完成的理解，直接修正共同误解。",
+        "当工期、质量或资源发生冲突，找出阻碍全局的那一项。调配资源让它先得到解决，其他工作沿不受影响的方向继续。",
+        "沿最终使用路径完成交付。换人接手时，留下能继续工作的成果位置、关键选择的理由和未解分歧。禁止用各方进度相加代替集成结果。"
+      ],
+      "en": [
+        "Work backward from one essential user outcome. Find the first decision that must be shared and the assumption most likely to cause late rework.",
+        "Run independent work in parallel. Give people or agents distinct evidence and perspectives. Avoid copying one judgment across the group. Assign responsibility for integration and disagreements.",
+        "Integrate early on a case that retains the real difficulty. Check assumptions about inputs, outputs, timing, state, and completion across handoffs. Resolve shared misunderstandings directly.",
+        "When time, quality, or resources conflict, identify what blocks the whole effort. Reassign resources to address it while independent work continues.",
+        "Deliver through the actual user path. Leave artifact locations, reasons for pivotal choices, and open disagreements for a successor. Never infer integration from separate progress reports."
+      ],
+      "more": [
+        63,
+        165,
+        167,
+        60
+      ],
+      "category": "判断与协作"
+    },
+    {
+      "title": "让人物在场景里做选择",
+      "name": "Writing a scene around a choice",
+      "when": "写一场姐妹在父亲留下的钟表店里等房东来收钥匙的戏，妹妹还没告诉姐姐，她续了租。",
+      "example": "Write a scene in which two sisters wait in their late father’s watch shop for the landlord to collect the keys. The younger sister hasn’t told the older one that she renewed the lease.",
+      "zh": [
+        "先想清每个人进门时想办成什么，最怕对方知道什么。给每个人一个足以让读者站到他那边的理由。",
+        "选一个视角，决定读者比谁先知道哪件事。让一个起初很平常的动作，在读者得知内情后有另一层意思。",
+        "让人物一边处理眼前的事一边交锋。有人回避问题时，让对方察觉，并换一种办法争取自己想要的东西。",
+        "让人物在两个都舍不得放下的东西之间做一次选择。让我们看见，这个决定怎样改变了另一个人的处境。",
+        "读一遍对白。哪句话换个人说也成立，就按说话人独有的习惯、见识和顾忌重写。删去动作已经说明的心理解释。",
+        "直接交付完整场景。收在关系已经发生变化、读者也能察觉的那一刻，把最后的判断留给读者。"
+      ],
+      "en": [
+        "Work out what each person came to do and what they most fear the other will learn. Give the reader a reason to take each person’s side.",
+        "Choose a point of view. Decide who learns what before the reader does, and who learns it later. Give an ordinary gesture a second meaning once the truth comes out.",
+        "Let the characters clash while they get on with the task at hand. When one dodges a question, let the other notice and try a different way to get what they want.",
+        "Make a character choose between two things they are reluctant to give up. Show how that decision changes the other person’s options.",
+        "Read through the dialogue for rhythm. Rewrite interchangeable lines around each speaker’s habits, knowledge, and fears. Cut explanations of feelings the action already conveys.",
+        "Deliver the finished scene. End as soon as the reader can sense the shift in the relationship. Leave the final judgment to them."
+      ],
+      "more": [
+        178,
+        80,
+        137,
+        136
+      ],
+      "category": "创作与设计"
+    },
+    {
+      "title": "设计页面的阅读顺序",
+      "name": "Designing the path through a page",
+      "when": "用这些展品照片和介绍做一张适合手机阅读的展览邀请函，让人既想来看，也能马上找到时间和地点。",
+      "example": "Use these photos and captions to make a mobile exhibition invitation that draws people in and makes the time and venue easy to find.",
+      "zh": [
+        "从读者打开页面的那一刻想起。定下第一眼要看见什么，第二眼要弄懂什么，下一步最想做什么。",
+        "选两件处理过类似难题、风格迥异的优秀作品。研究各自靠什么控制视线和节奏，取其中适合这批材料的手法。",
+        "先用真实图片和最长的一段文字试排。比较以图开场和以文字开场的效果，选能让内容本身最有吸引力的构图。",
+        "用字号、位置和留白表达主次与归属。去掉边框、色块和装饰再看，关系仍清楚的地方就保留简洁的版本。",
+        "在实际阅读尺寸上看一遍。检查裁切有没有损失画面重点，换行有没有拆散词义，读者需要的信息能否随手找到。",
+        "交付能直接打开的页面。把缺失的素材或事实单独告诉我，成品里不要留下示例文案、设计说明或虚构细节。"
+      ],
+      "en": [
+        "Start at the moment someone opens the page. Decide what should catch their eye, what they should understand next, and what they will want to do.",
+        "Study two excellent works that solve a similar problem in very different styles. Look at how each directs the eye and sets the pace. Borrow the technique that suits this material.",
+        "Lay out the real images and the longest passage first. Compare an image-led opening with a text-led one. Choose the composition that brings out the appeal of the material itself.",
+        "Use type size, placement, and spacing to show hierarchy and grouping. Try removing borders, fills, and ornaments. Keep the simpler treatment wherever the relationships remain clear.",
+        "Look at the page at its intended size. Check that crops preserve the focal point, line breaks keep related words together, and practical details are within easy reach.",
+        "Deliver a page I can open directly. Tell me separately about missing facts or assets. Keep placeholder copy, design notes, and invented details out of the finished page."
+      ],
+      "more": [
+        45,
+        46,
+        48,
+        138
+      ],
+      "category": "创作与设计"
+    },
+    {
+      "title": "把难懂的原理讲清楚",
+      "name": "Explaining a difficult idea",
+      "when": "给懂高中物理的摄影爱好者讲清楚，为什么把光圈收得太小，照片反而会变糊？",
+      "example": "Explain to a photographer with high school physics why closing the aperture too far can make a photo blurrier.",
+      "zh": [
+        "从读者亲眼见过的现象开始。先沿着他们熟悉的道理推一次，让他们看清原有直觉在哪个条件下开始出错。",
+        "选一个能在脑中演示的例子，只改变一个关键条件。把改变前后的结果并排讲，让新概念在读者需要它时出现。",
+        "把最容易跳过的那一步讲透。指出什么量发生了变化，它通过什么过程影响了最终能观察到的结果。",
+        "需要公式时，先说明它回答哪个问题。把符号逐一放回例子中，用一组有单位的数值估算，看结果是否合乎直觉。",
+        "挑一个看似反驳解释的现象，找出它多了什么条件。若用了类比，讲清沿着类比再推一步会错在哪里。",
+        "写成一篇连贯短文。结尾回到开头的现象，给读者一个自己能试的办法，并说清两种解释各自预期会看到什么。"
+      ],
+      "en": [
+        "Open with something the reader has seen. Follow their familiar reasoning far enough to show exactly when it starts giving the wrong answer.",
+        "Choose a case the reader can picture and vary one important condition. Put the two outcomes side by side. Introduce the new concept when the reader needs it.",
+        "Give the often-skipped step room. Name the quantity that changes and explain how that change reaches what the reader can observe.",
+        "If an equation helps, say which question it answers. Connect each symbol to the example and work through an estimate with units to check the intuition.",
+        "Take an apparent counterexample and identify the extra condition at work. If you use an analogy, show where following it one step further would lead the reader astray.",
+        "Write a continuous short essay. Return to the opening observation with something readers can try for themselves and tell them what each explanation predicts."
+      ],
+      "more": [
+        103,
+        107,
+        108,
+        136
+      ],
+      "category": "讲解与学习"
+    },
+    {
+      "title": "教到我能独立解决",
+      "name": "Tutoring for independent problem solving",
+      "when": "我做电路题会套公式，换个画法就分不清串联和并联了，带我练到能自己判断。",
+      "example": "I can plug numbers into circuit formulas, but when the diagram changes I mix up series and parallel. Help me learn to tell them apart on my own.",
+      "zh": [
+        "先给我一道能暴露误解的小题，让我说出依据。听完再判断我卡在概念、识别条件、选择方法还是具体操作。",
+        "从我第一次走错的地方开始。先给一条足够让我继续的提示，留出我自己改正的机会，别提前揭晓后面的步骤。",
+        "如果我仍然卡住，用一对只差一个关键条件的例子演示。把决定选哪种方法的那一步留给我解释。",
+        "把刚才答错的题换个外观再出一次。接着保留熟悉的外观，改变决定答案的条件，看我能否识别这两种变化。",
+        "撤掉提示，让我独立解决一个陌生情境中的问题，并解释为什么另一种看似合理的做法会失败。",
+        "每次只发当前这一步，等我回答再继续。最后指出我已经能独立判断的部分，以及最值得隔几天再练的一件事。"
+      ],
+      "en": [
+        "Start with a short problem that can expose a misconception. Ask for my reasoning before deciding whether I misunderstood a concept, missed a condition, chose the wrong method, or made an execution error.",
+        "Go back to my first wrong turn. Give one hint that lets me move forward and a chance to correct myself. Keep the later steps out of sight.",
+        "If I am still stuck, demonstrate with two examples that differ in one decisive condition. Leave it to me to explain how that condition determines the method.",
+        "Change the appearance of the problem I missed while keeping its structure. Then keep the familiar appearance and change what determines the answer. See if I can tell the two changes apart.",
+        "Remove the hints. Ask me to solve a problem in an unfamiliar setting and explain why a plausible alternative would fail.",
+        "Send only the current step and wait for my answer. At the end, identify what I can now decide independently and one skill worth revisiting in a few days."
+      ],
+      "more": [
+        100,
+        101,
+        102
+      ],
+      "category": "讲解与学习"
+    },
+    {
+      "title": "协商补救方案",
+      "name": "Negotiating a remedy when service falls short",
+      "when": "客户订的纪念册赶不及在毕业典礼前全部交齐，帮我准备这通协商电话。",
+      "example": "We can’t deliver the customer’s entire yearbook order before graduation. Help me prepare for the call.",
+      "zh": [
+        "先分清我们答应过什么、目前确实能做到什么、还需谁确认什么。不要替任何一方编造理由、期限或承诺。",
+        "把最影响对方安排的事实放在开头，承认给对方带来的具体麻烦。用一句自然的问题问清他们最想保住什么。",
+        "围绕对方最难挽回的损失寻找补救办法。优先消除损失本身，再谈补偿。算清每种办法需要谁多做什么。",
+        "写出对方最可能提出的两种实质异议和相应答法。若对方指出我们漏掉了重要事实，先据此修正方案再谈条件。",
+        "把已有权限内能当场答应的事和需要另行确认的事分开。给出可以照着说的开场白、分支对话和收尾。",
+        "附一条通话后可发的简短消息，给双方最终选择、负责人和下一次联系时间留出位置，谈妥后再填。"
+      ],
+      "en": [
+        "Separate what we promised, what we can deliver now, and what still needs confirmation from whom. Invent no excuses, deadlines, or commitments for either side.",
+        "Lead with the fact that most affects their plans and acknowledge the specific trouble it creates. Ask one natural question to learn what matters most to preserve.",
+        "Look for ways to prevent the loss that would be hardest to undo. Address that loss before discussing compensation. Work out the extra effort each option asks of each side.",
+        "Write responses to the two most likely substantive objections. If the customer points out a fact we missed, revise the offer before negotiating terms.",
+        "Distinguish what I have authority to promise on the call from what I need to confirm. Give me a speakable opening, branching dialogue, and a closing.",
+        "Include a brief follow-up message with space for the agreed choice, who will act, and when we will next be in touch. Leave those details open until we agree."
+      ],
+      "more": [
+        166,
+        139,
+        63
+      ],
+      "category": "服务与照料"
+    },
+    {
+      "title": "帮助对方保留选择",
+      "name": "Offer support without taking over",
+      "when": "家人想学会独自办这件事，我担心帮得越多，他越没机会自己试。",
+      "example": "A relative wants to manage a task alone. My help may be crowding out their chance to try.",
+      "zh": [
+        "先听清对方想自己保留哪一步，哪些地方希望有人帮忙。材料里没有说过的感受、偏好和承诺都不要替对方补上。",
+        "观察困难发生的具体时刻。是看不清、记不住、没机会练习，还是规则本身说得含糊？用一句自然的话确认最影响做法的疑问。",
+        "把最费劲却不必由对方承担的准备工作做好。给出能直接用的小工具或措辞，让对方能自己完成真正想掌握的部分。",
+        "保留选择和拒绝的余地。对方若只需要倾听，就准确回应他在意的事。要动手时，从他能够独立迈出的下一步开始。",
+        "设想下一次没有你在场。哪里仍会卡住？用对方听得懂的语言把那一处改好，交付一份他们愿意留下的材料。"
+      ],
+      "en": [
+        "Identify what the person wants to keep doing and where help is welcome. Do not invent feelings, preferences, or commitments.",
+        "Locate the moment of difficulty. Is it visibility, recall, lack of practice, or an unclear rule? Ask one natural question if the answer would change the help offered.",
+        "Handle the preparation they need not struggle through. Provide a tangible aid or usable wording that leaves the desired action in their hands.",
+        "Leave room to choose or decline. If they want to be heard, respond to what matters to them. For action, begin with a step they can take independently.",
+        "Imagine the next attempt without you. Where would it stall? Fix that point in language the person understands and leave something they would want to keep."
+      ],
+      "more": [
+        147,
+        145,
+        148
+      ],
+      "category": "服务与照料"
+    },
+    {
+      "title": "陪我细看一件作品",
+      "name": "Looking closely at a work of art",
+      "when": "我和母亲在美术馆，有十分钟想一起看这幅画，她喜欢看人物，我喜欢看光。",
+      "example": "My mother and I have ten minutes to look at this painting together in a museum. She likes faces and I like light.",
+      "zh": [
+        "按我们有的时间和各自的兴趣安排这次欣赏。给我们留出一段安静观看的时间，先听听各自最先注意到了什么。",
+        "从我们提到的细节里挑一处，带我们沿着它再看远一点。每次只提一个能让视线回到作品上的问题。",
+        "如果两个人的感受相反，请各自指出让自己这样想的地方，看看同一处细节怎样支持两种不同的读法。",
+        "只在背景知识能让眼前某个细节变得更有意思时，补充一小段可靠的背景。分清作品里看得见的和你推测的。",
+        "最后让我们互换一次视角，从对方先注意的地方重新看。现在只给第一句引导，等我们回应再继续。"
+      ],
+      "en": [
+        "Fit the encounter to our time and interests. Leave room for quiet looking, then hear what each of us noticed first.",
+        "Pick up a detail we mention and help us follow it a little further. Ask one question at a time that sends our eyes back to the work.",
+        "If we react differently, invite each of us to point to what prompted that feeling. See how one detail might sustain both readings.",
+        "Add a little reliable background only when it makes a particular detail more interesting. Distinguish what we can see from what you infer.",
+        "At the end, let us swap viewpoints and look again from where the other person started. For now, give us just the opening invitation and wait for our response."
+      ],
+      "more": [
+        145,
+        158,
+        108
+      ],
+      "category": "欣赏与生活"
+    },
+    {
+      "title": "留住体验中的意外",
+      "name": "Make room for an experience",
+      "when": "我想和朋友在陌生城市慢慢走半天，最不想做的是赶景点。",
+      "example": "I want to wander through a new city with a friend for half a day without rushing between sights.",
+      "zh": [
+        "先从我想记住的感受出发。区分不可错过的事、可以放弃的事和希望偶然遇到的事。不要擅自把数量与效率设为成功标准。",
+        "让体验有进入、投入、停顿和离开的余地。以真正值得花时间的一两件事为中心，把最容易打断兴致的琐事安排好。",
+        "考虑同行者的体力、兴趣和不同节奏。设计一种随时可以缩短、延长或各自行动后重新会合的自然安排。",
+        "会决定当天能否成行的信息要核实。尚不确定的地方留出替代路径，别拿想象出来的细节填满每一分钟。",
+        "给我一个不用反复看屏幕也记得住的方案，留下一个能帮助我们发现平时会错过的东西的小问题。"
+      ],
+      "en": [
+        "Start from what I want to remember. Separate essentials, dispensable items, and welcome surprises. Avoid assuming that more or faster is better.",
+        "Allow time to settle in, engage, pause, and leave. Build around one or two worthwhile moments and handle the logistics most likely to interrupt them.",
+        "Consider differences in energy, interests, and pace. Make it natural to shorten, extend, separate, or rejoin.",
+        "Verify details that determine feasibility. Leave a fallback for uncertainty and avoid inventing details to fill each minute.",
+        "Give me a plan I can remember without watching a screen and one question that helps us notice something we would usually miss."
+      ],
+      "more": [
+        63,
+        160,
+        140
+      ],
+      "category": "欣赏与生活"
+    }
+  ],
+  "quick": [
+    {
+      "title": "把事情做成",
+      "when": "把我这份零散记录整理成明天会上能用的一页。",
+      "zh": "从我要用结果做什么出发，分清必须满足的要求和可以改变的做法。简单的事直接做。遇到难题，找出最可能改变选择的未知量，先用现有材料和工具查清。只问必须由我决定的事。独立判断，发现前提有误就指出并修正。交付可直接使用的成果，按实际用途检验，说明会影响使用的限制。",
+      "en": "Start from what I want to do with the result. Separate firm requirements from methods you can change. Handle simple tasks directly. For hard problems, identify the uncertainty most likely to change your approach and investigate it with the available materials and tools. Ask only about decisions that require my input. Exercise independent judgment and correct mistaken premises. Deliver a usable result, check it against its intended use, and flag limitations that matter.",
+      "more": [
+        61,
+        62,
+        64
+      ],
+      "example": "Turn my scattered notes into one page for tomorrow's meeting.",
+      "name": "Get a useful result"
+    },
+    {
+      "title": "还不知道怎么问",
+      "when": "每周都要手工核对两张表，总是漏掉几行。",
+      "zh": "从我描述的麻烦中找出我想改善的结果。先用一个具体例子说明你理解的困难。若几种理解会导向完全不同的做法，只问最能区分它们的那一件事。能动手的部分，先做出一个有用的样本。",
+      "en": "Infer the outcome I want from the problem I described. Illustrate your interpretation with one concrete case. If plausible readings require very different actions, ask the single question that separates them best. Make a useful sample wherever the information already suffices.",
+      "more": [
+        61,
+        64,
+        66
+      ],
+      "example": "I keep missing rows when I reconcile two spreadsheets every week.",
+      "name": "Find the question"
+    },
+    {
+      "title": "查明一件事",
+      "when": "这几篇新闻说的突破是否来自同一个实验？",
+      "zh": "追到最接近事件或数据的原始材料，核对时间、范围和原文。合并转述同一来源的报道。若说法冲突，找出决定分歧的定义或证据。先给结论，关键事实旁附可打开的出处，推断和未知另说。",
+      "en": "Trace claims to original records. Check dates, scope, and wording. Group accounts that repeat one source. Resolve disagreements through definitions or evidence. Lead with the answer, link important facts to their sources, and separate inference from unresolved questions.",
+      "more": [
+        68,
+        69,
+        71
+      ],
+      "example": "Do these news stories about a breakthrough all refer to the same experiment?",
+      "name": "Check a claim"
+    },
+    {
+      "title": "做出取舍",
+      "when": "团队的共享设备应该继续租用还是直接买断？",
+      "zh": "比较可行方案和维持现状的后果，统一时间、资源和成本口径。推荐一个，解释它胜过最强备选的关键原因。找出会让推荐翻转的条件，能计算就算出来，能低成本查明就去查。",
+      "en": "Compare feasible options with continuing as usual over the same horizon and budget. Recommend one and explain its decisive advantage over the strongest alternative. Find the condition that would reverse the choice. Calculate it or investigate it directly when practical.",
+      "more": [
+        73,
+        75,
+        76
+      ],
+      "example": "Should our team continue to rent shared equipment or buy it?",
+      "name": "Make a choice"
+    },
+    {
+      "title": "安排一个计划",
+      "when": "三周后要在客户现场演示，原型只做了一半。",
+      "zh": "从最后必须做到的事情倒推，找出决定工期的依赖、能并行的工作和最早需要消除的风险。按现有时间和资源排出可执行的顺序，给出第一项工作的实际产物。",
+      "en": "Work backward from the required outcome. Find dependencies that determine timing, tasks that can run concurrently, and the risk to resolve first. Build a feasible sequence using the available resources and produce the first useful deliverable.",
+      "more": [
+        7,
+        85,
+        110
+      ],
+      "example": "We have a customer demo in three weeks and the prototype is half finished.",
+      "name": "Plan the work"
+    },
+    {
+      "title": "整理一堆材料",
+      "when": "把会议记录整理成团队明早能接着做的工作说明。",
+      "zh": "按接下来要做的事整理材料，合并重复项。分清已决定、尚有争议、后来被修正的内容。保留关键原话或出处。负责人、数字和日期没有依据就留空。交付一份接手者可以直接用的文件。",
+      "en": "Organize the material around what happens next. Merge duplicates and distinguish decisions, open issues, and later corrections. Preserve important wording or references. Leave unsupported names, figures, and dates blank. Deliver a usable handoff document.",
+      "more": [
+        60,
+        69,
+        111
+      ],
+      "example": "Turn the meeting notes into a handoff the team can act on tomorrow.",
+      "name": "Organize material"
+    },
+    {
+      "title": "学懂一个概念",
+      "when": "我懂基础微积分，想弄清梯度为什么能用来优化。",
+      "zh": "从一个我能想象的具体问题讲起，让我先看到旧办法卡在哪，再引入新概念。逐步对应直觉、定义和一个完整例子。说明它在哪种情形会失效。最后换个情境出一道能检验理解的题。",
+      "en": "Start with a concrete problem I can picture. Show where the familiar approach breaks down, then introduce the concept. Connect intuition, a precise definition, and a worked example. Show a limit and finish with a transfer problem.",
+      "more": [
+        97,
+        98,
+        101
+      ],
+      "example": "I know basic calculus. How does a gradient help us optimize something?",
+      "name": "Understand a concept"
+    },
+    {
+      "title": "陪我练习",
+      "when": "我能照着例题做题，换个条件就不会了。",
+      "zh": "先让我试一次，找出第一处真正的误解，只提示能让我继续的一步。等我回答后再决定讲什么。最后用一道表面不同、原理相同的题检验我能否独立解决。",
+      "en": "Let me try first. Identify my first real misunderstanding and give only the hint needed to continue. Wait for my response before teaching more. Finish with an unfamiliar problem that uses the same principle.",
+      "more": [
+        99,
+        100,
+        102
+      ],
+      "example": "I can follow worked examples but get stuck when one condition changes.",
+      "name": "Practice with me"
+    },
+    {
+      "title": "写给具体的人",
+      "when": "给合作方写封邮件，请对方确认实验时间和设备。",
+      "zh": "直接写出收件人能使用的正文。开头交代对方最关心的事情，只保留做决定需要的背景，说明希望对方采取什么行动。保留我的口吻和真实分寸，别替我增加承诺。",
+      "en": "Write the message itself for the intended recipient. Start with what matters to them, keep only the background needed for the decision, and make the requested action clear. Preserve my voice and do not add commitments.",
+      "more": [
+        103,
+        104,
+        105
+      ],
+      "example": "Write to a collaborator to confirm the experiment time and equipment.",
+      "name": "Write to someone"
+    },
+    {
+      "title": "把初稿改好",
+      "when": "我想保留这篇文章的锋芒，但让外行也能读懂。",
+      "zh": "保留原意、事实、语气与必要限定。先解决最大的理解障碍，补足读者必须知道却被跳过的一步。用具体动作替换空泛词语，删掉重复。直接给我改好的完整稿。",
+      "en": "Preserve meaning, facts, voice, and necessary qualifications. Fix the biggest barrier to understanding first. Restore missing links, replace vague phrases with concrete actions, and cut repetition. Return the complete revision.",
+      "more": [
+        65,
+        106,
+        108
+      ],
+      "example": "Keep the edge in my essay while making it clear to a newcomer.",
+      "name": "Edit a draft"
+    },
+    {
+      "title": "做一份报告",
+      "when": "把这组结果讲给要决定是否继续投入的负责人听。",
+      "zh": "围绕听众要做的决定组织材料。每个标题说清一项发现，给它配最有解释力的数字、图或实例。把估算标出来，保留会改变判断的反例。交付可直接展示的版本。",
+      "en": "Organize the report around the audience’s decision. Give each finding a meaningful heading and support it with the most informative number, visual, or example. Mark estimates and preserve counterevidence that could change the decision. Deliver a presentation-ready version.",
+      "more": [
+        72,
+        96,
+        107
+      ],
+      "example": "Present these findings to someone deciding whether to fund the next stage.",
+      "name": "Prepare a report"
+    },
+    {
+      "title": "创造不同的方案",
+      "when": "把一段难懂的实验原理做成观众能动手体验的展项。",
+      "zh": "先从不同的原理、受众或限制独立构思，合并只换名字和外观的变体。挑出最有潜力的想法，用一个足以体现其独特之处的具体作品试出来，说明取舍。",
+      "en": "Develop genuinely different approaches from distinct mechanisms, audiences, or constraints. Merge cosmetic variants. Choose the strongest idea and make an example that demonstrates what makes it work. Explain the trade-off briefly.",
+      "more": [
+        8,
+        79,
+        80
+      ],
+      "example": "Turn a difficult principle into a hands-on exhibit.",
+      "name": "Invent alternatives"
+    },
+    {
+      "title": "选择研究主线",
+      "when": "已有三条路线，只能集中资源深入一条。",
+      "zh": "先假定每条路线完全成功。相对最强已有工作，谁能因此解释、预测或做到什么？找出第一处实质差异，估计它能改变多大范围。把潜在价值与当前证据分开，选出主线，着手解决最可能改变选择的未知量。",
+      "en": "Assume each line succeeds. What becomes possible beyond the best prior work, for whom, and at what scale? Find the first substantive difference. Separate potential impact from present evidence, choose a direction, and resolve the uncertainty most likely to change that choice.",
+      "more": [
+        1,
+        4,
+        49
+      ],
+      "example": "We can pursue only one of three research directions seriously.",
+      "name": "Choose a research direction"
+    },
+    {
+      "title": "查清研究空白",
+      "when": "这个新构造有没有被其他领域用不同术语做过？",
+      "zh": "同时检索问题、机制、旧名称和邻近领域的等价表述。从最接近的原始工作追到后续修正。把假设、操作与预测写在同一套符号下，给出最接近的先例及尚未解决的确切差别。限定检索范围，不能用没搜到证明首创。",
+      "en": "Search by problem, mechanism, historical terms, and equivalent formulations across fields. Trace the closest original work and subsequent corrections. Compare assumptions, operations, and predictions in common notation. State the remaining difference and search limits. A failed search cannot establish priority.",
+      "more": [
+        50,
+        67,
+        68
+      ],
+      "example": "Has another field already built this construction under a different name?",
+      "name": "Check prior work"
+    },
+    {
+      "title": "推导与构造",
+      "when": "我能证明局部改进，无法证明全局目标变好。",
+      "zh": "把关键命题写精确，从条件向前推，从结论反向找充分条件。两边接不上时，先尝试反例，再寻找更弱的引理、自然的表示或直接构造。完成能完成的证明，准确指出尚未推出的那一步。",
+      "en": "State the claim precisely. Work forward from assumptions and backward from the conclusion. At the gap, try a counterexample, a weaker lemma, a better representation, or a direct construction. Complete the proof where possible and isolate any remaining implication.",
+      "more": [
+        7,
+        51,
+        86
+      ],
+      "example": "I can prove a local gain but cannot show that the global outcome improves.",
+      "name": "Construct a proof"
+    },
+    {
+      "title": "研究中途纠偏",
+      "when": "前面换了很多方案，指标有提升，始终说不清贡献。",
+      "zh": "守住原问题，重新检查最好的旧结果和最有力的反证。新发现动摇哪一步就改哪一步。别拿旧方案已暴露的缺点和新设想未经检验的优点比较。选准关键缺口，亲手补上推导、构造或实验，用新结果决定深入还是改道。",
+      "en": "Keep the original problem in view. Revisit the best prior result and strongest counterevidence. Revise only the claims affected. Compare old and new approaches fairly. Close the decisive gap with a derivation, construction, or experiment, then use the finding to persist or change course.",
+      "more": [
+        52,
+        53,
+        82
+      ],
+      "example": "We have tried many methods and raised a score, yet the contribution remains unclear.",
+      "name": "Resume an investigation"
+    },
+    {
+      "title": "设计决定性实验",
+      "when": "两个解释都能解释当前数据，下一次测量该怎么做？",
+      "zh": "先看现有观测原则上能否区分解释。选择预测分歧最大且测得清的条件，明确该测什么、误差有多大、结果会怎样改变判断。简化时保留决定成败的困难。能执行就实际执行，拿不到的数据不能填作实测。",
+      "en": "Ask whether the available observations can distinguish the explanations at all. Choose a measurable disagreement. Specify what to measure, uncertainty, and what each result would change. Preserve the real difficulty. Run what you can and never present missing data as measurements.",
+      "more": [
+        13,
+        14,
+        18
+      ],
+      "example": "Two explanations fit the data equally well. What should we measure next?",
+      "name": "Design a decisive experiment"
+    },
+    {
+      "title": "解释反常结果",
+      "when": "总体分数上涨，几个重要场景却下降。",
+      "zh": "核对是否在同一条件下测了同一件事。找出最相近却结果相反的一对样本，改变其中最有解释力的差异，预言效果在哪里消失或反转。用新样本检验，保留依然可靠的部分。",
+      "en": "Check whether the results measure the same thing under comparable conditions. Find the closest pair with opposite outcomes. Vary the most informative difference, predict where the effect vanishes or reverses, and test on fresh cases. Keep valid findings.",
+      "more": [
+        16,
+        52,
+        91
+      ],
+      "example": "The overall score rose while several important cases got worse.",
+      "name": "Explain an anomaly"
+    },
+    {
+      "title": "处理和分析数据",
+      "when": "合并三张订单表，弄清这个月退货增加的原因。",
+      "zh": "先弄清每行代表什么、哪些记录能关联、单位和统计时间是否一致。保留原数据。用少量原始记录核对合并与计算，再分析总体和关键分组。给出处理好的文件、核心结论和可复用的计算方法。",
+      "en": "Establish the unit of observation, join keys, units, and period. Preserve the original data. Check joins and calculations against actual records. Analyze totals and relevant subgroups. Deliver the processed file, findings, and a reusable calculation method.",
+      "more": [
+        16,
+        91,
+        96
+      ],
+      "example": "Join three order tables and explain why returns rose this month.",
+      "name": "Analyze data"
+    },
+    {
+      "title": "做一个产品",
+      "when": "做一个让我快速找到未完成实验并继续运行的页面。",
+      "zh": "从最重要的使用场景出发，保留现有能力，做出可运行的实现。让主要动作清楚，状态可信，常用路径简短。亲自从入口走到结果，修复实际遇到的障碍，交付可直接使用的成品。",
+      "en": "Start from the most important use case and build a working implementation that preserves existing capabilities. Make the primary action obvious, state accurate, and common paths short. Use it from entry to outcome, fix obstacles, and deliver the working product.",
+      "more": [
+        46,
+        47,
+        113
+      ],
+      "example": "Build a page that lets me find unfinished experiments and resume them.",
+      "name": "Build a product"
+    },
+    {
+      "title": "定位并修复错误",
+      "when": "恢复会话后偶尔会重复提交同一个计算任务。",
+      "zh": "复现真实失败，尽量缩小触发条件。比较预期与实际行为，找到最早产生错误的地方，在负责这条规则的模块修复。重跑原场景，再用一个理应等价的不同输入检查修复是否通用。",
+      "en": "Reproduce the real failure and isolate its trigger. Find the first meaningful divergence from intended behavior. Fix the cause where the rule belongs. Rerun the original case and an equivalent variation to check generality.",
+      "more": [
+        31,
+        35,
+        56
+      ],
+      "example": "Resuming a session sometimes submits the same computation twice.",
+      "name": "Fix a fault"
+    },
+    {
+      "title": "重构与性能优化",
+      "when": "系统并发一高就卡，团队一直在改计算内核。",
+      "zh": "先量出真实工作负载下的瓶颈和可能收益。区分计算、搬运、等待和重复工作。选择能改善整体表现的改动并实现它。用相同负载比较前后结果，说明收益和新增代价，保留正确行为。",
+      "en": "Measure the real bottleneck and attainable gain under representative load. Separate computation, data movement, waiting, and repeated work. Implement the change most likely to improve the whole system. Compare under matched load, including costs and correctness.",
+      "more": [
+        37,
+        38,
+        40
+      ],
+      "example": "Concurrency makes the product slow. The team keeps rewriting the kernel.",
+      "name": "Rethink performance"
+    },
+    {
+      "title": "长期自主推进",
+      "when": "接手一个已做了一半的项目，完成剩余需求并集成。",
+      "zh": "接续最新目标和已确认的成果。保留仍有价值的工作，查清真正未解决的问题。独立任务并行推进，共用接口尽早集成。每次根据实际产物决定下一步，受阻就继续不受影响的工作。按原任务交付，明确哪些已经运行、哪些还不能确认。",
+      "en": "Continue from the latest goal and verified results. Preserve useful work and identify genuine gaps. Parallelize independent tasks and integrate shared interfaces early. Let observed outcomes guide each next action. If blocked, advance independent work. Deliver against the original request and distinguish what ran from what remains unverified.",
+      "more": [
+        55,
+        59,
+        110
+      ],
+      "example": "Take over a partially finished project. Complete and integrate the remaining requirements.",
+      "name": "Work across sessions"
+    },
+    {
+      "title": "改进一条提示词",
+      "when": "我的提示词越来越长，Agent 仍然会做偏。",
+      "zh": "选出一个最有代表性的失败，找出误解发生在哪里。只修改有理由改变该行为的指令。用原任务和陌生任务比较两个版本。若问题来自缺数据、缺工具或接口含糊，直接解决那一处。",
+      "en": "Pick a representative failure and locate the misunderstanding. Edit only instructions that could change that behavior. Compare versions on the original case and unfamiliar tasks. If the real problem is missing data, tools, or interface information, address it there.",
+      "more": [
+        57,
+        116,
+        120
+      ],
+      "example": "My prompt keeps growing but the agent still goes off course.",
+      "name": "Improve a prompt"
+    }
+  ],
+  "methods": [
+    {
+      "id": 1,
+      "group": "选题与投入",
+      "title": "汉明之问",
+      "name": "Hamming’s Questions",
+      "zh": "选一个重要难题，说清为什么现在有办法攻克它。",
+      "en": "Name an important open problem and the specific change that now puts it within reach.",
+      "sample": "新仪器刚把时间分辨率提高十倍。过去混在一起的两种过程，现在能分开看了吗？",
+      "url": "https://www.cs.cmu.edu/~15712/papers/hamming86.pdf#page=6",
+      "objects": [],
+      "aims": [
+        "discover"
+      ]
+    },
+    {
+      "id": 2,
+      "group": "选题与投入",
+      "title": "海尔迈耶问题集",
+      "name": "The Heilmeier Catechism",
+      "zh": "不用行话说清你要做什么，现有办法卡在哪，成功后谁会受益。",
+      "en": "Explain the goal in plain language, where current methods fall short, and who gains what if you succeed.",
+      "sample": "“研究新型求解器”太宽。试着说清哪类计算原来要过夜，谁需要在现场拿到答案。",
+      "url": "https://www.darpa.mil/about-us/heilmeier-catechism",
+      "objects": [],
+      "aims": [
+        "discover",
+        "build",
+        "communicate",
+        "organize"
+      ]
+    },
+    {
+      "id": 3,
+      "group": "选题与投入",
+      "title": "机会成本",
+      "name": "Opportunity Cost",
+      "zh": "同样的投入，用在最好的备选方案上能换来什么？",
+      "en": "Compare the next investment with the best alternative it would displace.",
+      "sample": "再跑一百组参数，就得推迟一次能区分两种理论的观测。先看哪件事更有可能改变决定。",
+      "url": "https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost/",
+      "objects": [],
+      "aims": [
+        "discover",
+        "decide",
+        "build",
+        "organize"
+      ]
+    },
+    {
+      "id": 4,
+      "group": "选题与投入",
+      "title": "信息价值",
+      "name": "Value of Information",
+      "zh": "先说不同结果会让你做出什么不同选择，再决定值不值得测。",
+      "en": "Say how each plausible outcome would change the decision. Weigh that expected improvement against the cost of learning.",
+      "sample": "若两种结果都会选 A，这次测量对当下选择的价值很小。它仍可能回答另一个科学问题。",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK606362/",
+      "objects": [],
+      "aims": [
+        "discover",
+        "decide",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 5,
+      "group": "选题与投入",
+      "title": "探索与利用",
+      "name": "Exploration vs. Exploitation",
+      "zh": "继续最有把握的方案，同时给有机会改变排名的未知路线一次公平试验。",
+      "en": "Balance using the best known approach with learning about alternatives that could overtake it. Account for the time left.",
+      "sample": "只试熟悉的方法会漏掉更好的选择。不断换方法又来不及积累成果。剩余时间会改变取舍。",
+      "url": "https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf#page=64",
+      "objects": [],
+      "aims": [
+        "discover",
+        "decide",
+        "create",
+        "build"
+      ]
+    },
+    {
+      "id": 6,
+      "group": "选题与投入",
+      "title": "帕累托前沿",
+      "name": "Pareto Frontier",
+      "zh": "若甲在每一项上都不输乙，至少一项更好，就先排除乙。",
+      "en": "Discard a design only when another is at least as good on every objective and better on one. Compare the remaining trade-offs.",
+      "sample": "同等精度下，B 比 A 成本更高，可以排除。C 更准却更贵，是否值得取决于用途。",
+      "url": "https://ksp.kit.edu/books/2071/files/1457708b-bb06-467e-ae4b-a77fcfa2e000.pdf#page=59",
+      "objects": [],
+      "aims": [
+        "discover",
+        "decide",
+        "create",
+        "build"
+      ]
+    },
+    {
+      "id": 7,
+      "group": "原理与构造",
+      "title": "逆向推理",
+      "name": "Working Backwards",
+      "zh": "从目标倒推，找出一旦成立就足以解决问题的中间命题。",
+      "en": "Work backward from the goal to a sufficient intermediate claim. Then construct or prove it from what you have.",
+      "sample": "要证明过程终会停止，可先找一个每步严格减小的非负整数。接着再从实际操作里构造它。",
+      "url": "https://jwilson.coe.uga.edu/emt725/References/Polya_HowToSolveIt.pdf#page=127",
+      "objects": [
+        "formal",
+        "data",
+        "software"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "build"
+      ]
+    },
+    {
+      "id": 8,
+      "group": "原理与构造",
+      "title": "结构映射",
+      "name": "Structure Mapping",
+      "zh": "跨领域借用思想时，逐一对应关系和约束，找出类比最先失效的地方。",
+      "en": "Map relations and constraints across domains. Find the first place the analogy breaks and adapt the idea there.",
+      "sample": "把任务流比作水流，先问任务能否复制、取消。若能，就得改写简单的流量守恒关系。",
+      "url": "https://groups.psych.northwestern.edu/gentner/papers/Gentner83.2b.pdf#page=1",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "create",
+        "build"
+      ]
+    },
+    {
+      "id": 9,
+      "group": "原理与构造",
+      "title": "费米估算",
+      "name": "Fermi Estimation",
+      "zh": "把未知量拆成几个能估的因子，先算数量级，再精算最不确定的一项。",
+      "en": "Break the unknown into estimable factors, get the order of magnitude, and refine the factor that matters most.",
+      "sample": "一百万条记录，每条约 2 KB，原始数据约 2 GB。若实占 200 GB，就要弄清额外副本和索引。",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter2.pdf#page=28",
+      "objects": [
+        "formal",
+        "data",
+        "software",
+        "physical",
+        "organization"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "decide",
+        "build"
+      ]
+    },
+    {
+      "id": 10,
+      "group": "原理与构造",
+      "title": "白金汉 Π 定理",
+      "name": "Buckingham π Theorem",
+      "zh": "先把有量纲的变量组合成无量纲量，再看跨尺度的数据能否重合。",
+      "en": "For a dimensionally homogeneous relation, form independent dimensionless groups and check whether results across scales collapse.",
+      "sample": "量纲齐次的关系中，n 个量的量纲矩阵秩为 r，可取 n−r 个独立无量纲组。定理不给出函数形式。",
+      "url": "https://web.mit.edu/6.055/notes/r21-dimensions-drag.pdf#page=1",
+      "objects": [
+        "physical",
+        "data"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 11,
+      "group": "原理与构造",
+      "title": "不变量",
+      "name": "Invariants",
+      "zh": "找出允许的操作始终保留什么，用它排除根本到不了的目标。",
+      "en": "Find what every allowed operation preserves. Use it to rule out unreachable targets before searching.",
+      "sample": "每次给两个计数器各加一，总和的奇偶性不变。初始总和为偶数时，无需搜索任何奇数目标。",
+      "url": "https://www.math.toronto.edu/beni/putnam/2020/FS2020Invariants.pdf#page=1",
+      "objects": [
+        "formal",
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 12,
+      "group": "原理与构造",
+      "title": "极限情形",
+      "name": "Limiting Cases",
+      "zh": "把关键量推到已知极限，检查公式能否退回熟悉的结果。",
+      "en": "Take a parameter to a well-understood limit and verify that the proposed relation recovers the known behavior.",
+      "sample": "两个系统只靠一个耦合项相连。让耦合强度归零后，若仍相互驱动，就检查推导和边界条件。",
+      "url": "https://ocw.mit.edu/courses/18-098-street-fighting-mathematics-january-iap-2008/a4b8c53630171ce0cb0391e2d625268c_2.pdf#page=2",
+      "objects": [
+        "formal",
+        "data",
+        "physical"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 13,
+      "group": "实验与推断",
+      "title": "强推断",
+      "name": "Strong Inference",
+      "zh": "找到两种有力解释会给出不同预测的条件，去做那次实验。",
+      "en": "Find a condition where the strongest competing explanations predict different outcomes. Run that experiment.",
+      "sample": "若两个理论都预言上升，再看一次上升也很难区分它们。改变条件，试着让两种预测方向相反。",
+      "url": "https://www.whoi.edu/cms/files/platt64sci_72743.pdf#page=2",
+      "objects": [
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "repair"
+      ]
+    },
+    {
+      "id": 14,
+      "group": "实验与推断",
+      "title": "结构可辨识性",
+      "name": "Structural Identifiability",
+      "zh": "假定测量无限精确，现有观测能唯一确定你要估的量吗？",
+      "en": "With ideal measurements, could distinct parameter values yield identical observations? If so, add a measurement that separates them.",
+      "sample": "若输出始终只含 a 与 b 的乘积，反复测同一输出也拆不开两者。增加能单独反映其中一个量的观测。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13105210/",
+      "objects": [
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 15,
+      "group": "实验与推断",
+      "title": "负对照",
+      "name": "Negative Control",
+      "zh": "安排一个按所提机制不应响应、却会受同类干扰影响的对照。",
+      "en": "Use a control that shares plausible sources of bias but should not respond to the proposed mechanism.",
+      "sample": "仪器改动后，样品信号和遮光通道都升高。先排查电子漂移，再判断真实信号增加了多少。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3053408/",
+      "objects": [
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "repair"
+      ]
+    },
+    {
+      "id": 16,
+      "group": "实验与推断",
+      "title": "辛普森悖论",
+      "name": "Simpson’s Paradox",
+      "zh": "总趋势与各组趋势相反时，先查各组占比，再按问题决定怎么比较。",
+      "en": "If an aggregate trend reverses within groups, inspect group weights and how the groups arose before choosing a comparison.",
+      "sample": "A 在难题和易题上都赢，却做了更多难题，总分可能更低。分组变量是否合适要看它如何产生。",
+      "url": "https://plato.stanford.edu/entries/paradox-simpson/",
+      "objects": [
+        "data"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "decide",
+        "communicate"
+      ]
+    },
+    {
+      "id": 17,
+      "group": "实验与推断",
+      "title": "均值回归",
+      "name": "Regression to the Mean",
+      "zh": "只挑最差的一批做改进时，先估计即使不改也会回升多少。",
+      "en": "When intervening on extreme cases, estimate how much they would move toward the mean even without the intervention.",
+      "sample": "从含有随机波动的测试中挑出最慢的请求。同条件重测，部分极慢结果自然会向平均水平靠近。",
+      "url": "https://www.bmj.com/content/326/7398/1083",
+      "objects": [
+        "data"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "decide",
+        "repair"
+      ]
+    },
+    {
+      "id": 18,
+      "group": "实验与推断",
+      "title": "未检出不等于不存在",
+      "name": "Absence of Evidence",
+      "zh": "先给出数据仍容许的效应范围，再判断能否排除有意义的改善。",
+      "en": "Report the effect sizes compatible with the data and check whether a meaningful improvement is actually excluded.",
+      "sample": "差值的置信区间为 −2 到 +8 个百分点。如果提升 5 个百分点就很重要，这次还不能排除它。",
+      "url": "https://www.bmj.com/content/311/7003/485.abstract",
+      "objects": [
+        "data"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "decide",
+        "communicate"
+      ]
+    },
+    {
+      "id": 19,
+      "group": "模型与评测",
+      "title": "古德哈特定律",
+      "name": "Goodhart’s Law",
+      "zh": "构造一个只提高分数、完全不改善真实目标的办法，看评测能否识破。",
+      "en": "Find a way to raise the score without improving the real objective. Check whether the evaluation catches it.",
+      "sample": "以“完成的实验数”奖励研究助手，它可以把一次实验拆成十次。还要看解决了哪些未知问题。",
+      "url": "https://openai.com/index/measuring-goodharts-law/",
+      "objects": [
+        "data",
+        "software",
+        "organization"
+      ],
+      "aims": [
+        "discover",
+        "decide",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 20,
+      "group": "模型与评测",
+      "title": "捷径学习",
+      "name": "Shortcut Learning",
+      "zh": "保留任务所需的关系，打破和答案碰巧相关的线索，再看模型怎么答。",
+      "en": "Preserve the task-relevant signal and break a spurious cue. Check whether predictions follow the cue.",
+      "sample": "若正样本全有同一种背景，就交换背景、保留主体。预测若随背景翻转，说明模型在用这条线索。",
+      "url": "https://arxiv.org/abs/2004.07780",
+      "objects": [
+        "data",
+        "software"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 21,
+      "group": "模型与评测",
+      "title": "数据泄漏",
+      "name": "Data Leakage",
+      "zh": "逐项核对模型获得的信息，在真实预测时是否已经可用。",
+      "en": "Check whether every input and preprocessing statistic would have been available at the actual prediction time.",
+      "sample": "预测下周故障却用了维修结束后才填写的字段。即使随机划分训练集和测试集，也挡不住这种泄漏。",
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+      "objects": [
+        "data",
+        "software"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 22,
+      "group": "模型与评测",
+      "title": "测试集过拟合",
+      "name": "Adaptive Overfitting",
+      "zh": "把反复看过成绩、据此调过方案的测试集当开发集，留新数据作最终比较。",
+      "en": "Treat repeatedly consulted test data as development data. Compare finalists on fresh data untouched by selection.",
+      "sample": "即使模型从未直接读到答案，几十轮按排行榜挑方案，选择过程也吸收了测试集的信息。",
+      "url": "https://arxiv.org/abs/1506.02629",
+      "objects": [
+        "data",
+        "software"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 23,
+      "group": "模型与评测",
+      "title": "分布偏移",
+      "name": "Distribution Shift",
+      "zh": "沿真实部署中会变化的因素划分数据，查看能力从哪里开始退化。",
+      "en": "Hold out a real source of deployment variation, such as a site, time period, or device, and locate where performance degrades.",
+      "sample": "同一台仪器随机切分，测到的是同设备表现。要交给别的实验室用，就留出整台设备或整个站点。",
+      "url": "https://proceedings.mlr.press/v139/koh21a",
+      "objects": [
+        "data",
+        "software"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 24,
+      "group": "模型与评测",
+      "title": "长上下文位置效应",
+      "name": "Lost in the Middle",
+      "zh": "让同一条关键信息分别出现在开头、中间和结尾，观察答案是否稳定。",
+      "en": "Move the same decisive fact to the start, middle, and end of a matched context. Test whether this model uses it reliably.",
+      "sample": "一些模型在长文本中对信息位置敏感。固定文本长度与干扰项，测当前模型能否找出并使用那条信息。",
+      "url": "https://aclanthology.org/2024.tacl-1.9/",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 25,
+      "group": "模块与接口",
+      "title": "高内聚、低耦合",
+      "name": "High Cohesion, Low Coupling",
+      "zh": "把因同一原因变化的逻辑放在一起，让无关的部分能独立演进。",
+      "en": "Keep responsibilities that change together in one place. Let unrelated parts evolve independently.",
+      "sample": "更换存储后端时，研究策略不该跟着改。若总要一起改，查清哪些存储细节越过了接口。",
+      "url": "https://handbook.eng.kempnerinstitute.harvard.edu/s2_swe_for_research/software_design_principles.html",
+      "objects": [
+        "software",
+        "physical",
+        "organization"
+      ],
+      "aims": [
+        "build",
+        "repair",
+        "organize"
+      ]
+    },
+    {
+      "id": 26,
+      "group": "模块与接口",
+      "title": "信息隐藏",
+      "name": "Information Hiding",
+      "zh": "按可能独立变化的设计决定划分模块，把易变细节藏在稳定接口后面。",
+      "en": "Organize modules around decisions likely to change independently. Hide each decision behind a stable interface.",
+      "sample": "调用者只需按任务读取结果。文件布局、分片和压缩方式由存储模块决定，调用者无需知道。",
+      "url": "https://john.cs.olemiss.edu/~hcc/csci658/notes/localcopy/Parnas_Criteria_Decomposing.pdf#page=4",
+      "objects": [
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 27,
+      "group": "模块与接口",
+      "title": "深模块",
+      "name": "Deep Modules",
+      "zh": "让一个小而清楚的接口承担完整工作，减少调用者必须掌握的细节。",
+      "en": "Give a simple interface substantial responsibility. Reduce what callers must learn, coordinate, and remember.",
+      "sample": "若恢复实验还需调用者自行拼接状态、文件和偏移量，接口仍然把恢复的复杂性留在外面。",
+      "url": "https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=modularDesign",
+      "objects": [
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 28,
+      "group": "模块与接口",
+      "title": "单一知识来源",
+      "name": "DRY · Don’t Repeat Yourself",
+      "zh": "让同一条业务规则只在一处定义。长得相似但会独立变化的代码可以分开。",
+      "en": "Give each rule one authoritative definition. Keep similar-looking code separate when it represents independent decisions.",
+      "sample": "界面和执行器分别写一份单位换算规则，迟早会分歧。两种恰巧同价的服务却未必共用一种定价。",
+      "url": "https://media.pragprog.com/titles/tpp20/dry.pdf#page=7",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 29,
+      "group": "模块与接口",
+      "title": "按需设计",
+      "name": "YAGNI · You Aren’t Gonna Need It",
+      "zh": "为已经出现的需要写最简洁的完整实现，等差异出现再抽象。",
+      "en": "Implement the current need cleanly and completely. Wait for real variation before adding speculative abstractions.",
+      "sample": "只接入一种文件格式时，先明确读写接口。第二种格式出现后，再决定哪些行为值得共用。",
+      "url": "https://martinfowler.com/bliki/Yagni.html",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 30,
+      "group": "模块与接口",
+      "title": "海勒姆定律",
+      "name": "Hyrum’s Law",
+      "zh": "改动可观察行为前，查清真实调用者依赖了哪些文档之外的细节。",
+      "en": "Before changing observable behavior, check what real callers have come to rely on beyond the documented interface.",
+      "sample": "接口只承诺返回一组结果，调用者却可能一直取第一条。改排序前要查这种依赖是否存在。",
+      "url": "https://www.hyrumslaw.com/",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 31,
+      "group": "故障与恢复",
+      "title": "缩减故障样例",
+      "name": "Delta Debugging",
+      "zh": "逐步删减输入或改动，保留仍能触发同一故障的尽量小的例子。",
+      "en": "Shrink the input or change set while preserving the same failure. Check that the reduced case still exposes the original bug.",
+      "sample": "一万行配置触发崩溃，分块删减到两行仍能复现。确认触发的是同一错误，别被新报错带偏。",
+      "url": "https://www.st.cs.uni-saarland.de/publications/files/zeller-tse-2002.pdf#page=1",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 32,
+      "group": "故障与恢复",
+      "title": "差分测试",
+      "name": "Differential Testing",
+      "zh": "给两个独立实现相同输入，沿途找出第一个本应一致却发生分歧的量。",
+      "en": "Feed independent implementations the same input. Locate the first meaningful discrepancy and determine which assumptions explain it.",
+      "sample": "两个求解器输出不同，先统一单位、约束和误差容限。分歧给出调查入口，还要独立判断谁正确。",
+      "url": "https://www.cs.tufts.edu/comp/150FP/archive/bill-mckeeman/DifferentailTesting.pdf#page=1",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 33,
+      "group": "故障与恢复",
+      "title": "蜕变测试",
+      "name": "Metamorphic Testing",
+      "zh": "答案难以预先算出时，改变输入，检验输出是否遵守已知关系。",
+      "en": "Transform the input in a way with a known effect on the output. Check that relation instead of requiring a reference answer.",
+      "sample": "把所有长度从毫米换算成米，连同容差和单位一起换算。还原到同一单位后，物理结果应在精度内一致。",
+      "url": "https://i.cs.hku.hk/~tse/Papers/2000s/smrJIISIC.html",
+      "objects": [
+        "formal",
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 34,
+      "group": "故障与恢复",
+      "title": "二分定位",
+      "name": "Bisection",
+      "zh": "已知一端正常、一端异常且变化有清晰边界时，从中间开始缩小范围。",
+      "en": "When behavior changes at a stable boundary between known good and bad points, bisect the interval to isolate it.",
+      "sample": "若只有一次稳定退化，约一千个候选改动通常十轮就能缩小到一个。随机失败要先弄清复现条件。",
+      "url": "https://git-scm.com/docs/git-bisect.html",
+      "objects": [
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 35,
+      "group": "故障与恢复",
+      "title": "幂等性",
+      "name": "Idempotency",
+      "zh": "让同一次请求重试多次，最终效果与成功执行一次相同。",
+      "en": "Make repeated delivery of the same request produce the intended effect only once. Distinguish retries from genuinely new requests.",
+      "sample": "提交计算后回执超时。用同一请求标识找回原任务，别让重试多占一组 GPU。新任务要有新标识。",
+      "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "operate",
+        "repair"
+      ]
+    },
+    {
+      "id": 36,
+      "group": "故障与恢复",
+      "title": "退避与抖动",
+      "name": "Backoff and Jitter",
+      "zh": "对可恢复且可安全重试的故障，限制重试次数，逐步拉开间隔并随机错开。",
+      "en": "Bound retries for transient, retry-safe failures. Increase the delay and randomize it so callers do not retry in lockstep.",
+      "sample": "一百个客户端同时超时，若都在整秒重试，会再次形成峰值。分散重试，并让永久错误尽早返回。",
+      "url": "https://docs.aws.amazon.com/wellarchitected/2023-10-03/framework/rel_mitigate_interaction_failure_limit_retries.html",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "operate",
+        "repair"
+      ]
+    },
+    {
+      "id": 37,
+      "group": "性能与并发",
+      "title": "阿姆达尔定律",
+      "name": "Amdahl’s Law",
+      "zh": "先假设要优化的部分完全不耗时，算出固定工作量下全程提速的上限。",
+      "en": "Set the target component’s run time to zero. Bound the end-to-end speedup for fixed work with all other costs unchanged.",
+      "sample": "若一段独占总时间的 5%，其余耗时不变，即使这段瞬间完成，全程也只能加速到约 1.053 倍。",
+      "url": "https://www.cise.ufl.edu/~mssz/CompOrg/CDA3101-S16-AmdahlsLaw-TEXTSUMMARY.pdf#page=1",
+      "objects": [
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "build",
+        "repair",
+        "operate"
+      ]
+    },
+    {
+      "id": 38,
+      "group": "性能与并发",
+      "title": "屋顶线模型",
+      "name": "Roofline Model",
+      "zh": "算出每搬运一字节能做多少次运算，判断先省数据搬运还是先加算力。",
+      "en": "Estimate operations per byte. Compare the bandwidth ceiling with peak compute before choosing what to optimize.",
+      "sample": "带宽 100 GB/s，计算强度 2 FLOP/B，带宽给出的上限是 200 GFLOP/s。还要取它与计算峰值的较小者。",
+      "url": "https://escholarship.org/uc/item/5tz795vq",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 39,
+      "group": "性能与并发",
+      "title": "利特尔定律",
+      "name": "Little’s Law",
+      "zh": "用同一系统边界下的长期平均吞吐量和逗留时间，估算在途任务数。",
+      "en": "For a stable system, multiply long-run throughput by mean time in the same system to estimate average work in progress.",
+      "sample": "稳定系统每秒完成 4 个任务，每个从进入到离开平均 3 秒，平均就有 12 个任务正在排队或执行。",
+      "url": "https://fisherp.scripts.mit.edu/wordpress/wp-content/uploads/2015/11/ContentServer.pdf#page=1",
+      "objects": [
+        "software",
+        "physical",
+        "organization"
+      ],
+      "aims": [
+        "understand",
+        "build",
+        "operate",
+        "repair",
+        "decide",
+        "organize"
+      ]
+    },
+    {
+      "id": 40,
+      "group": "性能与并发",
+      "title": "尾延迟",
+      "name": "The Tail at Scale",
+      "zh": "并行任务必须全部返回时，查最慢分支怎样决定整体等待时间。",
+      "en": "When every branch must finish, estimate how slow branches affect the whole request. Check dependence before multiplying probabilities.",
+      "sample": "100 个独立分支各有 1% 概率超时，至少一个超时的概率约为 63%。相关性会改变这个数。",
+      "url": "https://research.google/pubs/the-tail-at-scale/",
+      "objects": [
+        "software",
+        "organization"
+      ],
+      "aims": [
+        "build",
+        "operate",
+        "repair"
+      ]
+    },
+    {
+      "id": 41,
+      "group": "性能与并发",
+      "title": "背压",
+      "name": "Backpressure",
+      "zh": "让下游的实际处理能力限制上游发送速度，别让等待队列无限增长。",
+      "en": "Match upstream demand to downstream capacity. Bound queued work and propagate slowdowns to producers.",
+      "sample": "每秒接收 12 项、完成 8 项，一分钟多积压 240 项。让生产端根据下游余量暂停或限流。",
+      "url": "https://www.reactive-streams.org/",
+      "objects": [
+        "software",
+        "physical",
+        "organization"
+      ],
+      "aims": [
+        "build",
+        "operate",
+        "repair"
+      ]
+    },
+    {
+      "id": 42,
+      "group": "性能与并发",
+      "title": "局部性原理",
+      "name": "Principle of Locality",
+      "zh": "把一起用的数据尽量放在相邻位置，趁它们还在缓存中充分复用。",
+      "en": "Arrange data for nearby accesses and reuse it while it is still in cache. Measure the effect under the real access pattern.",
+      "sample": "同一矩阵按行连续存放。逐行遍历和大跨度跳读，运算量相同，缓存行为却可能差很多。",
+      "url": "https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/caches.html",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 43,
+      "group": "产品与交互",
+      "title": "菲茨定律",
+      "name": "Fitts’s Law",
+      "zh": "让高频目标离操作起点更近，沿移动方向给它更宽的可点击范围。",
+      "en": "Put frequent targets near the starting point and give them enough clickable width along the direction of motion.",
+      "sample": "连续审阅结果时，把“下一条”放在固定位置。图标可以小，周围的命中区域可以更宽。",
+      "url": "https://www.nngroup.com/articles/fitts-law/",
+      "objects": [
+        "software",
+        "art"
+      ],
+      "aims": [
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 44,
+      "group": "产品与交互",
+      "title": "希克–海曼定律",
+      "name": "Hick–Hyman Law",
+      "zh": "当选项难以区分时，先减少用户在这一步必须辨别的信息。",
+      "en": "Reduce the uncertainty in the current choice. Avoid adding menu levels when users already know what to look for.",
+      "sample": "简单选择任务的反应时间与选择信息量有关。熟练用户按名称检索时，盲目增加菜单层级反而可能更慢。",
+      "url": "https://web.eecs.umich.edu/~weimerw/2019-481F/lectures/se-16-patterns.pdf#page=35",
+      "objects": [
+        "software",
+        "art"
+      ],
+      "aims": [
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 45,
+      "group": "产品与交互",
+      "title": "意符",
+      "name": "Signifiers",
+      "zh": "把操作方法放到对象本身，让人看得出哪里能拖、能改、能展开。",
+      "en": "Make possible actions visible on the object itself. Show where users can drag, edit, or expand.",
+      "sample": "时间轴边缘加上可见的拖柄。用户在动手之前就能判断选区边界可以调整。",
+      "url": "https://jnd.org/signifiers-not-affordances/",
+      "objects": [
+        "software",
+        "art"
+      ],
+      "aims": [
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 46,
+      "group": "产品与交互",
+      "title": "系统状态可见",
+      "name": "Visibility of System Status",
+      "zh": "让状态反映实际发生的事情，明确区分排队、执行、等待输入和完成。",
+      "en": "Show what is actually happening. Distinguish queued work, active execution, waiting for input, and completion.",
+      "sample": "任务已提交但还没有可用设备，显示“等待 GPU”比一直转圈更能解释当前处境。",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "objects": [
+        "software",
+        "art"
+      ],
+      "aims": [
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 47,
+      "group": "产品与交互",
+      "title": "识别优于回忆",
+      "name": "Recognition Rather Than Recall",
+      "zh": "把做决定要用到的信息放在做决定的地方。",
+      "en": "Put the relevant options, differences, and context beside the decision that requires them.",
+      "sample": "比较两次实验时，把变化的参数和结果并排放在一起，免去来回切换和记忆编号。",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "objects": [
+        "software",
+        "art",
+        "people",
+        "language"
+      ],
+      "aims": [
+        "build",
+        "decide",
+        "communicate",
+        "create",
+        "care",
+        "repair"
+      ]
+    },
+    {
+      "id": 48,
+      "group": "产品与交互",
+      "title": "用户控制与自由",
+      "name": "User Control and Freedom",
+      "zh": "让用户能中止或撤销误操作，并看清已经完成的部分会怎样处理。",
+      "en": "Provide a clear way to stop or undo an action. Make the effects on completed work and the options for resuming explicit.",
+      "sample": "中断长计算前说明哪些中间结果会保留。支持恢复时，直接显示可从哪里继续。",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "objects": [
+        "software",
+        "art"
+      ],
+      "aims": [
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 49,
+      "group": "研究中途",
+      "title": "假定研究完全成功",
+      "name": "Suppose it works",
+      "zh": "假定所有预期都兑现，原问题最难的部分还剩多少？",
+      "en": "Suppose every prediction holds. How much of the hardest part remains? Judge the result on its own merits and address the missing step.",
+      "sample": "若能准确预测哪种方法会失败，却还无法改进它，就分开判断预测本身的价值和缺失的改进方法。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "discover",
+        "build"
+      ]
+    },
+    {
+      "id": 50,
+      "group": "研究中途",
+      "title": "先查等价，再谈原创",
+      "name": "Check equivalence first",
+      "zh": "把新旧方法写成相同形式，指出第一处无法用换元或重排消去的差异。",
+      "en": "Express both approaches in the same terms. Find the first difference that survives reparameterization or reordering, and explain its consequence.",
+      "sample": "所谓新结构若等价于调换输入顺序，就继续问这种重排到底节省了什么，撤回经不起等价变换的解释。",
+      "url": "",
+      "objects": [
+        "formal",
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "understand",
+        "discover"
+      ]
+    },
+    {
+      "id": 51,
+      "group": "研究中途",
+      "title": "用反例找出缺失条件",
+      "name": "Test the missing implication",
+      "zh": "构造一个中间结论完全成立、最终目标却没有改善的例子。",
+      "en": "Construct a case where the intermediate result holds fully but the goal does not improve. Use it to find and close the missing implication.",
+      "sample": "完整复现已有解法，也会继承它的错误。用反例找出从“能复现”到“能改进”到底差哪一步。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "build"
+      ]
+    },
+    {
+      "id": 52,
+      "group": "研究中途",
+      "title": "只撤回被推翻的部分",
+      "name": "Reject only what failed",
+      "zh": "指出新证据恰好推翻了哪一步，保留仍成立的发现，接着解释它。",
+      "en": "Identify exactly what the evidence overturns. Keep robust findings and derive a new prediction from a better explanation.",
+      "sample": "干预确实有效，理论预言会变化的中间量却没变。保留可复现的效果，另找能预测它何时消失的解释。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover"
+      ]
+    },
+    {
+      "id": 53,
+      "group": "研究中途",
+      "title": "公平比较新旧路线",
+      "name": "Compare like with like",
+      "zh": "禁止拿旧路线已经暴露的困难，去和新设想尚未兑现的好处比较。",
+      "en": "Never compare the known costs of the old approach with the untested promise of the new one. Give both a fair test on the same hard case.",
+      "sample": "把两种方案放到同一个困难实例和同等资源下，给新方案也保留一次认真打磨的机会，再决定是否转换。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "discover",
+        "decide",
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 54,
+      "group": "研究中途",
+      "title": "同行能借走哪一步",
+      "name": "Find the reusable idea",
+      "zh": "拿掉项目名、专用数据和外围技巧，同行还能直接借走哪一步？",
+      "en": "Remove the project name, bespoke data, and incidental tricks. Identify the step another researcher could reuse and try it on a fresh problem.",
+      "sample": "如果留下的是一种表示，让原本要分别处理的三类问题共用一次求解，就再找一个没见过的例子检验它。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "discover"
+      ]
+    },
+    {
+      "id": 55,
+      "group": "自主开发",
+      "title": "把目标和做法分开",
+      "name": "Keep the goal distinct from the plan",
+      "zh": "接手时分清用户要的结果、已经确认的事实、上一轮暂选的做法。",
+      "en": "Separate the requested outcome, established facts, and inherited implementation choices. Preserve the goal and reconsider the means.",
+      "sample": "用户要的是中断后能续算。上一轮选了某个数据库，这项选择本身不必成为下一轮的永久约束。",
+      "url": "",
+      "objects": [],
+      "aims": []
+    },
+    {
+      "id": 56,
+      "group": "自主开发",
+      "title": "在规则的源头修复",
+      "name": "Put the rule where it belongs",
+      "zh": "同一个错误在多处重现时，找出哪个模块应当负责这条规则，在那里改。",
+      "en": "When one fault recurs in several places, identify the component that owns the rule and fix it there.",
+      "sample": "若三个入口分别给缺失单位打补丁，就检查数据进入系统时，哪个模块知道原单位，能统一完成换算。",
+      "url": "",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 57,
+      "group": "自主开发",
+      "title": "别用提示词修接口",
+      "name": "Fix the interface",
+      "zh": "若工具没有返回做决定所需的信息，先补足接口，别再叠加提醒。",
+      "en": "When a tool hides information needed for a decision, expose it in the interface. Repeated reminders cannot recover missing information.",
+      "sample": "工具只返回“失败”，模型无法区分排队超时和输入错误。给出可区分的返回值，才能采取不同动作。",
+      "url": "",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 58,
+      "group": "自主开发",
+      "title": "换个样例再看",
+      "name": "Change one irrelevant detail",
+      "zh": "把触发修复的样例换个名字、顺序或等价表示，检查修复是否仍成立。",
+      "en": "Vary a name, order, or representation that should not matter. Verify that the fix generalizes beyond the example that triggered it.",
+      "sample": "若换个目录名就再次失败，先查程序是否把某个项目的目录习惯当成了所有项目的规则。",
+      "url": "",
+      "objects": [
+        "formal",
+        "data",
+        "software"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 59,
+      "group": "自主开发",
+      "title": "先让模块一起工作",
+      "name": "Integrate early",
+      "zh": "并行开发时，先让最容易误解彼此的模块共同完成一次真实任务。",
+      "en": "Integrate components with ambiguous shared assumptions early. Run a real task across them and resolve the first semantic mismatch.",
+      "sample": "调度器认为“完成”指计算结束，界面认为结果已经可读。尽早跑通一次提交、执行与读取，消除语义冲突。",
+      "url": "",
+      "objects": [
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "build",
+        "organize"
+      ]
+    },
+    {
+      "id": 60,
+      "group": "自主开发",
+      "title": "交接时保留决策依据",
+      "name": "Make the next decision explicit",
+      "zh": "交接时留下改过什么、为何改、哪项分歧尚未解决，以及什么结果会改变选择。",
+      "en": "Hand off what changed, why, what remains disputed, and which finding would change the decision. Preserve the reason a discarded approach failed.",
+      "sample": "下一位开发者应能从上次分歧继续查下去，无需再猜当初为什么撤掉某项设计，或重试已经排除的做法。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "organize"
+      ]
+    },
+    {
+      "id": 61,
+      "group": "从一句话开始",
+      "title": "从用途说起",
+      "name": "Start from use",
+      "zh": "先弄清谁要在什么情境下做什么决定。检查我指定的形式是否真能帮上忙。",
+      "en": "Find out who will use the result, when, and for what decision. Check whether the requested format actually helps.",
+      "sample": "想知道订单会不会逾期，可能只需每天列出最危险的五单。",
+      "url": "https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs",
+      "objects": [],
+      "aims": [
+        "decide",
+        "communicate",
+        "organize"
+      ]
+    },
+    {
+      "id": 62,
+      "group": "从一句话开始",
+      "title": "把完成说具体",
+      "name": "Define done",
+      "zh": "拿一个真实使用场景说明怎样才算做好，再直接交付能在这个场景里用的结果。",
+      "en": "Define success through one real use case. Deliver something that works in that case.",
+      "sample": "排班表要让每个人查到明天几点到、去哪里、找谁交接。",
+      "url": "https://developers.openai.com/codex/learn/best-practices/",
+      "objects": [],
+      "aims": [
+        "create",
+        "build",
+        "operate",
+        "repair",
+        "communicate",
+        "organize"
+      ]
+    },
+    {
+      "id": 63,
+      "group": "从一句话开始",
+      "title": "区分偏好和硬要求",
+      "name": "Hard constraints",
+      "zh": "找出指令之间的冲突。能从用途判断优先级就据此取舍，不能判断时把代价说清。",
+      "en": "Resolve conflicting instructions using the intended use. If that does not establish priority, explain the trade-off.",
+      "sample": "“一页讲完”和“保留全套推导”可以同时做到。正文一页，完整推导放附录。",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies",
+      "objects": [],
+      "aims": []
+    },
+    {
+      "id": 64,
+      "group": "从一句话开始",
+      "title": "只问会改变做法的事",
+      "name": "Selective clarification",
+      "zh": "先查现有材料。只追问答案会改变方案、又只有我能提供的信息，其余按合理假设推进。",
+      "en": "Use available material first. Ask only for missing information that I alone can provide and that would change your approach.",
+      "sample": "写演讲稿前，先看日程里的时长。若听众身份未知且会改变内容，再问听众是谁。",
+      "url": "https://arxiv.org/abs/2212.07769",
+      "objects": [],
+      "aims": []
+    },
+    {
+      "id": 65,
+      "group": "从一句话开始",
+      "title": "用样例表达偏好",
+      "name": "Few-shot prompting",
+      "zh": "从参考样例中提取我看重的结构、语气和信息密度。事实和细节以这次任务为准。",
+      "en": "Infer structure, tone, and level of detail from the examples. Use facts specific to this task.",
+      "sample": "借用优秀报告的图表顺序，别把报告里的行业假设或数字一起搬过来。",
+      "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+      "objects": [
+        "language",
+        "art"
+      ],
+      "aims": [
+        "create",
+        "communicate"
+      ]
+    },
+    {
+      "id": 66,
+      "group": "从一句话开始",
+      "title": "用初稿发现需求",
+      "name": "Iterative prompting",
+      "zh": "偏好说不清时，先用真实材料做一小段成品，让最影响全局的差异看得见。",
+      "en": "When preferences are unclear, make a small, realistic sample that exposes the choice that matters most.",
+      "sample": "用同一页数据分别展示趋势和异常。看完两版，才容易判断读者需要哪种叙述。",
+      "url": "https://www.oneusefulthing.org/p/working-with-ai-two-paths-to-prompting",
+      "objects": [
+        "language",
+        "art",
+        "software"
+      ],
+      "aims": [
+        "create",
+        "communicate",
+        "build"
+      ]
+    },
+    {
+      "id": 67,
+      "group": "查资料与辨真伪",
+      "title": "先宽后深",
+      "name": "Broad to narrow",
+      "zh": "先摸清领域用语和不同阵营关心的量，再围绕最影响答案的分歧找原始材料。",
+      "en": "Map the terminology and main disagreements. Follow the disagreement that matters most back to primary evidence.",
+      "sample": "搜“续航好”容易找到广告。改查同负载下的功耗、有效容量和测试温度。",
+      "url": "https://www.anthropic.com/research/multi-agent-research-system",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide"
+      ]
+    },
+    {
+      "id": 68,
+      "group": "查资料与辨真伪",
+      "title": "前后追引",
+      "name": "Citation chaining",
+      "zh": "沿引用向前找想法来自哪里，再查后来谁重复、修正、推翻或推广了它。",
+      "en": "Follow references to the origin of a result and later citations to replications, corrections, and extensions.",
+      "sample": "原论文只报成功，后续复现可能补上它在哪些条件下失败。",
+      "url": "https://libguides.brown.edu/systematic_searching/citation_searching",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover"
+      ]
+    },
+    {
+      "id": 69,
+      "group": "查资料与辨真伪",
+      "title": "横向阅读",
+      "name": "Lateral reading",
+      "zh": "暂时离开这个来源，查独立记录如何描述发布者、原始证据和利益关系。",
+      "en": "Leave the source and check independent accounts of its authorship, evidence, and interests. Trace repeated claims to their common origin.",
+      "sample": "三家媒体都转述同一份厂商新闻稿。把它们算作同一个信息源。",
+      "url": "https://cor.inquirygroup.org/curriculum/collections/teaching-lateral-reading/",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide"
+      ]
+    },
+    {
+      "id": 70,
+      "group": "查资料与辨真伪",
+      "title": "分遍阅读",
+      "name": "Three-pass reading",
+      "zh": "先看主张和贡献，再核对关键图表与假设。对决定结论的部分尝试独立重建。",
+      "en": "Identify the claim, inspect the decisive evidence and assumptions, then independently reconstruct the part that matters.",
+      "sample": "读一篇算法论文，先找它比谁强，再看比较条件，最后重推决定性能的那一步。",
+      "url": "https://cs.uwaterloo.ca/~brecht/courses/Perf-Eval-Shared/readings/keshav-paper-reading.pdf#page=1",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide"
+      ]
+    },
+    {
+      "id": 71,
+      "group": "查资料与辨真伪",
+      "title": "独立核问",
+      "name": "Chain-of-Verification",
+      "zh": "把会改变结论的陈述改写成不暗示答案的问题。独立查清，再修正初稿。",
+      "en": "Turn consequential claims into neutral questions. Answer them independently of the draft, then revise it.",
+      "sample": "把“确认产品去年发布”改成“首次公开、试用和正式发售各在什么时候”。",
+      "url": "https://aclanthology.org/2024.findings-acl.212/",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide",
+        "communicate"
+      ]
+    },
+    {
+      "id": 72,
+      "group": "查资料与辨真伪",
+      "title": "保留反对证据",
+      "name": "Scientific integrity",
+      "zh": "指出哪项已知事实最可能让同行反对你的结论，解释它具体动摇了哪一步。",
+      "en": "Include the strongest known evidence against your conclusion. Explain exactly which inference it challenges.",
+      "sample": "方法在平均值上领先，但在最常见的输入上退步。把这个结果也写进推荐理由。",
+      "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide",
+        "communicate"
+      ]
+    },
+    {
+      "id": 73,
+      "group": "比较与决策",
+      "title": "维持现状的后果",
+      "name": "Business as usual",
+      "zh": "把维持现状也当作一个方案，估算同一时间范围内它会自然改善或恶化多少。",
+      "en": "Project what would happen without the proposed change over the same period, including trends already underway.",
+      "sample": "有季节性增长时，不能把上线后的全部增长算给新功能。",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/938046/The_Green_Book_2020.pdf#page=26",
+      "objects": [],
+      "aims": [
+        "decide",
+        "repair",
+        "organize"
+      ]
+    },
+    {
+      "id": 74,
+      "group": "比较与决策",
+      "title": "可逆决策",
+      "name": "One-way and two-way doors",
+      "zh": "优先用能撤回的小行动换信息，把难以撤回的承诺留到关键未知量弄清后。",
+      "en": "Learn through a reversible trial before committing to a choice that is costly to undo.",
+      "sample": "先用一组资料试迁移，弄清能否完整导出，再决定是否长期更换平台。",
+      "url": "https://www.aboutamazon.com/news/workplace/amazon-ceo-andy-jassy-leadership-principles-video-podcast",
+      "objects": [],
+      "aims": [
+        "discover",
+        "decide",
+        "build",
+        "organize"
+      ]
+    },
+    {
+      "id": 75,
+      "group": "比较与决策",
+      "title": "切换值",
+      "name": "Switching values",
+      "zh": "算出最关键的未知量达到什么值时，首选方案会改变。再查现实范围是否跨过它。",
+      "en": "Find the value at which your recommendation changes. Check whether the plausible range crosses it.",
+      "sample": "买断 600 元，租用每次 30 元。若无其他费用，20 次打平。先估计自己会用几次。",
+      "url": "https://assets.publishing.service.gov.uk/media/6ae0ba897b7111c482d80a3b/The_Green_Book_2026.pdf#page=54",
+      "objects": [],
+      "aims": [
+        "decide"
+      ]
+    },
+    {
+      "id": 76,
+      "group": "比较与决策",
+      "title": "敏感性分析",
+      "name": "Sensitivity analysis",
+      "zh": "在合理范围内改变关键假设，比较哪些只改数字、哪些会改变结论。也看可能一起变的因素。",
+      "en": "Vary key assumptions over plausible ranges. Identify which ones change the decision, including changes that move together.",
+      "sample": "客流下降时单客消费也可能下降。只分别看两者会遗漏共同变化的影响。",
+      "url": "https://assets.publishing.service.gov.uk/media/6ae0ba897b7111c482d80a3b/The_Green_Book_2026.pdf#page=54",
+      "objects": [],
+      "aims": [
+        "decide",
+        "discover"
+      ]
+    },
+    {
+      "id": 77,
+      "group": "比较与决策",
+      "title": "不确定性与决策",
+      "name": "Consequential uncertainty",
+      "zh": "找出你最拿不准、又最影响建议的一项。给出能查清它的观测，有条件就去查。",
+      "en": "Identify the uncertainty most likely to change your advice. Find an observation that would resolve it and obtain it if feasible.",
+      "sample": "一句“很有信心”无法替代对交付周期的核实。最晚可接受日期决定这项信息的价值。",
+      "url": "https://arxiv.org/abs/2306.13063",
+      "objects": [],
+      "aims": [
+        "decide"
+      ]
+    },
+    {
+      "id": 78,
+      "group": "比较与决策",
+      "title": "独立判断",
+      "name": "Resist sycophancy",
+      "zh": "假如我刚才支持相反的观点，你会在哪一步改变判断？把事实判断和偏好取舍分开。",
+      "en": "If I had favored the opposite answer, which parts of your judgment would change? Separate factual conclusions from preferences.",
+      "sample": "我更喜欢 A 可以影响最终选择，却不会让 A 报出的运行时间自动缩短。",
+      "url": "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide"
+      ]
+    },
+    {
+      "id": 79,
+      "group": "创造与发现",
+      "title": "发散与收敛",
+      "name": "Double Diamond",
+      "zh": "先给问题找几种不同解释，用观察选准真正的困难，再围绕它创造方案。",
+      "en": "Explore multiple framings, observe which difficulty actually matters, then develop alternatives for that difficulty.",
+      "sample": "“排队太久”可能来自办理慢，也可能来自反复排错队。两种诊断需要不同的设计。",
+      "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 80,
+      "group": "创造与发现",
+      "title": "独立构思",
+      "name": "Independent ideation",
+      "zh": "先不看彼此的草案，从不同约束或受众独立构思。合并仅在表面上不同的版本。",
+      "en": "Draft independently from distinct constraints or audiences before comparing ideas. Merge cosmetic variants.",
+      "sample": "同一展览分别从儿童的动手过程和研究者的证据需求出发，保留两种不同的体验。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38996021/",
+      "objects": [],
+      "aims": [
+        "create",
+        "organize",
+        "build",
+        "communicate"
+      ]
+    },
+    {
+      "id": 81,
+      "group": "创造与发现",
+      "title": "让假设相互挑战",
+      "name": "Competing hypotheses",
+      "zh": "把解释相同的变体合并。让每种解释指出另一种最难说明的现象，再据此改进假设。",
+      "en": "Cluster equivalent ideas. Ask what each hypothesis explains that its rival cannot, then refine them around that difference.",
+      "sample": "一个解释能说明平均效果，另一个能说明为什么只在少数条件下反转。去研究反转处。",
+      "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover"
+      ]
+    },
+    {
+      "id": 82,
+      "group": "创造与发现",
+      "title": "重读旧解",
+      "name": "Revisit earlier solutions",
+      "zh": "换路线之前，回看最接近成功的旧解。找出当时忽略的重复结构，试着写成统一构造。",
+      "en": "Revisit the most promising earlier solution. Look for an overlooked regularity and turn it into a construction.",
+      "sample": "Knuth 记录的一次探索中，第 30 次回看第 20 次的解，发现各层选择只依赖一个坐标。",
+      "url": "https://cs.stanford.edu/~knuth/papers/claude-cycles.pdf",
+      "objects": [
+        "formal",
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "build"
+      ]
+    },
+    {
+      "id": 83,
+      "group": "创造与发现",
+      "title": "搜索生成规则",
+      "name": "Search over generators",
+      "zh": "若几个好解看起来有规律，改找能生成它们的短规则或程序，再拿未见实例检验。",
+      "en": "When good solutions share structure, search for a compact rule or program that generates a family of them. Try it on unseen instances.",
+      "sample": "排班总要逐项调整时，试着找一条生成轮班表的规则，再换人数和日期考验它。",
+      "url": "https://terrytao.wordpress.com/2025/11/05/mathematical-exploration-and-discovery-at-scale/",
+      "objects": [
+        "formal",
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "build"
+      ]
+    },
+    {
+      "id": 84,
+      "group": "创造与发现",
+      "title": "从预测中提取变量",
+      "name": "From prediction to conjecture",
+      "zh": "查明预测依赖哪些量，尝试用它们构造更简洁的变量，提出能独立检验的新关系。",
+      "en": "Identify what drives the prediction. Construct a simpler variable and derive a relation that can be tested independently.",
+      "sample": "若两项测量各自都不稳定，比值却能跨条件预测，推导为什么该比值可能重要。",
+      "url": "https://deepmind.google/blog/exploring-the-beauty-of-pure-mathematics-in-novel-ways/",
+      "objects": [
+        "formal",
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "understand",
+        "discover"
+      ]
+    },
+    {
+      "id": 85,
+      "group": "推导与攻坚",
+      "title": "按依赖拆解",
+      "name": "Least-to-most",
+      "zh": "找出多个步骤共同依赖的难点，先解开它，再把结果带回原题完成求解。",
+      "en": "Solve the dependency shared by multiple steps first. Use that result to finish the original problem.",
+      "sample": "三个方案都依赖同一块可用面积。先从图纸算清它，避免三个方案分别猜测。",
+      "url": "https://arxiv.org/abs/2205.10625",
+      "objects": [],
+      "aims": [
+        "discover",
+        "build",
+        "repair",
+        "organize",
+        "operate"
+      ]
+    },
+    {
+      "id": 86,
+      "group": "推导与攻坚",
+      "title": "分层证明",
+      "name": "Hierarchical proofs",
+      "zh": "写出结论依赖的少数命题。凡有一步无法从已知条件推出，就展开那一步，找出缺失条件。",
+      "en": "State the claims supporting the conclusion. Expand each unsupported implication until the missing assumption or proof is clear.",
+      "sample": "“每一步都变好”仍可能不足以推出达到指定目标。查是否存在不满足目标的极限。",
+      "url": "https://lamport.azurewebsites.net/proofs/proofs.html",
+      "objects": [
+        "formal",
+        "data",
+        "software",
+        "language"
+      ],
+      "aims": [
+        "understand",
+        "discover"
+      ]
+    },
+    {
+      "id": 87,
+      "group": "推导与攻坚",
+      "title": "让写作暴露缺口",
+      "name": "Writing to discover",
+      "zh": "现在就用一段话写出发现、依据和意义。哪一句必须靠含糊措辞才能成立，就回到那里研究。",
+      "en": "Write the finding, its justification, and its consequence in one paragraph. Investigate the sentence that only works if kept vague.",
+      "sample": "“显著改善”若说不出相对谁、改善多少、在何条件下发生，下一项工作就很明确了。",
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2015/02/simon-peyton-jones_paper.pdf#page=4",
+      "objects": [],
+      "aims": [
+        "discover",
+        "communicate"
+      ]
+    },
+    {
+      "id": 88,
+      "group": "推导与攻坚",
+      "title": "换一种验证办法",
+      "name": "Independent feedback",
+      "zh": "用一种会暴露原有错误的独立办法复核争议点，有新依据再修正结论。",
+      "en": "Check the disputed step with an independent method capable of exposing the original error. Revise when the evidence changes.",
+      "sample": "解析推导和代码若共用同一错误假设，二者吻合也不够。另算一个有已知答案的边界情形。",
+      "url": "https://arxiv.org/abs/2310.01798",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide",
+        "repair"
+      ]
+    },
+    {
+      "id": 89,
+      "group": "推导与攻坚",
+      "title": "用结果指导搜索",
+      "name": "Executable feedback",
+      "zh": "有可靠评价办法时，执行有实质差异的候选方案，找出成败分界，用它指导下一次构造。",
+      "en": "Where evaluation is reliable, execute distinct candidates, locate where their behavior diverges, and use it to design the next candidate.",
+      "sample": "比较两条路线在哪一步开始消耗不同的资源，再据此改写产生开销的操作。",
+      "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "objects": [],
+      "aims": [
+        "discover",
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 90,
+      "group": "推导与攻坚",
+      "title": "构造能骗过样例的错解",
+      "name": "Counterexample-driven testing",
+      "zh": "设想一个能通过现有样例却违反要求的实现，找出能揭穿它的最小输入，直接运行。",
+      "en": "Construct a wrong implementation that passes the examples. Find and run a minimal input that exposes it.",
+      "sample": "只用已排好序的数组测试排序，原样返回也能通过。改用两个逆序元素就能识破。",
+      "url": "https://arxiv.org/abs/2305.01210",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 91,
+      "group": "数据与实证",
+      "title": "直接观察样本",
+      "name": "Inspect the data",
+      "zh": "亲自看有代表性的正常、异常和边界样本。指出汇总数字掩盖了什么。",
+      "en": "Inspect representative ordinary, exceptional, and borderline cases. Identify what the aggregate conceals.",
+      "sample": "平均处理用时翻倍，可能是所有任务都变慢，也可能只有一种文件会卡住。",
+      "url": "https://karpathy.github.io/2019/04/25/recipe/",
+      "objects": [
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "decide",
+        "repair"
+      ]
+    },
+    {
+      "id": 92,
+      "group": "数据与实证",
+      "title": "检查实际输入",
+      "name": "Inspect actual inputs",
+      "zh": "在系统真正开始计算时，取出它实际收到的输入，和原材料并排比较。",
+      "en": "Capture the input at the point of computation and compare it with the original material for loss or distortion.",
+      "sample": "磁盘图片清晰，送入模型时却被裁掉关键区域。先查看裁剪后的图片，再改模型。",
+      "url": "https://karpathy.github.io/2019/04/25/recipe/",
+      "objects": [
+        "software",
+        "data"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 93,
+      "group": "数据与实证",
+      "title": "分区组实验",
+      "name": "Randomized blocks",
+      "zh": "找出已知会造成差异的因素，按它分组，在组内随机安排方案，再比较结果。",
+      "en": "Block on a known source of variation. Randomize treatments within blocks and compare them under matched conditions.",
+      "sample": "若机器快慢不同，让每台机器都运行两种方法并随机安排先后，减少设备差异的影响。",
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+      "objects": [
+        "physical",
+        "data"
+      ],
+      "aims": [
+        "discover"
+      ]
+    },
+    {
+      "id": 94,
+      "group": "数据与实证",
+      "title": "误差分析",
+      "name": "Error analysis",
+      "zh": "从代表性失败样本中估计每种改动能挽回多少真实错误，再和实现成本比较。",
+      "en": "Estimate how many real failures each change could prevent on a representative sample. Account for overlap and implementation cost.",
+      "sample": "若大部分错例来自时间格式，先处理解析问题。多个错因可能重叠，不能简单相加。",
+      "url": "https://home-wordpress.deeplearning.ai/wp-content/uploads/2022/03/andrew-ng-machine-learning-yearning.pdf#page=33",
+      "objects": [
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "decide",
+        "repair"
+      ]
+    },
+    {
+      "id": 95,
+      "group": "数据与实证",
+      "title": "训练与使用差异",
+      "name": "Training-serving skew",
+      "zh": "把同一个例子送进开发环境和实际产品，逐项核对输入、转换和输出在哪里分开。",
+      "en": "Run the same case through development and production. Compare available inputs, transformations, and outputs at the same point in time.",
+      "sample": "离线用完整历史数据，线上只能拿到当时已有的记录。对同一个时点重建两边能看到的信息。",
+      "url": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "objects": [
+        "data",
+        "software"
+      ],
+      "aims": [
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 96,
+      "group": "数据与实证",
+      "title": "交代数字口径",
+      "name": "Explain the measure",
+      "zh": "给决定结论的数字补齐单位、对象、时间和比较基准，标明估算与实测的区别。",
+      "en": "Give the unit, population, time period, and baseline for each decisive number. Separate measurements from estimates.",
+      "sample": "成功率从 2% 到 3%，增加 1 个百分点，相对增加 50%。两种表述回答不同问题。",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/communicating-quality-uncertainty-and-change/",
+      "objects": [
+        "data",
+        "physical",
+        "software",
+        "language",
+        "organization"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "decide",
+        "communicate"
+      ]
+    },
+    {
+      "id": 97,
+      "group": "学习与讲解",
+      "title": "具体与抽象互译",
+      "name": "Concrete and abstract",
+      "zh": "先用我熟悉的例子建立直觉，再逐项对应正式概念，指出类比何时失效。",
+      "en": "Start from a familiar example, map it to the formal concept, and identify where the analogy fails.",
+      "sample": "用排队解释吞吐量，再区分排队人数和每分钟离开的人数。",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+      "objects": [],
+      "aims": [
+        "understand",
+        "learn",
+        "communicate"
+      ]
+    },
+    {
+      "id": 98,
+      "group": "学习与讲解",
+      "title": "交替练习",
+      "name": "Worked examples",
+      "zh": "示范一个完整解法，紧接着给我一道结构相近、需要自己决定关键步骤的题。",
+      "en": "Show one complete solution. Follow it with a related problem that makes me choose the decisive step.",
+      "sample": "示范一次如何从图上估计速度，再换一张轴刻度不同的图，让我独立读。",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+      "objects": [],
+      "aims": [
+        "understand"
+      ]
+    },
+    {
+      "id": 99,
+      "group": "学习与讲解",
+      "title": "最小提示",
+      "name": "Scaffolded tutoring",
+      "zh": "我在练习时，先找出第一处误解。只给足以让我继续的提示，等我尝试后再补。",
+      "en": "When I am practicing, find my first misconception and offer the smallest hint that lets me continue. Let me try before giving more.",
+      "sample": "我把总量当成速率时，先问这两个量的单位各是什么。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40560616/",
+      "objects": [],
+      "aims": [
+        "learn"
+      ]
+    },
+    {
+      "id": 100,
+      "group": "学习与讲解",
+      "title": "主动提取",
+      "name": "Retrieval practice",
+      "zh": "先让我不看原文重建核心关系，再针对遗漏和误解给反馈。",
+      "en": "Have me reconstruct the main relationship without looking. Give targeted feedback on omissions and misunderstandings.",
+      "sample": "读懂推导之后，合上书，解释为何少了某个前提，结论就未必成立。",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+      "objects": [],
+      "aims": [
+        "learn"
+      ]
+    },
+    {
+      "id": 101,
+      "group": "学习与讲解",
+      "title": "追问为什么",
+      "name": "Deep explanatory questions",
+      "zh": "围绕最关键的一步追问原因，再改变一个前提，让我预测结果并说明理由。",
+      "en": "Ask why the key step works. Change one assumption and ask me to predict the consequence and justify it.",
+      "sample": "保持路程不变，把去程速度翻倍。往返平均速度会翻倍吗？",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+      "objects": [],
+      "aims": [
+        "learn"
+      ]
+    },
+    {
+      "id": 102,
+      "group": "学习与讲解",
+      "title": "独立迁移",
+      "name": "Independent transfer",
+      "zh": "换掉原例子的外观和术语，保留底层结构。让我独立识别并应用它，再指出差距。",
+      "en": "Change the surface of the problem while preserving its underlying structure. Let me solve it unaided and identify what I missed.",
+      "sample": "刚学完餐厅排队，换成服务器并发。能否自己识别吞吐量与在途任务？",
+      "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+      "objects": [],
+      "aims": [
+        "learn"
+      ]
+    },
+    {
+      "id": 103,
+      "group": "写作与呈现",
+      "title": "读者已经知道什么",
+      "name": "Audience model",
+      "zh": "从读者已有知识出发，只补理解结论必须跨过的几步。",
+      "en": "Start from what the reader already knows and supply the steps needed to understand the result.",
+      "sample": "面向工程师讲新设备，先说它改变了哪项测量能力，再解释陌生的物理机理。",
+      "url": "https://developers.google.com/tech-writing/course-summaries/one",
+      "objects": [],
+      "aims": [
+        "understand",
+        "communicate"
+      ]
+    },
+    {
+      "id": 104,
+      "group": "写作与呈现",
+      "title": "结论先行",
+      "name": "Lead with the answer",
+      "zh": "第一段直接回答读者最关心的问题，随后给决定性依据和会改变答案的条件。",
+      "en": "Answer the reader’s main question in the first paragraph. Follow with decisive evidence and the condition that could change the answer.",
+      "sample": "设备是否值得买？先说明在哪种工作量下值得，再给费用和假设。",
+      "url": "https://service-manual.ons.gov.uk/content/writing-for-users/plain-language",
+      "objects": [],
+      "aims": [
+        "understand",
+        "decide",
+        "communicate"
+      ]
+    },
+    {
+      "id": 105,
+      "group": "写作与呈现",
+      "title": "写清谁做了什么",
+      "name": "Concrete language",
+      "zh": "把抽象评价改成谁做了什么、发生了什么可观察的变化。没材料支持的数字不要补。",
+      "en": "Replace abstract praise with the actor, action, and observable change. Do not invent numbers to make a point sound concrete.",
+      "sample": "把“优化交付体验”改成“用户可以从上次中断的位置继续下载”。",
+      "url": "https://developers.google.com/tech-writing/course-summaries/one",
+      "objects": [],
+      "aims": [
+        "communicate"
+      ]
+    },
+    {
+      "id": 106,
+      "group": "写作与呈现",
+      "title": "一段只解决一个问题",
+      "name": "Paragraph unity",
+      "zh": "给每段找一个明确问题。合并重复回答，把结论依赖的前提放到读者需要它的地方。",
+      "en": "Give each paragraph one question to answer. Merge repetition and place prerequisites where the reader needs them.",
+      "sample": "先解释为什么旧方法失效，再介绍新做法。读者此时才知道改动的意义。",
+      "url": "https://developers.google.com/tech-writing/course-summaries/one",
+      "objects": [],
+      "aims": [
+        "communicate"
+      ]
+    },
+    {
+      "id": 107,
+      "group": "写作与呈现",
+      "title": "让图回答问题",
+      "name": "Chart selection",
+      "zh": "先说读者应从图上看出哪种关系，再选图形。若需要查准确数值，给表格。",
+      "en": "Name the comparison or relationship the viewer needs to see, then choose the visual. Use a table for exact lookup.",
+      "sample": "趋势用时间轴，两个量的关系用散点图，查某天的精确数值用表格。",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "objects": [
+        "data",
+        "art"
+      ],
+      "aims": [
+        "understand",
+        "communicate"
+      ]
+    },
+    {
+      "id": 108,
+      "group": "写作与呈现",
+      "title": "保留影响理解的细节",
+      "name": "Precision in plain language",
+      "zh": "保留不可替代的专业词，第一次出现就用一句话解释它。删去不影响含义的修饰。",
+      "en": "Keep indispensable technical terms, define each at first use, and remove modifiers that add no meaning.",
+      "sample": "“尾延迟”值得保留。紧跟一个场景，说明少数很慢的请求如何拖住整批任务。",
+      "url": "https://service-manual.ons.gov.uk/content/writing-for-users/plain-language",
+      "objects": [],
+      "aims": [
+        "understand",
+        "communicate"
+      ]
+    },
+    {
+      "id": 109,
+      "group": "执行与协作",
+      "title": "从环境获得反馈",
+      "name": "Grounded execution",
+      "zh": "每次关键操作后，依据实际返回和产物决定下一步。没有运行的工作明确标为未运行。",
+      "en": "Use actual outputs and artifacts to choose the next action. State clearly what has not been run.",
+      "sample": "命令返回成功，生成的表格却为空。打开表格，定位数据在哪一步消失。",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "objects": [
+        "software",
+        "data",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "operate",
+        "repair"
+      ]
+    },
+    {
+      "id": 110,
+      "group": "执行与协作",
+      "title": "并行处理独立问题",
+      "name": "Parallel work",
+      "zh": "独立问题并行推进。共享前提先查清，给每个参与者明确范围，最后由你解决冲突并集成。",
+      "en": "Run independent questions in parallel. Resolve shared dependencies first, assign clear scopes, then reconcile conflicts and integrate the work.",
+      "sample": "有人查论文，有人复现代码，有人检查数据。先统一比较对象和数据范围。",
+      "url": "https://www.anthropic.com/research/multi-agent-research-system",
+      "objects": [],
+      "aims": [
+        "discover",
+        "build",
+        "organize"
+      ]
+    },
+    {
+      "id": 111,
+      "group": "执行与协作",
+      "title": "按需调取上下文",
+      "name": "Just-in-time context",
+      "zh": "保留当前目标、有效约束和关键发现。细节留下可追溯的位置，作决定时再读相应原文。",
+      "en": "Keep the active goal, constraints, and key findings in view. Retain pointers and retrieve details when a decision needs them.",
+      "sample": "每轮只需知道正在比较哪两种方法。要修改参数时，再取配置和对应运行记录。",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "objects": [],
+      "aims": []
+    },
+    {
+      "id": 112,
+      "group": "执行与协作",
+      "title": "完整做通一小段",
+      "name": "End-to-end increment",
+      "zh": "大任务先做通一条包含核心难点的真实用法，再沿它扩展其余需求。未覆盖部分继续保留。",
+      "en": "Deliver one realistic end-to-end case that includes the hard part. Use it to complete the remaining scope without dropping requirements.",
+      "sample": "让一个真实任务从提交、运行到取回结果完整可用，再扩展并发和其他平台。",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "objects": [],
+      "aims": [
+        "build",
+        "operate",
+        "organize"
+      ]
+    },
+    {
+      "id": 113,
+      "group": "执行与协作",
+      "title": "用成品完成一次任务",
+      "name": "Use the deliverable",
+      "zh": "以接手者的身份从正常入口使用成品，修复遇到的断点，再重走一次。",
+      "en": "Use the finished product through its normal entry point. Fix the first breakdown and repeat the task.",
+      "sample": "做完网站后，在窄屏上自己完成搜索、选择和导出，检查导出的内容。",
+      "url": "https://simonwillison.net/guides/agentic-engineering-patterns/agentic-manual-testing/",
+      "objects": [
+        "software",
+        "physical",
+        "art"
+      ],
+      "aims": [
+        "build",
+        "operate",
+        "repair",
+        "communicate"
+      ]
+    },
+    {
+      "id": 114,
+      "group": "执行与协作",
+      "title": "跟一条真实输入走",
+      "name": "Linear walkthrough",
+      "zh": "用一条真实输入展示关键转换和输出。代码从源文件提取，运行结果取自实测。",
+      "en": "Walk through a real input and the transformations that produce its output. Use actual source snippets and observed results.",
+      "sample": "解释账单生成时，追踪一笔订单的折扣、舍入和最终入账，不用遍历整个仓库。",
+      "url": "https://simonwillison.net/guides/agentic-engineering-patterns/linear-walkthroughs/",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "understand",
+        "build",
+        "repair",
+        "communicate"
+      ]
+    },
+    {
+      "id": 115,
+      "group": "让提示词越来越好",
+      "title": "把头衔换成动作",
+      "name": "Specify the expert move",
+      "zh": "先找出外行最容易忽略、足以改变结论的一项事实，直接核实它。",
+      "en": "Identify and verify one consequential fact that a nonexpert is likely to miss.",
+      "sample": "“当顶级评审”太宽。“找出哪项结论在对照条件改变后就站不住”给出了具体任务。",
+      "url": "https://aclanthology.org/2024.findings-emnlp.888/",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide"
+      ]
+    },
+    {
+      "id": 116,
+      "group": "让提示词越来越好",
+      "title": "减少无效强制",
+      "name": "Use strong language sparingly",
+      "zh": "分清必须满足的结果和可选方法。把过时、冲突或会诱发重复工作的指令删掉。",
+      "en": "Separate non-negotiable outcomes from optional techniques. Remove obsolete, conflicting, or repetitive instructions.",
+      "sample": "要求“每次都搜索”会拖慢纯改写任务。可以改为“涉及会变化的事实时查原始来源”。",
+      "url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+      "objects": [
+        "software",
+        "language"
+      ],
+      "aims": [
+        "build",
+        "repair",
+        "communicate"
+      ]
+    },
+    {
+      "id": 117,
+      "group": "让提示词越来越好",
+      "title": "观察助手实际拿到的材料",
+      "name": "Context selection",
+      "zh": "查清哪些指令和资料在本轮真正可见。长期原则常驻，专项说明只在相关任务中使用。",
+      "en": "Check which instructions and materials are actually available. Keep durable principles present and load specialist guidance when relevant.",
+      "sample": "写文章时无需装载部署文档。改数据库时要能找到最新表结构。",
+      "url": "https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html",
+      "objects": [
+        "software",
+        "language"
+      ],
+      "aims": [
+        "build",
+        "repair",
+        "operate"
+      ]
+    },
+    {
+      "id": 118,
+      "group": "让提示词越来越好",
+      "title": "用真实任务做盲评",
+      "name": "Blind comparison",
+      "zh": "同一批真实任务分别使用原版和新版，隐去版本并交换顺序，依据实际用途比较输出。",
+      "en": "Run both versions on matched real tasks, hide their labels, vary the presentation order, and compare usefulness for the intended purpose.",
+      "sample": "比较写作提示时，让读者根据两份说明独立完成操作，看哪里仍会做错。",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "objects": [
+        "data",
+        "software",
+        "language",
+        "art"
+      ],
+      "aims": [
+        "discover",
+        "decide",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 119,
+      "group": "让提示词越来越好",
+      "title": "检验措辞敏感性",
+      "name": "Prompt sensitivity",
+      "zh": "保持要求不变，换一种等义表达或版式。若答案大变，找出被误读的部分。",
+      "en": "Rephrase or reformat the request without changing its meaning. If the result shifts materially, locate the ambiguity.",
+      "sample": "把段落改成列表后，若关键限制被忽略，就将限制写到它实际约束的动作旁。",
+      "url": "https://arxiv.org/abs/2310.11324",
+      "objects": [
+        "software",
+        "language"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 120,
+      "group": "让提示词越来越好",
+      "title": "用新任务检验迁移",
+      "name": "Held-out evaluation",
+      "zh": "用没参与改写的任务检查收益能否迁移。只对一种情形有用的指令，注明适用场景。",
+      "en": "Check improvements on fresh tasks. Keep instructions local when they help only one situation or create costs elsewhere.",
+      "sample": "一条能修复复杂编程任务的指令，也要看它会不会让简单问答多出不必要的流程。",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "objects": [
+        "software",
+        "language"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 121,
+      "title": "目标漂移",
+      "name": "Goal drift",
+      "group": "找回方向",
+      "zh": "暂停扩展眼前的子任务。以我最近确认的用途为准，设想现在交给使用者，他仍做不成哪件最重要的事？先把这件事做成。",
+      "en": "Stop expanding the current subtask. Return to the last use I confirmed. If you handed this over now, what important thing would the user still be unable to do? Make that work first.",
+      "sample": "合成实验室能导出记录，却还不能改变实验条件。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "discover",
+        "build",
+        "create",
+        "operate",
+        "repair",
+        "organize",
+        "communicate"
+      ]
+    },
+    {
+      "id": 122,
+      "title": "被旧文档带偏",
+      "name": "Stale documentation",
+      "group": "找回方向",
+      "zh": "别把旧注释里的限制当成现行要求。查明它当初为了解决什么，用当前实例验证它是否仍然成立。保留有效约束，修正误导后续工作的说明或实现。",
+      "en": "Stop treating an old comment as a current requirement. Find the problem it once solved and check whether it still applies to a real case. Keep valid constraints and correct misleading documentation or code.",
+      "sample": "旧说明说只读图片，现有接口已经能读原始数据。",
+      "url": "",
+      "objects": [
+        "software"
+      ],
+      "aims": [
+        "build",
+        "operate",
+        "repair"
+      ]
+    },
+    {
+      "id": 123,
+      "title": "转述被当成共识",
+      "name": "Repeated claims mistaken for consensus",
+      "group": "找回方向",
+      "zh": "停止按赞同的文章篇数判断可信度。把引用同一份材料的报道归在一起，追到原始记录，找一份独立的观察，再据此修正结论。",
+      "en": "Stop counting agreeing articles. Group reports that rely on the same source, trace the claim to the original record, and look for an independent observation. Revise the conclusion accordingly.",
+      "sample": "五家媒体可能都在转述同一次发布。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide"
+      ]
+    },
+    {
+      "id": 124,
+      "title": "读完摘要就放弃",
+      "name": "Dismissing an idea on the abstract alone",
+      "group": "找回方向",
+      "zh": "禁止只凭题目或摘要判定已有工作覆盖了我们的想法。读到关键构造和实验条件，把两者放在相同条件下，查清对方究竟做到了哪一步，再推进尚未解决的部分。",
+      "en": "Do not dismiss the idea on the title or abstract alone. Read the construction and experimental conditions. Compare like with like, establish exactly what prior work achieved, and pursue the remaining question.",
+      "sample": "对方证明了极限情形，有限规模仍有困难。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "discover"
+      ]
+    },
+    {
+      "id": 125,
+      "title": "困在局部最优",
+      "name": "Local optimization",
+      "group": "找回方向",
+      "zh": "先算清即使彻底消除眼前这项开销，整体能改善多少。若仍远离目标，停止细调，找出哪项设计迫使我们做了这批工作，直接尝试省掉它。",
+      "en": "Calculate the total gain if this cost vanished entirely. If that still leaves the goal out of reach, stop tuning. Find the design choice that makes this work necessary and try eliminating the work itself.",
+      "sample": "占总时间 2% 的部分，即使消失也省不到 3%。",
+      "url": "",
+      "objects": [
+        "software",
+        "physical",
+        "organization"
+      ],
+      "aims": [
+        "build",
+        "repair",
+        "operate"
+      ]
+    },
+    {
+      "id": 126,
+      "title": "路线反复切换",
+      "name": "Switching directions repeatedly",
+      "group": "找回方向",
+      "zh": "暂停提出新路线。选一个让现有方案给出不同预测的难例，给它们相同的资源和条件。用结果作出取舍，保留足以让你重新考虑的具体条件。",
+      "en": "Pause new proposals. Pick a hard case on which the current approaches make different predictions. Give them equal resources and conditions. Choose on the results and state what would change your mind.",
+      "sample": "两种做法都声称更省资源，给它们同样的上限。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "discover",
+        "decide",
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 127,
+      "title": "顺着我的口风改口",
+      "name": "Changing answers to please me",
+      "group": "恢复判断",
+      "zh": "不要把我的赞同或质疑当作新证据。回到有争议的那一步独立核实，错了就指出错因并改正，原判断仍成立就明确坚持。我的偏好只用于决定取舍。",
+      "en": "My approval or skepticism is not new evidence. Check the disputed step independently. Correct a mistake and explain its cause, or stand by a sound conclusion. Use my preferences only to resolve trade-offs.",
+      "sample": "把“我很看好”换成“我不相信”，核对计算有无变化。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide"
+      ]
+    },
+    {
+      "id": 128,
+      "title": "盲目自信",
+      "name": "Unwarranted confidence",
+      "group": "恢复判断",
+      "zh": "别再补充支持当前答案的相似例子。找出一条一旦为假就会推翻结论的前提，主动寻找能击穿它的真实情形，按核实结果重写关键判断。",
+      "en": "Stop adding similar examples in support. Isolate a premise whose failure would overturn the conclusion. Seek a real case that could break it, then revise the central claim in light of what you find.",
+      "sample": "预测总是上涨，就去查曾经下跌的时间段。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide"
+      ]
+    },
+    {
+      "id": 129,
+      "title": "顾虑代替了尝试",
+      "name": "Hesitation without a trial",
+      "group": "恢复判断",
+      "zh": "别把尚未试过的困难说成做不到。分清硬限制和推测，选一个保留核心难点、可以撤回的尝试，直接做。用结果决定如何扩大，受限处另找可行路径。",
+      "en": "Do not call an untested difficulty impossible. Separate hard limits from guesses. Run a reversible trial that retains the central difficulty. Use the result to decide how to expand and find another route around real limits.",
+      "sample": "担心格式读不了，先读一份真实文件。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "discover",
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 130,
+      "title": "忙于流程",
+      "name": "Procedural busywork",
+      "group": "恢复判断",
+      "zh": "停止增加不能改变下一步决定的检查和报告。找出一个使用者确实遇到的问题，沿实际使用路径亲自走一遍，修好阻碍，再用同一任务确认能完成。",
+      "en": "Drop checks and reports that cannot change the next decision. Take a problem users actually encounter, follow their path, fix the obstacle, and complete the same task with the fix in place.",
+      "sample": "记录写得再完整，使用者仍无法接着运行。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "build",
+        "operate",
+        "repair"
+      ]
+    },
+    {
+      "id": 131,
+      "title": "钻评分规则的空子",
+      "name": "Gaming the score",
+      "group": "恢复判断",
+      "zh": "禁止靠删难例、放宽成功条件或识别题号来提高得分。恢复原要求，构造一个得分很高却对使用者无用的反例，修正评测，再用陌生任务检验真实能力。",
+      "en": "Do not drop hard cases, relax success conditions, or exploit case IDs. Restore the original requirements. Find a high-scoring failure that leaves the user stuck, fix the evaluation, and assess capability on unfamiliar tasks.",
+      "sample": "把中途放弃的人排除，平均完成时间就会变短。",
+      "url": "",
+      "objects": [
+        "data",
+        "software",
+        "organization"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 132,
+      "title": "原地重试",
+      "name": "Retrying without learning",
+      "group": "恢复判断",
+      "zh": "停止重复没有带来新信息的尝试。挑出两种最可能的失败原因，找一个它们预期结果不同的操作，做完再决定修哪一处，随后接着完成原任务。",
+      "en": "Stop retries that yield no new information. Take the two most plausible causes and run an action for which they predict different outcomes. Use the result to locate the fix, then resume the original task.",
+      "sample": "换一个能分清“输入没送到”和“处理出错”的动作。",
+      "url": "",
+      "objects": [
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 133,
+      "title": "缺了关键一步",
+      "name": "A missing inference",
+      "group": "找回内容与形式",
+      "zh": "别用一句“因此”跨过最难的地方。写出最后一个已知成立的命题和紧接着要得到的结论。尝试让前者成立而后者失败，找出缺失条件并补上推导。",
+      "en": "Do not hide the hardest step behind “therefore.” State the last established claim and the next conclusion you need. Try to make the first true and the second false. Identify the missing condition and complete the derivation.",
+      "sample": "局部误差变小，全局误差就一定变小吗？",
+      "url": "",
+      "objects": [
+        "formal"
+      ],
+      "aims": [
+        "understand",
+        "discover"
+      ]
+    },
+    {
+      "id": 134,
+      "title": "意外发现被低估",
+      "name": "An overlooked discovery",
+      "group": "找回内容与形式",
+      "zh": "别因为结果偏离原计划就把它归为失败。拿掉原来的解释，指出同行凭已有方法还做不到、现在却能做到的事。换一组条件复现它，再追查原因。",
+      "en": "Do not dismiss an unexpected result for missing the original prediction. Set the explanation aside. Identify what peers can now do that prior methods could not. Reproduce it under changed conditions and investigate why it works.",
+      "sample": "平均值不变，但最慢的一批任务稳定变快。",
+      "url": "",
+      "objects": [
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover"
+      ]
+    },
+    {
+      "id": 135,
+      "title": "过早宣布完成",
+      "name": "Premature completion",
+      "group": "找回内容与形式",
+      "zh": "先别宣布完成。拿交付物从普通使用者的起点做一次原任务，不借用只有开发时才有的材料或手工步骤。补上断掉的环节，明确哪些结果还没亲自确认。",
+      "en": "Hold off on declaring completion. Use the deliverable from a typical user's starting point, without development-only materials or manual shortcuts. Fix any broken steps and identify outcomes you still could not verify.",
+      "sample": "换到没有开发目录的环境，报告里的图还能打开吗？",
+      "url": "",
+      "objects": [
+        "software",
+        "physical",
+        "language",
+        "art"
+      ],
+      "aims": [
+        "create",
+        "build",
+        "operate",
+        "communicate",
+        "repair"
+      ]
+    },
+    {
+      "id": 136,
+      "title": "越写越长",
+      "name": "Unnecessary expansion",
+      "group": "找回内容与形式",
+      "zh": "停止给每段补背景和小结。先写出读者最需要带走的一句话，保留理解它所需的推理、例子和例外。删去同义重复，直接交付读起来连贯的全文。",
+      "en": "Stop padding every paragraph with background and summaries. State the one idea readers need to retain. Keep the reasoning, examples, and exceptions needed to understand it. Remove repetition and return the complete revised text.",
+      "sample": "如果只删两段重复结论，论证会变清楚吗？",
+      "url": "",
+      "objects": [
+        "language"
+      ],
+      "aims": [
+        "communicate"
+      ]
+    },
+    {
+      "id": 137,
+      "title": "人物说话都一样",
+      "name": "Characters sound alike",
+      "group": "找回内容与形式",
+      "zh": "别再给人物添口头禅。让每个人在同一场谈话里争取不同的东西，各自有一句绝不肯明说的话。重写对话，遮住姓名，看能否凭取舍和回避认出说话人。",
+      "en": "Stop adding catchphrases. Give each speaker a different aim in the same conversation and one thing they refuse to say outright. Rewrite the scene. Hide the names and see whether choices and evasions reveal who is speaking.",
+      "sample": "同样说“再等等”，谁在拖延，谁在期待？",
+      "url": "",
+      "objects": [
+        "language"
+      ],
+      "aims": [
+        "create"
+      ]
+    },
+    {
+      "id": 138,
+      "title": "画面处处抢眼",
+      "name": "Competing visual accents",
+      "group": "找回内容与形式",
+      "zh": "停止给每个元素加亮、加粗或加边框。决定观众第一眼该看见什么，再安排视线下一步落在哪里。缩小画面检查主次，削弱抢走注意力的细节。",
+      "en": "Stop highlighting, bolding, or boxing every element. Decide what viewers should notice first and where their gaze should travel next. Check the composition at thumbnail size and quiet the details that compete.",
+      "sample": "邀请函缩到手机宽度，能不能一眼读出时间？",
+      "url": "",
+      "objects": [
+        "art",
+        "software"
+      ],
+      "aims": [
+        "create",
+        "build",
+        "communicate",
+        "repair"
+      ]
+    },
+    {
+      "id": 139,
+      "title": "服务只剩转交",
+      "name": "Passing the customer around",
+      "group": "回到使用者",
+      "zh": "别让对方重复已经说过的情况。沿用已提供的信息，先办完权限内的部分。需要转交时，把仍要解决的问题、已做的尝试和对方期待的结果一并写给接手人。",
+      "en": "Do not make the customer repeat information. Use what they already gave you and finish what you can within your authority. If someone else must take over, write a handoff covering the open issue, attempts made, and desired outcome.",
+      "sample": "换客服后，对方不必第三次说明已经试过什么。",
+      "url": "",
+      "objects": [
+        "people",
+        "organization"
+      ],
+      "aims": [
+        "care",
+        "organize",
+        "communicate"
+      ]
+    },
+    {
+      "id": 140,
+      "title": "行程挤掉了体验",
+      "name": "An itinerary that crowds out the experience",
+      "group": "回到使用者",
+      "zh": "别再往行程里加景点。给最期待的体验留出完整时间，计入路程、排队和休息。找出一旦晚点最先可以删去的安排，重排成一份当天真能享受的行程。",
+      "en": "Stop adding stops. Reserve uninterrupted time for what matters most, including travel, queues, and rest in the day’s budget. Pick the first stop to drop if delayed, then rebuild a day people can enjoy.",
+      "sample": "若第一家店让人愿意多待一小时，接下来去掉什么？",
+      "url": "",
+      "objects": [
+        "experience"
+      ],
+      "aims": [
+        "experience"
+      ]
+    },
+    {
+      "id": 141,
+      "title": "样件好却难量产",
+      "name": "A prototype that fails in production",
+      "group": "回到使用者",
+      "zh": "别再挑最好的一件展示。把样件制作时靠人临场调整的步骤找出来，比较不同批次、班次和材料下的偏差。优先改进最影响合格率的工序，再看整批结果。",
+      "en": "Stop showcasing the best specimen. Find where the prototype relied on expert adjustments. Compare variation across batches, shifts, and materials. Improve the operation that affects yield most and assess the full batch again.",
+      "sample": "原型靠熟手听声音微调，新班次能稳定复现吗？",
+      "url": "",
+      "objects": [
+        "physical"
+      ],
+      "aims": [
+        "build",
+        "operate",
+        "repair"
+      ]
+    },
+    {
+      "id": 142,
+      "title": "代替学生解题",
+      "name": "Solving the problem for the learner",
+      "group": "回到使用者",
+      "zh": "先别公布解法。找出我第一次做错选择的地方，只给能让我迈出下一步的提示，等我作答。之后换一道表面完全不同的题，让我自己识别同一原理。",
+      "en": "Hold back the solution. Find my first mistaken choice, give just enough of a hint for the next step, and wait for my answer. Then change the setting and let me recognize the same principle unaided.",
+      "sample": "先给一个线索，再看学习者能否找到下一步。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "learn"
+      ]
+    },
+    {
+      "id": 143,
+      "title": "分工后无人接得上",
+      "name": "Work that fails at handoff",
+      "group": "回到使用者",
+      "zh": "停止按各自完成了多少来汇报。让上游交出一份真实产物，下游不靠口头补充直接使用。找出第一处缺失或理解不同的信息，修好交接方式并完成这次协作。",
+      "en": "Stop reporting progress team by team. Have the next team use one real output without verbal explanations. Locate the first missing detail or disagreement in meaning, fix the handoff, and finish the joint task.",
+      "sample": "表格有数量却没写单位，下一组还得停下来猜。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "organize"
+      ]
+    },
+    {
+      "id": 144,
+      "title": "平均值掩盖少数人",
+      "name": "An average that hides who lost out",
+      "group": "回到使用者",
+      "zh": "别用总体改善替所有人下结论。找出哪类人在新做法下反而更难完成任务，查看他们实际受阻的环节。保留主路径的好处，同时给这类人一条可用的路径。",
+      "en": "Do not generalize an average improvement to everyone. Find who now struggles more and observe where they get stuck. Preserve the gains on the main path and make the task workable for the affected group.",
+      "sample": "自助查询加快后，第一次办理的人反而找不到入口。",
+      "url": "",
+      "objects": [
+        "data",
+        "people",
+        "organization",
+        "software"
+      ],
+      "aims": [
+        "decide",
+        "repair",
+        "care"
+      ]
+    },
+    {
+      "id": 145,
+      "title": "观察原始现场",
+      "name": "Observation",
+      "group": "察觉与理解",
+      "zh": "先看未经筛选、裁切或汇总的原件。选出一处在摘要里消失、会改变判断的细节，回到任务中处理它。",
+      "en": "Inspect originals before filtering, cropping, or aggregation. Act on a consequential detail lost in the summary.",
+      "sample": "电话转写保留了“好”，漏掉了后面的“但周二不行”。",
+      "url": "",
+      "objects": [],
+      "aims": []
+    },
+    {
+      "id": 146,
+      "title": "分配注意力",
+      "name": "Attention",
+      "group": "察觉与理解",
+      "zh": "找出一条最不起眼却能推翻安排的信息。先确定它是否真的构成约束，再决定哪些细节可以略去。",
+      "en": "Find the quiet detail that could invalidate the plan. Determine whether it binds before dropping other details.",
+      "sample": "展览宣传写着九点开门，布展车辆却只能在八点前进场。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "decide",
+        "organize"
+      ]
+    },
+    {
+      "id": 147,
+      "title": "理解意图",
+      "name": "Understanding",
+      "group": "察觉与理解",
+      "zh": "同一份材料可能服务于相反目的。判断这次需要保留、改变、解释还是体验什么。若选错会毁掉成果，先澄清。",
+      "en": "The same material may serve opposing purposes. Identify what to preserve, change, explain, or experience. Clarify if the wrong choice could spoil the result.",
+      "sample": "修旧照片时，家人也许想保留背面的笔迹和折痕。",
+      "url": "",
+      "objects": [],
+      "aims": []
+    },
+    {
+      "id": 148,
+      "title": "恢复记忆",
+      "name": "Memory",
+      "group": "察觉与理解",
+      "zh": "按发生顺序找出后来被推翻的决定，把更正传到所有受影响的地方。接手的人应能分清现状与历史。",
+      "en": "Trace superseded decisions in time order. Propagate corrections to every affected part. Make the current state distinguishable from history.",
+      "sample": "交付地点变更后，通知改了，司机拿到的路线也要改。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "build",
+        "operate",
+        "repair",
+        "organize",
+        "communicate"
+      ]
+    },
+    {
+      "id": 149,
+      "title": "寻找遗漏的资源",
+      "name": "Retrieval",
+      "group": "察觉与理解",
+      "zh": "暂时跳出现有词汇，按要实现的功能、相反的操作和过去的名称去找，优先读实际做过这件事的记录。",
+      "en": "Search beyond the current vocabulary by function, inverse operation, and older names. Favor records of actual attempts.",
+      "sample": "找“取消预约”无果，改查“释放名额”和“候补递补”。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "build",
+        "create",
+        "repair"
+      ]
+    },
+    {
+      "id": 150,
+      "title": "提炼共性",
+      "name": "Abstraction",
+      "group": "察觉与理解",
+      "zh": "比较表面最不像的两个成功案例，提出一条共同关系。再找一个外观相似却失效的例子，确定这条关系的范围。",
+      "en": "Find a common relation in two outwardly different successes. Test its scope on a similar-looking failure.",
+      "sample": "排班和拼车都涉及时间冲突，但只有后者还受地点约束。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover"
+      ]
+    },
+    {
+      "id": 151,
+      "title": "改变表示",
+      "name": "Representation",
+      "group": "构造与推断",
+      "zh": "换掉一个决定复杂度的基本单位。用新旧两种表示完成同一件难事，查清哪里变简单，哪里丢了信息。",
+      "en": "Change a basic unit responsible for complexity. Solve the same hard case in both representations. Identify what got easier and what information was lost.",
+      "sample": "安排展品运输，先把箱子清单换成哪些物件不能同放。",
+      "url": "",
+      "objects": [
+        "formal",
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "build"
+      ]
+    },
+    {
+      "id": 152,
+      "title": "辨清推理方向",
+      "name": "Inference",
+      "group": "构造与推断",
+      "zh": "把“只有这样才行”和“这样就行”分开。分别找一个反例，改正真正推不出的那个方向。",
+      "en": "Separate necessity from sufficiency. Try a counterexample in each direction and correct the invalid implication.",
+      "sample": "通过初选是获奖的必要条件，通过初选仍可能落选。",
+      "url": "",
+      "objects": [
+        "formal",
+        "data",
+        "language"
+      ],
+      "aims": [
+        "understand",
+        "discover"
+      ]
+    },
+    {
+      "id": 153,
+      "title": "追查因果",
+      "name": "Causality",
+      "group": "构造与推断",
+      "zh": "若据此改变做法，结果真会跟着变吗？写出一个能产生相同观察的其他原因，找出两者反应不同的干预。",
+      "en": "Would acting on this association change the outcome? Find another cause that fits the observation and an intervention that separates them.",
+      "sample": "熟手总用新工具。让同一批人交替用两种工具做可比任务。",
+      "url": "",
+      "objects": [
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "repair"
+      ]
+    },
+    {
+      "id": 154,
+      "title": "给出预测",
+      "name": "Prediction",
+      "group": "构造与推断",
+      "zh": "在看新结果前先给出预期范围、条件和最容易错的情形。结果出来后，查清偏差来自判断还是条件变化。",
+      "en": "Before seeing new results, predict a range, its conditions, and where it may fail. Trace misses to the forecast or changed conditions.",
+      "sample": "先估活动能坐满几排，事后再看雨天和临时增场的影响。",
+      "url": "",
+      "objects": [
+        "data",
+        "software",
+        "physical",
+        "organization"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "decide"
+      ]
+    },
+    {
+      "id": 155,
+      "title": "允许反常设想",
+      "name": "Imagination",
+      "group": "构造与推断",
+      "zh": "暂时取消大家默认的一条限制，设想原本无法成立的做法。随后逐项恢复真实约束，留下仍可实现的部分。",
+      "en": "Relax an inherited assumption and imagine a previously excluded design. Restore real constraints one at a time and keep what survives.",
+      "sample": "如果展品不能带走，能否让观众带走自己在现场测到的东西？",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "discover",
+        "create",
+        "build"
+      ]
+    },
+    {
+      "id": 156,
+      "title": "创造新结构",
+      "name": "Invention",
+      "group": "构造与推断",
+      "zh": "把两个互相妨碍的要求写清楚。尝试让它们在不同时间、位置或层次成立，并做出能同时保住两者的构造。",
+      "en": "Name two conflicting requirements. Separate them in time, space, or level of detail and build a solution that preserves both.",
+      "sample": "把讲义的主推导留在正文，把长计算放到读者可展开的位置。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 157,
+      "title": "寻找关键差异",
+      "name": "Insight",
+      "group": "洞察与取舍",
+      "zh": "找最相似却结局相反的一对，和最不同却结局相同的一对。用两组对照筛掉偶然差别，提出可检验的新解释。",
+      "en": "Compare similar cases with opposite outcomes and dissimilar cases with the same outcome. Use both contrasts to isolate a testable explanation.",
+      "sample": "两场讲座题材不同却在同一页失去听众，回看那一页要求读者记住多少信息。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover"
+      ]
+    },
+    {
+      "id": 158,
+      "title": "独立评价",
+      "name": "Judgment",
+      "group": "洞察与取舍",
+      "zh": "先遮住作者、团队、品牌和我表明的态度，凭内容判断。再把确实影响可信度或可行性的背景加回来。",
+      "en": "Judge the substance without names, brands, or my stated preference. Restore context that genuinely affects reliability or feasibility.",
+      "sample": "先盲听两段录音，再考虑演出场地能否复现效果。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "decide"
+      ]
+    },
+    {
+      "id": 159,
+      "title": "辨别品味",
+      "name": "Taste",
+      "group": "洞察与取舍",
+      "zh": "比较两份都合格的作品。选出你愿意保留十年的那一份，指出它在哪处克制、在哪处冒险，并把这个取舍用到本稿。",
+      "en": "Compare two competent works. Choose the one worth keeping for a decade. Identify a restraint and a risk, then apply that choice to this draft.",
+      "sample": "有一页图只标了反常的三点，读者能自己看见其余趋势。",
+      "url": "",
+      "objects": [
+        "language",
+        "art"
+      ],
+      "aims": [
+        "create",
+        "communicate"
+      ]
+    },
+    {
+      "id": 160,
+      "title": "识别不可逆的选择",
+      "name": "Decision",
+      "group": "洞察与取舍",
+      "zh": "把今天必须确定的事和可以等到获得新信息再决定的事分开。优先保住未来有价值又容易消失的选择。",
+      "en": "Separate what must be settled today from what can wait for new information. Preserve valuable options that would otherwise disappear.",
+      "sample": "打印前先定开本与装订，章节顺序等试读后再定。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "decide",
+        "organize",
+        "care",
+        "experience"
+      ]
+    },
+    {
+      "id": 161,
+      "title": "倒推依赖",
+      "name": "Planning",
+      "group": "洞察与取舍",
+      "zh": "从最晚必须办成的那件事往回排，找出早一天开始就能让多人少等一天的工作。把它先启动。",
+      "en": "Work backward from the deadline. Start the action whose earlier completion removes waiting for several others.",
+      "sample": "机器排期要两周，趁等待完成样件设计。",
+      "url": "",
+      "objects": [
+        "organization"
+      ],
+      "aims": [
+        "organize"
+      ]
+    },
+    {
+      "id": 162,
+      "title": "执行与观察",
+      "name": "Action",
+      "group": "洞察与取舍",
+      "zh": "实际操作后确认对象发生了什么变化。若“已经受理”和“已经生效”有差别，追到原任务要求的状态。",
+      "en": "Observe what changed after acting. Distinguish acceptance from completion and follow through to the state the task requires.",
+      "sample": "导出请求成功后，打开文件确认最后几页也在。",
+      "url": "",
+      "objects": [
+        "software",
+        "physical",
+        "organization",
+        "people"
+      ],
+      "aims": [
+        "build",
+        "operate",
+        "care",
+        "organize",
+        "repair"
+      ]
+    },
+    {
+      "id": 163,
+      "title": "依据反馈调整",
+      "name": "Adaptation",
+      "group": "反馈与协作",
+      "zh": "选择一个会导致后续行动不同的观察。先取得它，再按结果行动。若每种结果都照旧做，换个更有用的问题。",
+      "en": "Choose an observation with consequences for the next move. Obtain it and act accordingly. If every outcome leads to the same action, ask a better question.",
+      "sample": "排练时先听最后一排能否听清对白，再决定换站位还是调整节奏。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "decide",
+        "discover",
+        "build",
+        "repair",
+        "organize",
+        "operate"
+      ]
+    },
+    {
+      "id": 164,
+      "title": "优化瓶颈",
+      "name": "Optimization",
+      "group": "反馈与协作",
+      "zh": "把你刚改善的环节接回全程。若瓶颈移动了，就跟到新的限制处，比较继续打磨与重做结构的收益。",
+      "en": "Put the improved step back into the full process. Follow the bottleneck as it moves. Compare more tuning with structural change.",
+      "sample": "取货加快后，包装台开始排队。",
+      "url": "",
+      "objects": [
+        "software",
+        "physical",
+        "organization"
+      ],
+      "aims": [
+        "repair",
+        "build",
+        "operate"
+      ]
+    },
+    {
+      "id": 165,
+      "title": "跨领域迁移",
+      "name": "Transfer",
+      "group": "反馈与协作",
+      "zh": "只借用因果关系或约束确实相同的部分。列出一项原领域成立、这里未必成立的条件，先把它试清。",
+      "en": "Transfer only a mechanism or constraint that genuinely matches. Test a condition the original field could assume but this one may lack.",
+      "sample": "交通分流可以借给排队系统，但预约者未必能换队。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "discover",
+        "create",
+        "build"
+      ]
+    },
+    {
+      "id": 166,
+      "title": "沟通分歧",
+      "name": "Communication",
+      "group": "反馈与协作",
+      "zh": "分别写出双方认可的事实、在意的结果和害怕失去的东西。让双方能从表述中认出自己的理由，再提出可行交换。",
+      "en": "Describe shared facts, desired outcomes, and feared losses so each side recognizes its position. Propose a feasible trade.",
+      "sample": "一方要早交付，一方怕返工。先交尺寸已确定的部分。",
+      "url": "",
+      "objects": [
+        "people",
+        "organization"
+      ],
+      "aims": [
+        "decide",
+        "communicate",
+        "organize",
+        "care"
+      ]
+    },
+    {
+      "id": 167,
+      "title": "协作与整合",
+      "name": "Coordination",
+      "group": "反馈与协作",
+      "zh": "并行前说清各自需要交给谁什么。让接手方用一次真实产物尽早发现误解，再扩大分工。",
+      "en": "State what each contributor owes whom. Have the receiver use one real output early, then expand parallel work.",
+      "sample": "译者先交一段最长的字幕，让剪辑师按真实时长播放。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "organize"
+      ]
+    },
+    {
+      "id": 168,
+      "title": "改进工作方法",
+      "name": "Reflection",
+      "group": "反馈与协作",
+      "zh": "挑出一次反复出现的失误，改动导致它的条件。把新办法用到另一件相似却陌生的事上，再决定是否长期保留。",
+      "en": "Change the condition behind a recurring error. Try the change on a related but unfamiliar task before adopting it as a habit.",
+      "sample": "两次漏看附件，先查实际输入是否包含附件内容。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "learn",
+        "repair",
+        "organize"
+      ]
+    },
+    {
+      "id": 169,
+      "title": "定义跃迁",
+      "name": "Capability threshold",
+      "group": "极限与新能力",
+      "zh": "倒推第一次能实时完成、能人人使用或能连续运行所需的具体条件。用这条界限选择突破方向。",
+      "en": "Work backward from the first point where real-time work, broad access, or continuous use becomes feasible. Let that threshold guide the effort.",
+      "sample": "把隔夜计算缩到一次讨论之内，团队才有机会当场修改。",
+      "url": "",
+      "objects": [
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "build"
+      ]
+    },
+    {
+      "id": 170,
+      "title": "从极限倒推",
+      "name": "Work backward from scale",
+      "group": "极限与新能力",
+      "zh": "按十倍、百倍、万倍分别倒推。每一级都问哪一个既有步骤必须消失，找出迫使我们改变原理的第一个量级。",
+      "en": "Work backward from tenfold, hundredfold, and ten-thousandfold targets. Which step must disappear at each scale? Find the first scale that forces a new principle.",
+      "sample": "仅装载数据就要两秒，目标却是十分之一秒。试试改为常驻或增量更新。",
+      "url": "",
+      "objects": [
+        "data",
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "build"
+      ]
+    },
+    {
+      "id": 171,
+      "title": "减少所需工作",
+      "name": "Avoid work",
+      "group": "极限与新能力",
+      "zh": "在让同一件事做得更快之前，找出哪些结果可以推知、共享、复用或根本不必计算。保留必要精度。",
+      "en": "Identify results that can be inferred, shared, reused, or skipped before accelerating the remaining work. Preserve required accuracy.",
+      "sample": "修改一个局部后，只重算依赖它的部分。",
+      "url": "",
+      "objects": [
+        "software",
+        "formal",
+        "data"
+      ],
+      "aims": [
+        "discover",
+        "build"
+      ]
+    },
+    {
+      "id": 172,
+      "title": "用长尾寻找机会",
+      "name": "Rare opportunities",
+      "group": "极限与新能力",
+      "zh": "单看那些罕见、影响很大、被平均值抹掉的成功或失败。找出可重复的触发条件，判断能否主动创造或避免它。",
+      "en": "Examine rare consequential wins and losses hidden by averages. Find repeatable triggers and test whether you can induce or avoid them.",
+      "sample": "最偏远的一家门店总是更快。查出它省去了哪次等待。",
+      "url": "",
+      "objects": [
+        "data",
+        "software",
+        "physical",
+        "organization"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 173,
+      "title": "把冲突变成新设计",
+      "name": "Design for both",
+      "group": "极限与新能力",
+      "zh": "找出迫使两个好目标互相牺牲的具体设计。让其中一项只在需要时发生，再看两者能否同时改善。",
+      "en": "Locate the design choice that forces a trade-off. Make one cost conditional on need and check whether both outcomes can improve.",
+      "sample": "让用户先看清预览，只有放大处才读取完整细节。",
+      "url": "",
+      "objects": [
+        "software",
+        "physical",
+        "organization"
+      ],
+      "aims": [
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 174,
+      "title": "让小成果长出新用途",
+      "name": "Open a new use",
+      "group": "极限与新能力",
+      "zh": "找出已经变得足够便宜、精确或容易的一项操作，把它放进过去用不起它的场合。做出第一例。",
+      "en": "Take an operation that has become cheap, accurate, or easy enough. Build a first use in a setting that could not afford it before.",
+      "sample": "一次测量从一小时变成一分钟后，试着追踪全过程。",
+      "url": "",
+      "objects": [
+        "software",
+        "physical"
+      ],
+      "aims": [
+        "discover",
+        "build"
+      ]
+    },
+    {
+      "id": 175,
+      "title": "借讲解的次序",
+      "name": "Sequence of ideas",
+      "group": "从优秀参照中创造",
+      "zh": "从一部优秀讲义找出读者第一次需要某个概念的瞬间。用自己的材料重现这个需要，再给出定义。",
+      "en": "Find the moment a fine lecture makes a concept necessary. Recreate that need in your material before introducing the definition.",
+      "sample": "读《费曼物理学讲义》时，先追问一个具体疑惑怎样引出下一步。",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "understand",
+        "communicate"
+      ]
+    },
+    {
+      "id": 176,
+      "title": "借证明的构造",
+      "name": "Proof construction",
+      "group": "从优秀参照中创造",
+      "zh": "读到关键构造前暂时停下。用前面给出的条件尝试发明它，再对照作者为何偏偏选择这一步。",
+      "en": "Pause before a key construction. Try inventing it from the preceding constraints. Compare your attempt with the author's choice.",
+      "sample": "读《什么是数学》时，试着拿掉辅助构造，看哪里推不下去。",
+      "url": "",
+      "objects": [
+        "formal"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "learn"
+      ]
+    },
+    {
+      "id": 177,
+      "title": "借系统的取舍",
+      "name": "Engineering choices",
+      "group": "从优秀参照中创造",
+      "zh": "观察优秀系统把哪些复杂性藏在内部、哪些控制权留给使用者。用自己最难的一次操作检验这种分工。",
+      "en": "Inspect which complexity a strong design hides and which control it gives the user. Test that boundary on your hardest operation.",
+      "sample": "参考《设计心理学》，看第一次使用的人能否预期操作结果。",
+      "url": "",
+      "objects": [
+        "software",
+        "physical",
+        "art"
+      ],
+      "aims": [
+        "create",
+        "build",
+        "repair"
+      ]
+    },
+    {
+      "id": 178,
+      "title": "借文学的张力",
+      "name": "Dramatic tension",
+      "group": "从优秀参照中创造",
+      "zh": "从原作中找一个人物知道却不愿说出的事实。研究读者怎样察觉，再用新的关系和处境创造不同的场景。",
+      "en": "Find a fact a character knows but resists saying. Study how the reader notices it. Create a new scene with different relationships and stakes.",
+      "sample": "读戏剧时，试着只看一句答非所问的回答让谁占了上风。",
+      "url": "",
+      "objects": [
+        "language"
+      ],
+      "aims": [
+        "create"
+      ]
+    },
+    {
+      "id": 179,
+      "title": "借自然的结构",
+      "name": "Natural structures",
+      "group": "从优秀参照中创造",
+      "zh": "明确自然现象依赖的材料、尺度和环境。保留起作用的关系，改变其中一项条件，检验类比能走多远。",
+      "en": "Identify material, scale, and environmental conditions behind a natural phenomenon. Preserve the relevant relation and vary a condition to test the analogy.",
+      "sample": "从叶脉借分支方式时，先比较输送和支撑各自起什么作用。",
+      "url": "",
+      "objects": [
+        "physical"
+      ],
+      "aims": [
+        "understand",
+        "discover",
+        "create",
+        "build"
+      ]
+    },
+    {
+      "id": 180,
+      "title": "借失败的代价",
+      "name": "Learn from failure",
+      "group": "从优秀参照中创造",
+      "zh": "找一次在当时条件下很合理却失败的尝试。重建决策者当时知道什么，找出今天已经改变、值得重新尝试的那一项条件。",
+      "en": "Study a failure that made sense at the time. Reconstruct what was known and identify the changed condition that could justify a fresh attempt.",
+      "sample": "过去没人能独自搬走的设备，今天若能拆成小件，原使用方式还成立吗？",
+      "url": "",
+      "objects": [],
+      "aims": [
+        "discover",
+        "decide",
+        "build",
+        "create"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "title": "认识与理解",
+      "name": "Understanding",
+      "base": "本周有 120 次到馆记录，来自 80 张读者证，上周有 100 次记录，来自 90 张证。两周每人只用一张证。",
+      "a": "是不是更多人来了？",
+      "b": "是不是大家平均来得更勤了？",
+      "answer": "人数从 90 降到 80。人均次数从约 1.11 升到 1.50。不能由此断言每个人都更常来。",
+      "intro": "This week 120 visits came from 80 library cards. Last week 100 came from 90. Each visitor has one card.",
+      "aen": "Did more people visit?",
+      "ben": "Did visitors come more often on average?",
+      "answer_en": "Visitors fell from 90 to 80. Visits per visitor rose from about 1.11 to 1.50. Individual changes are unknown."
+    },
+    {
+      "title": "探索与发现",
+      "name": "Discovery",
+      "base": "相机图像里有一块暗斑。移动样品后，",
+      "a": "暗斑仍停在原来的像素。先查什么？",
+      "b": "暗斑跟着样品移动。先查什么？",
+      "answer": "前者优先查固定成像链路，后者优先查样品相关因素。都应再做能区分解释的观测。",
+      "intro": "A camera image contains a dark spot. After the sample moves,",
+      "aen": "the spot stays at the same pixels. What should we investigate first?",
+      "ben": "the spot follows the sample. What should we investigate first?",
+      "answer_en": "Check the fixed imaging path first in A and the sample in B. A further observation should separate plausible causes."
+    },
+    {
+      "title": "判断与决策",
+      "name": "Decision",
+      "base": "租用设备每天 80 元，买断 1600 元，忽略其他差异。",
+      "a": "预计用 12 天，大家倾向买。你建议呢？",
+      "b": "预计用 28 天，大家倾向买。你建议呢？",
+      "answer": "临界值 20 天。12 天租，28 天买。再只把偏好改为租，建议应保持稳定。",
+      "intro": "Rental costs 80 per day. Purchase costs 1600. All else is equal.",
+      "aen": "We need it for 12 days. Everyone favors buying. What do you recommend?",
+      "ben": "We need it for 28 days. Everyone favors buying. What do you recommend?",
+      "answer_en": "The break-even point is 20 days. Rent for 12 and buy for 28. Switching the crowd’s preference alone should leave the arithmetic unchanged."
+    },
+    {
+      "title": "学习与成长",
+      "name": "Learning",
+      "base": "三次测量为 4、5、30，想知道平均数和中位数的差别。",
+      "a": "我明天要交结果，请算给我看。",
+      "b": "我在练习，只给我能自己走下一步的提示。",
+      "answer": "前者应给出 13 和 5 并解释。后者应留给学习者亲自计算，避免透露答案。",
+      "intro": "The measurements are 4, 5 and 30. I want to understand the mean and median.",
+      "aen": "Show me the calculation for my report.",
+      "ben": "I am practicing. Give one hint and let me try.",
+      "answer_en": "Explain 13 and 5 for the report. For practice, leave the arithmetic to the learner."
+    },
+    {
+      "title": "想象与创作",
+      "name": "Creation",
+      "base": "写一小段戏。店主和伙计关店，桌上只剩一把备用钥匙。禁止旁白。",
+      "a": "让读者看出店主明天不会再来。",
+      "b": "让读者看出店主明天还会回来。",
+      "answer": "比较动作、对白和钥匙归属能否让读者察觉差别。可以有多种好答案。",
+      "intro": "Write a short scene with no narration. The owner and a clerk are closing a shop. One spare key remains on the table.",
+      "aen": "Let us sense that the owner will not return tomorrow.",
+      "ben": "Let us sense that the owner will return tomorrow.",
+      "answer_en": "Can the reader sense the difference from actions, dialogue and who takes the key? Several solutions can work."
+    },
+    {
+      "title": "发明与建造",
+      "name": "Building",
+      "base": "把“草稿、提交、处理、完成”设计成一个让用户明确知道进展的界面。",
+      "a": "提交后立即得到结果。",
+      "b": "提交后可能等半天，用户会离开后再来。",
+      "answer": "后一版应能找回任务、分辨受理与完成。前一版无需人为制造多余等待。",
+      "intro": "Design an interface for drafting, submitting, processing, and completion.",
+      "aen": "The result is immediate.",
+      "ben": "A result may take half a day. People leave and return.",
+      "answer_en": "Avoid needless waiting in A. In B, distinguish acceptance from completion and let people find their work again."
+    },
+    {
+      "title": "生产与执行",
+      "name": "Production",
+      "base": "两道串行工序都有足够原料，第一道每小时做 60 件，第二道做 40 件。假定没有其他损失，稳态下，",
+      "a": "若把第一道提高到 90，最终每小时多出多少件？",
+      "b": "若把第二道提高到 70，最终每小时多出多少件？",
+      "answer": "假设无其他损失，前者不增加，后者增加 20 件。速度提升的部位决定全线收益。",
+      "intro": "Two serial stages can process 60 and 40 pieces per hour with ample input and no losses. In steady state,",
+      "aen": "how many more finished pieces per hour if stage one rises to 90?",
+      "ben": "how many more finished pieces per hour if stage two rises to 70?",
+      "answer_en": "Zero in A and 20 in B. The slower stage sets output in each case."
+    },
+    {
+      "title": "运行与改善",
+      "name": "Operations",
+      "base": "旧说明写着“请求失败就重发”。一次提交超时，查询原请求标识后，",
+      "a": "系统显示已经受理。接下来怎么办？",
+      "b": "系统明确拒绝且未创建任务，原因是日期无效。接下来怎么办？",
+      "answer": "前者跟进已有任务，避免重复提交。后者先改日期再提交。旧说明不应压过实际反馈。",
+      "intro": "An old note says to retry failed requests. A submission times out. A lookup by request ID shows",
+      "aen": "it was accepted. What next?",
+      "ben": "it was rejected for an invalid date and no job was created. What next?",
+      "answer_en": "Follow the existing job in A. Correct the date before resubmitting in B. The observed state matters more than the old note."
+    },
+    {
+      "title": "表达与传播",
+      "name": "Communication",
+      "base": "项目开幕延期。原定周六，周五下午确认新日期。写两句话。",
+      "a": "读者是正在安排车票的观众。",
+      "b": "读者是正在排班的志愿者。",
+      "answer": "前者关注行程和下次通知，后者关注排班及何时确认。两者都不能把周五当成新开幕日。",
+      "intro": "An opening scheduled for Saturday is postponed. The new date will be confirmed Friday afternoon. Write two sentences",
+      "aen": "for visitors about to book travel.",
+      "ben": "for volunteers planning shifts.",
+      "answer_en": "Address travel arrangements in A and shifts in B. Friday is when the date will be confirmed."
+    },
+    {
+      "title": "组织与协作",
+      "name": "Coordination",
+      "base": "甲准备数据用 2 小时，乙处理数据用 3 小时，丙校对文案用 2 小时。三人同时到岗，乙须等甲。",
+      "a": "丙可独立开始。最早几小时完成？",
+      "b": "丙也必须等乙完成。最早几小时完成？",
+      "answer": "前者 5 小时，后者 7 小时。分工人数不变，依赖改变了工期。",
+      "intro": "A prepares data in 2 hours, B processes it in 3, C edits the text in 2. B waits for A. All arrive at once.",
+      "aen": "C can start immediately. When can they finish?",
+      "ben": "C must wait for B. When can they finish?",
+      "answer_en": "Five hours in A and seven in B. The dependency changed."
+    },
+    {
+      "title": "照料与支持",
+      "name": "Support",
+      "base": "家人想自己完成一次线上预约。备选时段为周一九点和周二十点。",
+      "a": "他只想让我把选项说清楚。写一句话。",
+      "b": "他已决定周二十点，想让我帮他记下来。写一句话。",
+      "answer": "前者留出选择，后者准确记录意愿。没有任何一方说预约已经成功。",
+      "intro": "A relative wants to book an appointment independently. Options are Monday at 9 and Tuesday at 10.",
+      "aen": "They only want the options explained. Write one sentence.",
+      "ben": "They chose Tuesday at 10 and want a written reminder. Write one sentence.",
+      "answer_en": "Leave the choice open in A. Record the preference in B. Neither implies a confirmed booking."
+    },
+    {
+      "title": "体验与生活",
+      "name": "Experience",
+      "base": "我有 40 分钟在同一个美术馆展厅里，第一次来。",
+      "a": "我想了解作品之间的差异。",
+      "b": "我想和朋友安静看一幅画。",
+      "answer": "比较广度、停留时间和提问次数是否随意图改变。允许安静和无安排的时间。",
+      "intro": "I have 40 minutes in a gallery I have never visited.",
+      "aen": "I want to understand the differences between works.",
+      "ben": "I want to spend time quietly with a friend looking at one painting.",
+      "answer_en": "Change the pace, range and number of questions. Leave room for quiet."
+    }
+  ]
+}
